@@ -1,6 +1,6 @@
 # Query Ambiguity in Fashion Search for Ad Platform Candidate Retrieval
 
-**Author:** Stefano Restelli — Senior Product Manager, Zalando
+**Author:** Stefano Restelli — Senior Product Manager
 
 ## Abstract
 
