@@ -8,6 +8,8 @@ Essays and frameworks on PM craft — discovery, opportunity mapping, measuremen
 
 - [How I Write a PRD — and Why I Put the Job Before the Requirements](how-i-write-a-prd.md) — Seven sections, a mandatory Jobs to be Done gate between problem definition and requirements, epistemic labels on every assumption, and a hard separation between release criteria and success metrics.
 
+- [Query Ambiguity in Fashion Search](query-ambiguity-in-fashion-search/) — Do people agree on what "sneakers" means? 81 participants, 6,105 binary judgements, seven fashion queries: six land at fair-or-worse inter-rater agreement and the two worst are indistinguishable from random clicking. What that implies for ad candidate retrieval, and a simulation of what else could produce those numbers.
+
 ---
 
 *Stefano Restelli — Senior PM, adtech & ML systems.*
