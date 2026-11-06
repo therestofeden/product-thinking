@@ -1,6 +1,6 @@
 # How I Do Product Discovery and Write a Product Master Doc
 
-*A walkthrough of the UIE framework — Understand, Identify, Execute — the method I use before a single line of spec gets written. Starting from mission alignment, through epistemic honesty and opportunity mapping, to kill switches and a product document that states what failure looks like before it defines success.*
+*A walkthrough of the UIE framework — Understand, Identify, Execute — the method I use before a single line of spec gets written. Starting from mission alignment and building principles, through epistemic honesty and opportunity mapping, to pre-build falsification, kill switches, and a product document that states what failure looks like before it defines success.*
 
 ---
 
@@ -16,11 +16,11 @@ UIE stands for **Understand → Identify → Execute**. It is the spine of how I
 
 Each phase has a specific job. They run in sequence. Skipping one doesn't save time — it creates debt that shows up later as misaligned specs, failed experiments, or products that ship but don't move the metric that actually matters.
 
-**Understand** — Build a deep, honest picture of the system, the prior evidence, and the market before you name a single opportunity. This phase answers: *what do we actually know, and what do we only believe or assume?* Its output is an epistemic inventory and a precise product outcome statement.
+**Understand** — Build a deep, honest picture of the system, the prior evidence, and the market before you name a single opportunity. This phase answers: *what do we actually know, what do we only believe or assume, and what is the precise outcome we are here to achieve?* Its output is a system mechanism map, an epistemic inventory with promotion paths, an ownership boundary, a product outcome statement (the product's *Telos*), a set of **Building Principles** that guarantee directional fidelity to that *Telos*, and a four-tier metric hierarchy.
 
-**Identify** — Map the opportunity space from the outcome downward. Every opportunity is a value gap: a specific place where the product fails to deliver its stated outcome for a specific customer, with a hypothesis about why. This phase answers: *where specifically does the product fail, and for whom?* Its output is an Opportunity Solution Tree with evidence labels and risk assessments for each opportunity.
+**Identify** — Map the opportunity space from the outcome downward. Every opportunity is a value gap: a specific place where the product fails to deliver its stated outcome for a specific customer in a specific situation, with a hypothesis about why. This phase answers: *where specifically does the product fail, for whom, and in what triggering situation?* Its output is an Opportunity Solution Tree with evidence labels, Four Risks assessments, competing candidate solutions (including rejected alternatives), and a direct handoff bridge into the PRD's Jobs to be Done gate.
 
-**Execute** — Prioritise interventions, design the validation approach, and define what failure looks like before the experiment launches. This phase answers: *what do we do first, how do we test it, and when do we stop?* Its output is a scored initiative table, experiment design principles, per-phase kill switches, and an Open Risks Register.
+**Execute** — Falsify riskiest assumptions cheaply before writing production code, prioritise interventions, design the validation approach, and define what failure looks like before the experiment launches. This phase answers: *what must we falsify pre-build, what do we build first, how do we test it, and when do we stop?* Its output is a Pre-Build Falsification Plan, a scored initiative table, experiment design principles, per-phase kill switches, and an Open Risks Register.
 
 Before UIE begins, there is a prerequisite: **Step Zero**. The Mission Stack. No phase is valid without it.
 
@@ -55,11 +55,7 @@ That three-way relationship — platform mission, partner success, shopper exper
 
 **That last row is the one most product documents leave out.** A retail media product can generate impressive attributed revenue while quietly destroying the shopper experience that makes the inventory worth buying. Attribution is a lagging, partial signal. Shopper conversion is the leading, honest one. If I optimise for attributed partner revenue without a guardrail on shopper conversion, I am optimising for the map, not the territory.
 
-Only once I have this table written do I move to the outcome sentence. The outcome sentence is then *derivable* — it follows logically from the mission stack — rather than invented to fit the initiative.
-
-For Discovery Ads: *reach purchase-bound shoppers on surfaces where we previously had no presence, and demonstrate that this reach creates genuine incremental value for partners — without degrading the conversion quality that makes those surfaces worth monetising at all.*
-
-Every decision that followed — which surfaces to prioritise, which metrics to treat as guardrails, where to put kill switches — derived from that stack. Not from the financial model. Not from what the team could build. From why we exist.
+Only once I have this table written do I move to `Understand`. Every decision that follows — which surfaces to prioritise, which building principles we hold sacred, which metrics we treat as co-primary guardrails, where we put kill switches — derives from that stack. Not from the financial model. Not from what the team could build. From why we exist.
 
 This step takes a few hours. It saves weeks of misaligned speccing.
 
@@ -75,45 +71,89 @@ This is a map. It may or may not correspond to the territory.
 
 ### What the Understand phase delivers
 
-Two things, in this order:
+Five things, in this order of discovery:
 
-**1. The system description.** The core mechanism — the formula, rule, or process — through which this initiative's changes would translate into outcomes. Not a feature list. The mechanism. If parameter X is wrong, what happens to which customer? If signal Y is missing, what is the downstream consequence? This is what tells you where improvements actually move the needle.
+1. **The system description and ownership boundary.** The core mechanism through which this initiative's changes translate into outcomes — and the explicit boundary between what this team directly controls versus what is co-owned downstream.
+2. **The epistemic inventory (with promotion paths).** Every significant claim labeled `[KNOWN]`, `[BELIEVED]`, `[ASSUMED]`, or `[FALSIFIED]`, with an explicit "implication if wrong" and a promotion path for every `[ASSUMED]` claim.
+3. **The product outcome statement (the *Telos*).** One sentence derived from the Mission Stack that defines what changes in the world, for whom, and under what constraint.
+4. **Building Principles.** The 3–5 project-specific directional rules that guarantee every downstream design and scoping decision remains true to the product outcome.
+5. **The four-tier metric hierarchy.** Primary (causal), secondary (proxy), guardrail (elevated to co-primary where risk concentrates), and leading indicators.
 
-**2. The epistemic inventory.** Before I write anything that looks like a spec, I spend time on one question: *what do we actually know, versus what do we believe, versus what are we assuming?* I borrow a labeling convention from the scientific literature and apply it to every significant claim:
+*(Note on discovery order vs. reading order: in discovery, you arrive at the Outcome Statement, Building Principles, and Metric Hierarchy at the end of `Understand`, after you have mapped the mechanism and the evidence. In the written Product Master Doc, you place them at the very top — right after Step Zero — so every reader anchors on the destination and the directional rules before reading the evidence.)*
 
-- **[KNOWN]** — empirically validated. A randomised controlled experiment with a clean holdout. A peer-reviewed finding. A number from a database that has been QA'd. If someone challenges it, you can show them the methodology.
-- **[BELIEVED]** — theory-grounded and proxy-evidenced. We have a mechanism and analogous evidence, but we haven't validated it directly at this system or at this scale.
-- **[ASSUMED]** — implicit and unvalidated. Required for the logic to hold, but not yet examined. These are the claims that will hurt you most if they turn out to be wrong.
+### 1. The system description and ownership boundary
 
-### The epistemic inventory in practice
+Before looking at opportunities, write down the mechanism — the formula, ranking rule, or user flow through which changes produce outcomes. Not a feature list. The mechanism. If parameter X is wrong, what happens to which customer? If signal Y is missing, what is the downstream consequence?
 
-On Discovery Ads, when I ran this exercise on the financial model, here is what I found:
+Paired with the mechanism is the **Ownership Boundary**: what does this team own directly, and what is co-owned with adjacent systems or customers? In ML and marketplace products, teams routinely write discovery docs around outcomes they don't control alone (for example, an ad ranking team claiming they own partner budget retention, when they directly control prediction calibration and auction allocation, through which partner iROAS is shaped). State the boundary explicitly. It tells you where to look for opportunities: only in the layer this team actually owns.
 
-The coverage gap — roughly 60% of purchase-bound sessions occur on surfaces we don't currently monetise — was **[KNOWN]**. We had the platform session data. We had traced user paths from session entry to purchase across three months of data, event by event. The number was robust.
+### 2. The epistemic inventory and promotion protocol
 
-The conservative financial projection — €25M in incremental ad revenue over three months — was **[BELIEVED]**. We applied a 50% CVR penalty to account for loose-intent surfaces converting differently than search. But the 50% was a judgment call, not a measurement. We had never run ads on the home feed or the cart. We called it conservative, but "conservative" in the absence of any baseline is just a more palatable kind of assumption.
+Before I write anything that looks like a spec, I spend time on one question: *what do we actually know, versus what do we believe, versus what are we assuming?* I apply a four-state epistemic taxonomy to every significant claim:
 
-The pilot partner quote — "35% increase in incremental revenue at stable ROAS" — was **[ASSUMED]**. A single quote from a single managed-service partner. Not independently validated, not from a randomised holdout, not reproducible as evidence.
+- **`[KNOWN]`** — empirically validated. A randomised controlled experiment with a clean holdout. A peer-reviewed finding. A number from a database that has been QA'd. If someone challenges it, you can show them the methodology.
+- **`[BELIEVED]`** — theory-grounded and proxy-evidenced. We have a mechanism and analogous evidence, but we haven't validated it directly at this system or at this scale.
+- **`[ASSUMED]`** — implicit and unvalidated. Required for the logic to hold, but not yet examined. These are the claims that will hurt you most if they turn out to be wrong.
+- **`[FALSIFIED]`** — tested during discovery or prior experiments and disproved. Kept visibly in the document so the team preserves institutional memory and does not re-litigate dead ends six months later.
 
-Most product documents I encounter don't distinguish between these three. The financial model is presented as a forecast. The pilot quote is cited as validation. The assumed CVR is labeled conservative. And then when the experiment runs and the numbers don't match, the team is surprised — because they never knew what kind of claim they were making.
+On Discovery Ads, when I ran this exercise on the initial pitch and financial model, here is what the inventory looked like:
 
-The labeling forces intellectual honesty before commitment. It also tells you exactly where discovery work needs to go next: toward the [ASSUMED] claims, which are the ones that will hurt you most.
+| ID | Label | Claim | Source / Basis | Implication if wrong | Promotion path (to next state) |
+|---|---|---|---|---|---|
+| EPI-001 | **[KNOWN]** | ~60% of purchase-bound sessions occur on surfaces we do not currently monetise | 3-month session-level path tracing across platform events | None — baseline coverage fact is verified | Verified |
+| EPI-002 | **[BELIEVED]** | €25M incremental 3-month ad revenue projection assuming a 50% CVR penalty on non-search surfaces | Financial model applying judgment-call haircut to search CVR baseline | If context-free CVR drops >70% vs. search, Phase 1–2 unit economics turn negative and partner ROAS degrades | Offline counterfactual replay + Phase 1 Home Feed holdout readout |
+| EPI-003 | **[ASSUMED]** | Managed-service pilot claim of "35% increase in incremental revenue at stable ROAS" generalises to self-serve partners | Single quote from one managed partner; no randomised holdout | Self-serve partners without manual campaign curation may spend into the noise floor and churn | Re-analyse pilot log data against matched synthetic control before citing as evidence |
+| EPI-004 | **[ASSUMED]** | Context-free prediction model can score cart and home feed inventory using user history + cart context without a search query | Architectural hypothesis; model only ever trained/evaluated on query-item pairs | Model serves popular high-CTR items with low purchase intent, inflating CPCs while harming conversion | Shadow-scoring offline evaluation (ΔECE, ΔROC-AUC) before any production traffic |
 
-### The product outcome statement
+Most product documents I encounter don't distinguish between these states. The financial model is presented as a forecast. The pilot quote is cited as validation. The assumed CVR is labeled "conservative" — even though "conservative" in the absence of any baseline is just an assumption wearing a haircut.
 
-Understand ends with a single sentence. One sentence that defines what the product is supposed to accomplish — for a specific customer, in a way that is measurable, framed as an outcome and not an output. It is not invented; it is derived from the Mission Stack.
+Notice the last two columns: **Implication if wrong** and **Promotion path**. Epistemic labels are not static disclaimers written so the author can say "I told you so" when an experiment fails. They are an active workflow. Every `[ASSUMED]` claim must state what breaks if it is false, and what specific pre-build analysis, simulation, or research will promote it to `[BELIEVED]` (or demote it to `[FALSIFIED]`).
 
-The outcome sentence format:
+### 3. The product outcome statement (the *Telos*)
+
+`Understand` converges on a single sentence that defines the product's *Telos* — what it exists to accomplish for a specific customer, in measurable outcome terms, derived directly from the Mission Stack:
 
 > *[Product] enables [customer] to [do what], such that [measurable condition], while [constraint that protects the other side of the market or the platform].*
 
-For Discovery Ads, the instinct was to write: "Discovery Ads extends SPA to new surfaces." That is an output. It describes what gets shipped, not what changes in the world. Marty Cagan calls this the output trap. Melissa Perri gives it a name: the build trap. Optimising for what you ship rather than what you change.
+For Discovery Ads, the instinct was to write: "Discovery Ads extends SPA to new surfaces." That is an output. It describes what gets shipped, not what changes in the world. Marty Cagan calls this the output trap. Melissa Perri calls it the build trap.
 
-The outcome I arrived at: *Discovery Ads enables brand partners to reach purchase-bound shoppers across the full shopping journey — not just in search contexts — such that partners can drive incremental conversions on surfaces where performance advertising did not previously exist, while maintaining the ROAS efficiency that makes reinvestment rational.*
+The outcome I arrived at: *Discovery Ads enables brand partners to reach purchase-bound shoppers across the full shopping journey — not just in search contexts — such that partners drive incremental conversions on surfaces where performance advertising did not previously exist, while maintaining the ROAS efficiency that makes reinvestment rational and preserving shopper conversion quality.*
 
-Every word is load-bearing. "Purchase-bound" — not all shoppers. "Incremental conversions" — not attributed GMV. "Surfaces where performance advertising did not previously exist" — the counterfactual is explicit. "ROAS efficiency that makes reinvestment rational" — the advertiser's flywheel is in the definition.
+Every word is load-bearing. "Purchase-bound" — not all shoppers. "Incremental conversions" — not attributed GMV. "Surfaces where performance advertising did not previously exist" — the counterfactual is explicit. "Preserving shopper conversion quality" — the two-sided constraint is inside the definition.
 
-This sentence then does something powerful: it tells you what you are *not* trying to do. You are not trying to maximise impressions. Not trying to maximise attributed revenue. The outcome definition is a scope filter.
+### 4. Building Principles (guarding the *Telos*)
+
+Once the Product Outcome is defined, every Product Master Doc requires a section called **Building Principles**.
+
+While Kill Switches protect the product *after* an experiment launches, Building Principles protect the product *while solutions are being conceived, scoped, and engineered*. Their job is to guarantee that directionally — across every engineering tradeoff, UX compromise, and scoping debate — the team remains true to the product's *Telos*.
+
+Most "product principles" fail because they are platitudes: *"Be user-centric"*, *"Build scalable systems"*, *"Maintain high relevance."* Test every candidate principle by inverting it. If the opposite of your principle is absurd (*"Build unscalable, low-relevance systems"*), it is not a principle — it contains zero decision-making information.
+
+A real **Building Principle** is a **pre-decided tradeoff**. Both sides of the tradeoff must be plausible ways to build the product. In the Product Master Doc, we do not fill in generic boilerplate — the team defines 3–5 project-specific principles using a strict three-part structure:
+
+```markdown
+| # | Building Principle (We prioritise X over Y) | Telos Link (What part of the Outcome this protects) | What This Explicitly Rules Out |
+|---|---|---|---|
+| BP-1 | [When X and Y conflict in scoping or design, X wins] | [Link to Mission Stack / Product Outcome clause] | [Specific shortcut, feature pattern, or architecture we will not build] |
+| BP-2 | ... | ... | ... |
+```
+
+Why this matters in practice:
+- **In `Identify`:** Any candidate solution in the Opportunity Solution Tree that violates a Building Principle is disqualified before scoring, no matter how easy it is to ship.
+- **In Delivery (`write-prd`):** When discovery concludes and we write the PRD, Building Principles do not stay behind in the discovery doc — they carry directly into **PRD Section 4 (Constraints)** and **PRD Section 5 (Out of Scope)**.
+
+### 5. The four-tier metric hierarchy
+
+Finally, `Understand` translates the Product Outcome into a four-tier metric hierarchy. If you don't separate causal metrics from proxies and guardrails before mapping opportunities, the team will default to optimising whichever metric moves fastest.
+
+For Discovery Ads:
+
+| Tier | Metric | Role & Decision Rule |
+|---|---|---|
+| **Primary (Causal)** | Incremental partner GMV & incremental ROAS (measured via Ghost Ads / holdout) | Proves the outcome sentence is true. Must be grounded in a counterfactual — attributed ROAS is never sufficient to declare long-term success. |
+| **Secondary (Proxy)** | Placement CTR, post-click CVR, and effective CPC within experiment window | Faster signal acceptable for Phase 1–2 rollout gating *under the documented assumption* that post-click CVR correlates with incremental conversion on non-search surfaces. |
+| **Guardrail (Co-Primary in Phase 3)** | Platform checkout conversion rate, cart abandonment rate, session exit rate | Must not degrade. **Elevated to co-primary in Phase 3 (Cart)** because 79% of financial upside sits on a surface where degradation damages core commerce. |
+| **Leading Indicator** | Context-free model calibration (ECE) and filter-reset rate immediately following ad exposure (2–4 week window) | Gives early diagnostic signal within weeks. A quarter without a leading indicator is a quarter without a feedback loop. |
 
 ---
 
@@ -121,145 +161,214 @@ This sentence then does something powerful: it tells you what you are *not* tryi
 
 *Map the opportunity space from the outcome downward. Opportunities as value gaps, not feature requests.*
 
-Once the outcome statement is written, I build what Teresa Torres calls an Opportunity Solution Tree. I use it because it enforces a discipline that is easy to violate: opportunities must be validated before solutions are considered, and solutions must be linked explicitly to specific validated opportunities.
-
-The OST starts with the desired outcome at the root. From there I identify opportunities. And I am strict about what counts as an opportunity.
+Once the outcome statement and building principles are locked, I build what Teresa Torres calls an Opportunity Solution Tree (OST). I use it because it enforces a discipline that is easy to violate: opportunities must be validated before solutions are considered, and solutions must be linked explicitly to specific validated opportunities.
 
 ### What the Identify phase delivers
 
-A structured map of where the product fails to deliver its stated outcome, with evidence and risk assessments for each gap.
+A structured map of where the product fails to deliver its stated outcome, with evidence, risk assessments, competing solutions, and customer situational triggers for each gap.
 
 **An opportunity is a value gap.** A specific place where the product fails to deliver its stated outcome for a specific customer segment, with a hypothesis about why. It is not a feature. It is not a solution. It is not a capability the team wants to build.
 
 The framing test:
-- "Add cart placement" — solution, not an opportunity
-- "53% of purchase-bound events occur on a surface the product cannot reach, leaving the highest-intent moment in the customer journey completely unaddressed" — opportunity. Names the gap, the customer state, the mechanism, the downstream consequence.
+- *"Add cart placement"* — solution, not an opportunity.
+- *"53% of purchase-bound events occur on the cart surface where performance advertising has zero presence, leaving partners unable to reach high-intent shoppers at the moment of basket completion while competitors capture cross-sell demand elsewhere"* — opportunity. Names the gap, the customer state, the mechanism, and the downstream consequence.
 
-This distinction matters enormously for prioritisation. When you frame opportunities as value gaps, you can compare them honestly. The home feed opportunity addresses 14 million user sessions at the entry point of the shopping journey. The cart opportunity addresses 53% of pre-purchase events but introduces checkout abandonment risk that could permanently disable the surface. These have materially different risk profiles — and you can only see that clearly if you've framed them as opportunities, not as a feature list.
+### Two upgrades to the standard OST
+
+In practice, standard Opportunity Solution Trees suffer from two failure modes when applied to complex technical or marketplace products. I modify the OST template to prevent both:
+
+**1. Bridging System Gaps to Customer Situations (The JTBD Handoff Bridge)**
+In platform, ML, and adtech work, teams naturally frame opportunities as *system mechanism gaps* ("60% of sessions are unmonetised", "the model miscalibrates tail items"). But when discovery finishes and you open a PRD, requirements must be grounded in a customer's **Job to be Done** — specifically, a Christensen situational trigger (*"When [situation]..."*) and Ulwick measurable outcomes. If your OST only records system telemetry, you hit a translation wall when writing the PRD.
+
+Therefore, every opportunity in `Identify` must explicitly state both sides of the coin:
+- **System / Mechanism Gap:** Where the platform or model fails quantitatively.
+- **Customer Situational Trigger:** Who experiences this friction (partner and/or shopper) and in what concrete situation (*"When..."*). This seeds Section 2 of the PRD directly.
+
+**2. Killing the 1:1 Opportunity-to-Solution Anti-Pattern**
+If every opportunity in your tree has exactly one solution beneath it, you have not built an Opportunity Solution Tree — you have built a feature list and retrofitted opportunity labels on top of it. For every validated opportunity, I require **at least two competing interventions** (or an explicit record of **Rejected Alternatives** and why they were ruled out, including any ruled out by our Building Principles). Just like the Silent De-Scope Rule in a PRD, recording rejected solutions in the Master Doc stops stakeholders from re-proposing them three months later.
 
 ### Four Risks as the gate before speccing
 
-For each opportunity I require the same four things (from Cagan's *Inspired*):
+For each opportunity and its candidate solutions, I require the same gate (from Cagan's *Inspired*):
 
-1. **The gap**: what specifically fails, for whom, through what mechanism, with what downstream consequence.
-2. **The evidence**: labeled [KNOWN], [BELIEVED], or [ASSUMED].
-3. **The Four Risks**: Value / Usability / Feasibility / Viability — each rated H/M/L. Any High rating without a named mitigation path is a blocker to speccing. The opportunity does not advance.
-4. **The riskiest assumption**: the single assumption that, if wrong, invalidates the solution-opportunity link entirely. Not the full assumption register — the one that kills the proposal if it fails.
+1. **The gap** (System Mechanism + Customer Situational Trigger).
+2. **The evidence**: labeled `[KNOWN]`, `[BELIEVED]`, or `[ASSUMED]`.
+3. **Candidate solutions & rejected alternatives**: checked against our Building Principles.
+4. **The Four Risks**: Value / Usability / Feasibility / Viability — each rated `H / M / L`. Any `High` rating without a named mitigation path is a **blocker to speccing**. The opportunity does not advance.
+5. **The riskiest assumption**: the single assumption that, if wrong, invalidates the solution-opportunity link entirely. Not the full assumption register — the one that kills the proposal if it fails.
 
-For the cart placement, the riskiest assumption was not "will advertisers pay for it?" or "can we build it?" The riskiest assumption was: *adding a sponsored product carousel to the shopping cart does not meaningfully increase checkout abandonment.* That assumption, if wrong, does not reduce ad revenue — it damages core commerce. Getting that wrong at scale is irreversible in a way that most product failures are not. Naming it clearly, before building, is the only way to make sure the experiment is designed to test it.
+### What an Opportunity Block looks like in practice
 
-### Two-sided market discipline
+Here is how two opportunities from Discovery Ads compare when structured with this discipline:
 
-For every opportunity in a two-sided market: ask which side it primarily serves, and what the impact is on the other side. An opportunity that creates value for partners at the expense of end-user experience is not a valid opportunity — it is a failure condition entry point (see Step Zero).
+> **Opportunity 1 (Home Feed): Partners cannot reach purchase-bound shoppers during initial discovery sessions before a search query is typed**
+>
+> - **System mechanism gap:** 14M monthly purchase-bound sessions begin on the Home Feed, where ad ranking currently cannot serve because the prediction model requires an explicit search query string as input.
+> - **Customer situational trigger (seeds PRD JTBD):** *Partner:* When launching a seasonal collection or trying to capture category demand before shoppers narrow to competitor brand queries. *Shopper:* When opening the app with browse-to-buy intent but no specific item query yet formulated.
+> - **Evidence:** `[KNOWN]` coverage gap (14M sessions via event path tracing); `[ASSUMED]` that context-free user-history signals are sufficient to predict conversion without query intent (EPI-004).
+> - **Candidate Solution A (Selected hypothesis):** Context-free pCVR/pCTR ranking using real-time session embeddings + historical category affinity within existing Home Feed product carousels.
+> - **Rejected Alternative B:** Fixed-tenancy brand sponsorship slots on the Home Feed — *rejected because it violates our performance-advertising mission (sells impressions rather than incremental conversion outcomes).*
+> - **Rejected Alternative C:** Heuristic category-popular boosting — *rejected per Building Principle (does not test whether the core ML mechanism generalises to Phase 3 Cart).*
+> - **Four Risks:** `[Value: M]` · `[Usability: L]` · `[Feasibility: M]` · `[Viability: L]`
+> - **Riskiest assumption:** The prediction model can achieve sufficient ranking calibration (ECE) without a search query to clear the auction reserve price and deliver positive partner iROAS.
+
+Compare that directly against the Cart opportunity:
+
+> **Opportunity 3 (Shopping Cart): 53% of pre-purchase events occur on the cart surface where partners have zero reach, leaving cross-sell and basket-completion intent unaddressed**
+>
+> - **System mechanism gap:** Over half of all pre-checkout events occur in the cart, representing 79% of projected financial upside, where zero auction inventory exists today.
+> - **Customer situational trigger (seeds PRD JTBD):** *Shopper:* When reviewing basket items prior to checkout while open to complementary add-ons (e.g., care products, accessories) without wanting to lose checkout momentum. *Partner:* When seeking to capture high-intent basket-extension purchases with complementary catalog items.
+> - **Evidence:** `[KNOWN]` event volume (53% of pre-purchase events); `[BELIEVED]` revenue upside (€19.8M of the €25M 3-month projection); `[ASSUMED]` checkout abandonment neutrality.
+> - **Candidate Solution A (Selected hypothesis):** Asynchronous complementary-item sponsored carousel rendered below the primary checkout CTA, scored on basket-complementarity + user history.
+> - **Rejected Alternative B:** Interstitial cross-sell ad step between Cart and Checkout — *rejected per Building Principle (places monetisation directly on the blocking path of core commerce).*
+> - **Four Risks:** `[Value: M]` · `[Usability: M]` · **`[Feasibility: M]`** · **`[Viability: H — BLOCKER]`**
+> - **Riskiest assumption:** Adding a sponsored product carousel to the shopping cart does not meaningfully increase checkout abandonment or delay checkout completion.
+> - **Blocker status:** High Business Viability risk — no pre-agreed checkout abandonment threshold signed off with Finance and Core Commerce yet. **Cannot advance to engineering build until falsification gate and kill switch are locked.**
+
+When you frame opportunities this way, prioritisation stops being political. You can see immediately why Phase 1 (Home Feed) exists: not because it is "easy", but because it is the lower-risk sandbox required to test our `[ASSUMED]` context-free model capability before we ever touch the surface (Cart) where 79% of the value — and all of the existential platform risk — lives.
 
 ---
 
 ## E — Execute
 
-*Prioritise interventions, design the validation approach, and define what failure looks like before the experiment launches.*
+*Falsify assumptions cheaply pre-build, prioritise interventions, design the validation approach, and define what failure looks like before the experiment launches.*
 
 ### What the Execute phase delivers
 
-Three things, none of which is a spec:
+Four things, none of which is a spec:
 
-**1. Prioritised initiative scoring.** A table comparing solutions on evidence level, expected impact, effort, and priority. One row per solution, linked explicitly back to the opportunity it addresses. Expected impact carries epistemic labels — "TBD with science" is the correct answer when you don't know; an unknown is better labeled than fabricated.
+**1. The Validation Ladder (Pre-Build Falsification vs. Production Rollout).**
+The most expensive mistake in `Execute` is jumping straight from an `[ASSUMED]` opportunity in the OST to a multi-sprint engineering A/B test. If an opportunity rests on `[ASSUMED]` evidence, building Phase 1 in production is already premature commitment.
 
-When one phase concentrates most of the financial upside, name it explicitly. In Discovery Ads, 79% of the projected upside lived in Phase 3 (Cart). Once you see that, the prioritisation logic changes. Phase 1 is not "first because it's lower risk and a good starting point." Phase 1 is the validation sandbox that determines whether the prediction model is mature enough to operate context-free — because if it isn't, Phase 3 should not launch, and Phase 3 is where all the value is. The document should say so plainly.
+I split validation into two distinct rungs:
+- **Rung 1: Pre-Build Falsification (Days, not sprints).** What is the cheapest, fastest test we can run *before committing engineering to production code* to promote our riskiest assumption from `[ASSUMED]` to `[BELIEVED]` (or kill it as `[FALSIFIED]`)? In ML and marketplace products, this is offline counterfactual replay, shadow scoring on logged traffic, synthetic control re-analysis of pilot data, or qualitative partner/shopper lab sessions.
+- **Rung 2: Production Experimentation (Phased Rollout).** Only once an opportunity reaches `[BELIEVED]` does it earn engineering capacity for a live production experiment, governed by Experiment Design Principles and Kill Switches.
 
-**2. Kill switches.** For each phase of a phased rollout: a pre-agreed threshold, documented before the experiment launches, that triggers a specific action if crossed. Not "we'll monitor and adjust." A specific number. A specific action. A named owner.
+**2. Prioritised initiative scoring.**
+A table comparing selected solutions on evidence level, pre-build gate, expected impact, effort, and priority. Expected impact carries epistemic labels — `"TBD — pending offline replay"` is the right answer when you don't know; an unknown labeled honestly is always better than a fabricated forecast.
 
-On Discovery Ads, the kill switch structure:
+| Solution / Intervention | Opportunity | Current Evidence | Pre-Build Falsification Gate (Rung 1) | Expected Impact (3m) | Effort | Priority / Sequence |
+|---|---|---|---|---|---|---|
+| **Home Feed Sponsored Carousel** (Context-free model v1) | Opp 1 (Home Feed) | `[ASSUMED]` model calibration; `[KNOWN]` traffic | Offline replay & shadow scoring must show ΔECE within 15% of search baseline | `[BELIEVED]` €3.2M rev (de-risks Phase 3 model) | Medium | **Phase 1** (Validation sandbox for context-free scoring) |
+| **Filtered Catalog Ad Slot** (With relevance override threshold) | Opp 2 (Catalog Filters) | `[BELIEVED]` traffic; `[ASSUMED]` filter UX tolerance | 10 shopper usability sessions testing filter-mismatch perception | `[BELIEVED]` €2.0M rev | Low | **Phase 2** (Tests constraint relaxation vs. shopper trust) |
+| **Cart Complementary Carousel** (Below fold, async load) | Opp 3 (Cart) | `[BELIEVED]` €19.8M (79% of upside); `[ASSUMED]` abandonment | Historical cart latency/distraction elasticity analysis + Finance sign-off on kill switch | `[BELIEVED]` €19.8M rev | Medium | **Phase 3 — BLOCKED** until Phase 1 readout & RSK-001 closure |
 
-**Phase 1 (Home Feed)**: If CTR or CVR on new placements is more than 50% below the search baseline, pause and diagnose. Do not advance to Phase 3 regardless of timeline pressure.
+**3. Kill switches.**
+For each phase of a phased production rollout: a pre-agreed threshold, documented before the experiment launches, that triggers a specific action if crossed. Not "we'll monitor and adjust." A specific metric. A specific number. A specific action. A named owner.
 
-**Phase 2 (Catalog Filter Bypass)**: If any device shows a measurable signal of filter confusion — users resetting filters immediately after ad exposure, exit rates elevating — Phase 2 halts. The design must be re-validated before proceeding.
+| Phase | Surface | Trigger Metric | Pre-Agreed Kill Threshold | Action if Crossed | Owner |
+|---|---|---|---|---|---|
+| **Phase 1** | Home Feed | Placement CTR or post-click CVR vs. search baseline | > 50% below search baseline after 14 days of calibrated traffic | Pause rollout; halt progression to Phase 3 regardless of timeline pressure; run model calibration post-mortem | PM + Applied Science Lead |
+| **Phase 2** | Filtered Catalog | Immediate filter-reset rate or page exit rate post-ad exposure | Statistically significant increase (> +1.5% relative) on any device platform | Halt Phase 2 immediately; revert to strict filter compliance; re-enter UX discovery | PM + Search UX Lead |
+| **Phase 3** | Shopping Cart | Checkout abandonment rate / Cart-to-Order conversion | **TBD — OPEN BLOCKER** (Must be agreed with Finance & Core Commerce prior to Phase 3 launch) | Immediate automated feature-flag disablement of Cart placement (< 1 hour SLA) | PM + Core Commerce Lead + Finance |
 
-**Phase 3 (Cart)**: A pre-agreed checkout abandonment threshold — the specific number to be defined with Finance and Platform before Phase 3 launches — triggers immediate disablement. As of the discovery document I wrote, that threshold was an open blocker. It did not yet exist. The document said so in unambiguous terms. Not because it was embarrassing, but because unnamed blockers are the things that slip through and become production incidents.
+Look at the Phase 3 threshold row: **TBD — OPEN BLOCKER**. As of the discovery document I wrote, that number did not yet exist. The document said so in unambiguous terms. Not because it was embarrassing, but because unnamed blockers are the things that slip through and become production incidents.
 
-**3. The Open Risks Register.** Every significant risk goes into a table with severity, owner, status, and next action. This is a *prospective* inventory — asking "what are the most likely ways this fails?" before you build anything. The highest-severity risks are called out explicitly, not buried in footnotes. High severity without a mitigation path is a blocker, not a risk.
+**4. The Open Risks Register.**
+Every significant risk goes into a prospective failure inventory with severity, owner, status, and next action. High severity without a mitigation path is a **blocker**, not a risk to monitor.
+
+| ID | Risk Description | Severity | Status | Owner | Next Action & Deadline |
+|---|---|---|---|---|---|
+| **RSK-001** | Phase 3 (Cart) checkout abandonment kill-switch threshold is not yet defined or signed off with Finance and Core Commerce | **High — BLOCKER** | Open | PM + Finance Lead | Joint modeling session on cart conversion elasticity to lock exact basis-point threshold before Phase 1 concludes |
+| **RSK-002** | Context-free ranking model may underperform on cold-start or unauthenticated sessions on Home Feed | **High** | In Progress | Applied Science Lead | Run Rung 1 offline counterfactual evaluation segmented by logged-in vs. guest sessions |
+| **RSK-003** | Self-serve partners may experience lower iROAS than the single managed-service pilot quote (`[ASSUMED]` EPI-003) | **Medium** | Open | Product Analyst | Re-evaluate pilot partner logs against synthetic control; exclude quote from leadership forecast until verified |
 
 ### The financial model as a belief system
 
 Product financial models are almost always presented as forecasts. They look precise. They are belief systems. The discipline is to treat them as such.
 
-The honest framing: here are the conditions under which this initiative is worth pursuing, here is what we need to be true about conversion on new surfaces, and here is what the experiment needs to tell us before we make any financial commitment at scale. The model's job is not to predict the outcome — it is to make the assumptions explicit enough that you know which ones the experiment needs to test.
+The honest framing: here are the conditions under which this initiative is worth pursuing, here is what we need to be true about conversion on new surfaces, and here is what the pre-build falsification tests and live experiments need to tell us before we make any financial commitment at scale. The model's job is not to predict the outcome — it is to make the assumptions explicit enough that you know which ones discovery needs to test.
 
 ---
 
 ## The Product Master Doc
 
-The output of UIE is not a deck. It is not a PRD. It is a Product Master Doc — the team's continuously maintained picture of what we know, what we're betting on, and what failure looks like.
+The output of UIE is not a deck. It is not a PRD. It is a **Product Master Doc** — the team's continuously maintained picture of what we know, what directional principles govern our choices, what we're betting on, and what failure looks like.
 
 ### What it IS
 
-- **It states the outcome before naming any solution.** Every reader — engineer, scientist, exec — starts from the same sentence about what the product is supposed to accomplish.
-- **It makes the epistemic inventory visible.** [KNOWN], [BELIEVED], [ASSUMED] on every major claim. This is the alignment layer between the map and the territory.
-- **It maps the opportunity space from the outcome down.** Every opportunity is traceable to the outcome statement. Every solution is traceable to a specific validated opportunity. If you can't draw that line, the discovery is incomplete.
-- **It defines failure before success.** Kill switches for every phase. Metric hierarchy with guardrails, not just primary metrics.
-- **It documents what the team doesn't know.** Open Risks Register with severity, owner, status, and next action.
-- **It is a living document** until the pilot reads out. Every phase gate updates it. Every open risk that closes or escalates updates it.
+- **It states the outcome and building principles before naming any solution.** Every reader — engineer, scientist, designer, exec — starts from the same sentence about the product's *Telos* and the non-negotiable tradeoffs that keep the team true to it.
+- **It defines the ownership boundary.** It states clearly what layer of the system this team directly controls versus what is co-owned downstream.
+- **It makes the epistemic inventory active.** `[KNOWN]`, `[BELIEVED]`, `[ASSUMED]`, and `[FALSIFIED]` on every major claim — with an "implication if wrong" and a promotion path for every assumption.
+- **It maps the opportunity space from the outcome down — and bridges into JTBD.** Every opportunity pairs the system mechanism gap with the customer's situational trigger, evaluates multiple competing solutions against the Building Principles, and gates progression on Cagan's Four Risks.
+- **It separates cheap pre-build falsification from production rollouts.** `[ASSUMED]` claims are tested via Rung 1 falsification before consuming engineering sprints.
+- **It defines failure before success.** Pre-agreed kill switches for every phase. A four-tier metric hierarchy with guardrails elevated to co-primary where platform risk concentrates.
+- **It documents what the team doesn't know.** An Open Risks Register where unresolved high-severity items are named plainly as blockers.
+- **It is a living document** until the pilot reads out — and its validated opportunities, building principles, and situational triggers feed directly into the [7-section JTBD PRD](how-i-write-a-prd.md).
 
 ### What it is NOT
 
-- A PRD — no acceptance criteria, no implementation detail, no sprint planning
-- A solution proposal — solutions appear as hypotheses only, behind validated opportunities
-- A strategy deck — no market size slides, no competitive landscape
-- An experiment plan — experiment design principles only; the full experiment design is a separate document
+- A PRD — no acceptance criteria, no implementation detail, no sprint planning (that comes next, once an opportunity clears the gate)
+- A solution proposal — solutions appear as competing hypotheses only, behind validated opportunities
+- A strategy deck — no generic market-size slides or unexamined financial forecasts
+- A full Experiment Design Document (EDD) — it sets the experiment design principles, randomization requirements, and kill switches that the EDD must implement
 
-### Document structure
+### Document structure (Reading Order)
 
 ```
-Step Zero: Mission Stack
-  — Platform North Star / product mission / success condition / failure condition
+Header Block
+  — Purpose (explicitly pre-PRD)
+  — Scope & Ownership Boundary (what this team controls directly vs. co-owns)
 
-Context: Product Outcome
-  — Outcome sentence (derived from Mission Stack, not invented)
-  — Metric hierarchy: primary (causal) / secondary / guardrail / leading indicator
+Step Zero: Mission Stack
+  — Platform North Star / Product mission / Success condition (both sides) / Failure condition
+
+Context: Product Outcome, Building Principles & Metrics
+  — Product Outcome sentence (the Telos — derived from Mission Stack, not invented)
+  — Building Principles (3–5 directional tradeoff rules that guarantee fidelity to the Telos; left as a structured table for the team to lock per initiative)
+  — Metric Hierarchy: Primary (causal) / Secondary (proxy) / Guardrail (co-primary where risk concentrates) / Leading Indicator (2–4 week signal)
 
 U — Understand
-  — The System: the mechanism through which changes produce outcomes
-  — What We Know: epistemic inventory, organised by body of evidence
-    Each claim labeled [KNOWN] / [BELIEVED] / [ASSUMED]
+  — 01 The System: the core mechanism through which changes produce outcomes
+  — 02 What We Know: epistemic inventory ([KNOWN] / [BELIEVED] / [ASSUMED] / [FALSIFIED])
+    with "Implication if wrong" and "Promotion path" for every assumption
 
 I — Identify
-  — Opportunity Solution Tree
-    Desired outcome box (verbatim restatement)
-    Each opportunity: gap / evidence / Four Risks / riskiest assumption / risks
+  — 03 Opportunity Solution Tree
+    Desired Outcome box (verbatim restatement)
+    Each opportunity:
+      · System mechanism gap + Customer situational trigger ("When..." — seeds PRD JTBD)
+      · Evidence ([KNOWN] / [BELIEVED] / [ASSUMED])
+      · Competing candidate solutions + Rejected alternatives (checked against Building Principles)
+      · Four Risks (Value / Usability / Feasibility / Viability — H/M/L)
+      · Riskiest assumption + Blocker status
 
 E — Execute
-  — Initiative Scoring: solutions ranked on evidence / impact / effort / priority
-  — Kill Switches: per-phase threshold table, owner, action
-  — Experiment Design Principles: methodology / randomisation / success hierarchy / decision rule
-  — Open Risks Register: severity / owner / status / next action
+  — 04 Validation Ladder & Initiative Scoring: Rung 1 (Pre-Build Falsification) + Rung 2 (Phased Rollout)
+  — 05 Kill Switches: per-phase threshold table, action, and named owner
+  — 06 Experiment Design Principles: methodology / randomisation & SUTVA / success hierarchy / decision rule
+  — 07 Open Risks Register: severity / owner / status / next action & deadline
 
 Appendix
-  — Financial model with epistemic labels on every assumption
-  — Source materials
+  — Financial model as a belief system (epistemic labels on every assumption)
+  — Source materials & falsified hypotheses log
 ```
 
 ---
 
 ## Why This Works
 
-The real function of UIE is to protect the team from two failure modes more common than building the wrong feature:
+The real function of UIE is to protect the team from three failure modes more common than building the wrong feature:
 
-**False precision** — presenting [ASSUMED] claims as [KNOWN] ones, financial projections as forecasts, convenient numbers as evidence. False precision produces confident roadmaps for products that fail, in a way that makes the failure hard to diagnose after the fact because no one ever wrote down what was actually assumed.
+**False precision** — presenting `[ASSUMED]` claims as `[KNOWN]` ones, financial projections as forecasts, convenient numbers as evidence. False precision produces confident roadmaps for products that fail, in a way that makes the failure hard to diagnose after the fact because no one ever wrote down what was actually assumed.
 
-**Premature commitment** — starting to spec and build before the riskiest assumptions have been tested. The build trap, as Perri describes it, is not entered when you build the wrong thing. It is entered at the moment you commit to building before you've validated the opportunity. The Product Master Doc is the mechanism for delaying that commitment until it's earned.
+**Premature commitment** — starting to spec and build production code before the riskiest assumptions have been falsified cheaply. The build trap, as Perri describes it, is not entered when you build the wrong thing. It is entered at the moment you commit to building before you've validated the opportunity.
+
+**Directional drift** — validating a genuine opportunity during discovery, only to compromise the product's *Telos* during scoping through short-term heuristics, one-sided monetisation hacks, or silent scope concessions. The Mission Stack, Building Principles, and Kill Switches lock the boundaries before the pressure of delivery begins.
 
 ---
 
 ## The Frameworks, Named
 
-UIE synthesises three books into a single method. None of them works in isolation.
+UIE synthesises three foundational books — and bridges directly into Christensen and Ulwick's Jobs to be Done framework at the PRD boundary. None of them works in isolation.
 
-**Marty Cagan — *Inspired*.** The Four Risks framework (Value, Usability, Feasibility, Viability) as a gate before speccing. The insistence that discovery and delivery run in parallel, not sequentially. The missionary vs. mercenary distinction — a product team with a clear mission makes categorically better decisions than a team executing a stakeholder wish list.
+**Marty Cagan — *Inspired*.** The Four Risks framework (Value, Usability, Feasibility, Viability) as a gate before speccing. The insistence that discovery and delivery run in parallel, not sequentially. The missionary vs. mercenary distinction — a product team with a clear mission and explicit building principles makes categorically better decisions than a team executing a stakeholder wish list.
 
-**Teresa Torres — *Continuous Discovery Habits*.** The Opportunity Solution Tree as the default structure for mapping a problem space. The discipline of opportunity-first framing — solutions are hypotheses, not commitments, until the opportunity is validated. The habit of continuous research as the source of opportunities, not stakeholder handoffs.
+**Teresa Torres — *Continuous Discovery Habits*.** The Opportunity Solution Tree as the default structure for mapping a problem space. The discipline of opportunity-first framing and competing solutions — solutions are hypotheses, not commitments, and assumptions are tested cheaply before code is written.
 
 **Melissa Perri — *Escaping the Build Trap*.** The outcome-over-output framing. The Product Kata. The recognition that the build trap is entered not at the moment of building but at the moment of premature commitment — and that the antidote is outcome clarity before solution commitment.
 
-**Where UIE differs from any one of them**: Torres' OST doesn't have a financial model discipline or kill switches. Cagan's Four Risks don't include epistemic labeling of claims. Perri's outcome framing doesn't have a structured opportunity tree with evidence requirements. UIE combines all three, adds the Mission Stack as a prerequisite, and adds the Open Risks Register as a prospective failure inventory. The method is mine — it borrows from all of them and is identical to none.
+**Where UIE differs from any one of them**: Torres' OST doesn't have a financial model discipline, Building Principles, or kill switches. Cagan's Four Risks don't include an active epistemic promotion protocol (`[KNOWN]` / `[BELIEVED]` / `[ASSUMED]` / `[FALSIFIED]`). Perri's outcome framing doesn't have a structured opportunity tree that bridges system telemetry into situational JTBD triggers for the PRD. UIE combines all three, adds the Mission Stack and Building Principles to guard the product's *Telos*, and adds Kill Switches and the Open Risks Register as a prospective failure inventory. The method is mine — it borrows from all of them and is identical to none.
 
 ---
 
