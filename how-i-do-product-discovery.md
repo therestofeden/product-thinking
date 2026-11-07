@@ -131,16 +131,15 @@ Most "product principles" fail because they are platitudes: *"Be user-centric"*,
 
 A real **Building Principle** is a **pre-decided tradeoff**. Both sides of the tradeoff must be plausible ways to build the product. In the Product Master Doc, we do not fill in generic boilerplate — the team defines 3–5 project-specific principles using a strict three-part structure:
 
-```markdown
 | # | Building Principle (We prioritise X over Y) | Telos Link (What part of the Outcome this protects) | What This Explicitly Rules Out |
 |---|---|---|---|
-| BP-1 | [When X and Y conflict in scoping or design, X wins] | [Link to Mission Stack / Product Outcome clause] | [Specific shortcut, feature pattern, or architecture we will not build] |
-| BP-2 | ... | ... | ... |
-```
+| BP-1 | *[When X and Y conflict in scoping or design, X wins]* | *[Link to Mission Stack / Product Outcome clause]* | *[Specific shortcut, feature pattern, or architecture we will not build]* |
+| BP-2 | *[To be defined by the team per project]* | *[Link to Mission Stack / Product Outcome clause]* | *[Specific shortcut, feature pattern, or architecture we will not build]* |
 
 Why this matters in practice:
 - **In `Identify`:** Any candidate solution in the Opportunity Solution Tree that violates a Building Principle is disqualified before scoring, no matter how easy it is to ship.
-- **In Delivery (`write-prd`):** When discovery concludes and we write the PRD, Building Principles do not stay behind in the discovery doc — they carry directly into **PRD Section 4 (Constraints)** and **PRD Section 5 (Out of Scope)**.
+- **Escalation Rule:** A Building Principle cannot be waived inside a PRD or sprint planning; waiving one requires re-opening Step Zero with leadership and rewriting the Product Outcome (*Telos*).
+- **In Delivery (`write-prd`):** When discovery concludes and we write the PRD, Building Principles do not stay behind in the discovery doc — Column 2 carries directly into **PRD Section 4 (Constraints)** and Column 3 carries into **PRD Section 5 (Out of Scope)**.
 
 ### 5. The four-tier metric hierarchy
 
@@ -150,7 +149,7 @@ For Discovery Ads:
 
 | Tier | Metric | Role & Decision Rule |
 |---|---|---|
-| **Primary (Causal)** | Incremental partner GMV & incremental ROAS (measured via Ghost Ads / holdout) | Proves the outcome sentence is true. Must be grounded in a counterfactual — attributed ROAS is never sufficient to declare long-term success. |
+| **Primary (Causal)** | Incremental partner GMV & incremental ROAS (measured via Ghost Ads / holdout) | Estimates the causal effect on the outcome sentence against a clean counterfactual — attributed ROAS is never sufficient to declare long-term success. |
 | **Secondary (Proxy)** | Placement CTR, post-click CVR, and effective CPC within experiment window | Faster signal acceptable for Phase 1–2 rollout gating *under the documented assumption* that post-click CVR correlates with incremental conversion on non-search surfaces. |
 | **Guardrail (Co-Primary in Phase 3)** | Platform checkout conversion rate, cart abandonment rate, session exit rate | Must not degrade. **Elevated to co-primary in Phase 3 (Cart)** because 79% of financial upside sits on a surface where degradation damages core commerce. |
 | **Leading Indicator** | Context-free model calibration (ECE) and filter-reset rate immediately following ad exposure (2–4 week window) | Gives early diagnostic signal within weeks. A quarter without a leading indicator is a quarter without a feedback loop. |
@@ -183,7 +182,7 @@ In platform, ML, and adtech work, teams naturally frame opportunities as *system
 Therefore, every opportunity in `Identify` must explicitly state both sides of the coin:
 - **System / Mechanism Gap:** Where the platform or model fails quantitatively.
 - **Customer Situational Trigger:** Who experiences this friction (partner and/or shopper) and in what concrete situation (*"When..."*). This seeds Section 2 of the PRD directly.
-
+ & Target Outcome:** Who experiences this friction (partner and/or shopper), in what concrete situation (*"When..."*), and what measurable outcome they are trying to achieve (*"[Direction verb: Minimize / Increase]..."*). This seeds Section 2.1 (Christensen Job Stories) and Section 2.2 (Ulwick `JTBD-OS-NNN` Outcome Statements)
 **2. Killing the 1:1 Opportunity-to-Solution Anti-Pattern**
 If every opportunity in your tree has exactly one solution beneath it, you have not built an Opportunity Solution Tree — you have built a feature list and retrofitted opportunity labels on top of it. For every validated opportunity, I require **at least two competing interventions** (or an explicit record of **Rejected Alternatives** and why they were ruled out, including any ruled out by our Building Principles). Just like the Silent De-Scope Rule in a PRD, recording rejected solutions in the Master Doc stops stakeholders from re-proposing them three months later.
 
@@ -343,6 +342,21 @@ Appendix
   — Financial model as a belief system (epistemic labels on every assumption)
   — Source materials & falsified hypotheses log
 ```
+
+### Mechanical handoff into the PRD (`write-prd`)
+
+When discovery concludes, the Product Master Doc does not sit in an archive folder while the PM starts a blank PRD from scratch. Every section maps mechanically into the [7-section JTBD PRD](how-i-write-a-prd.md):
+
+| Product Master Doc Artifact | Target Section in the PRD |
+|---|---|
+| Ownership Boundary + Product Outcome (*Telos*) | **Section 1: Define the Product** (customer situation, gap closed, scope boundary) |
+| OST Customer Situational Trigger (*"When..."*) | **Section 2.1: Job Stories** (Christensen situational trigger) |
+| OST Target Customer Outcome (*"[Direction verb]..."*) | **Section 2.2: Outcome Statements** (Ulwick `JTBD-OS-NNN` traceability IDs) |
+| Building Principles (`BP-1..N`, Column 2: Principle) | **Section 4: Identify Assumptions & Constraints** (non-negotiable product/system constraints) |
+| Unresolved `[ASSUMED]` claims (`EPI-NNN`) | **Section 4: Identify Assumptions & Constraints** (discovery debt + implication if wrong) |
+| Building Principles (`BP-1..N`, Column 3: What This Rules Out) + OST Rejected Alternatives | **Section 5: Limit the Scope of Work — Out of Scope** (prevents silent de-scopes) |
+| Kill Switches & Rollback SLAs | **Section 6: Release Criteria** (pre-ship operational readiness gates) |
+| Four-Tier Metric Hierarchy (Primary / Guardrail / Leading Indicator) | **Section 7: Success Metrics** (lagging KPIs paired with 2–4 week leading indicators) |
 
 ---
 

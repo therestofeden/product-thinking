@@ -40,11 +40,12 @@ If they've shared notes, a deck, or a doc — extract what you can and only ask 
 
 Run this before any UIE phase begins. The product outcome sentence (*Telos*) and Building Principles in `Understand` must be *derivable* from this table, not invented independently.
 
-**Ask the PM three questions in sequence:**
+**Ask the PM four questions in sequence:**
 
 1. Why does this product exist? Not what it does — why it exists. What would be worse in the world if this team stopped showing up?
 2. What is the North Star? Is it causally connected to the company's own North Star — or is it a local metric that looks good in team reviews but is orthogonal to what the business actually optimises for?
 3. If you serve more than one type of customer: what does success look like for each side? Where are their interests in tension?
+4. Why now, and at what opportunity cost? Why does this initiative beat the next best alternative for this team's engineering and science capacity right now?
 
 **Build this table together:**
 
@@ -92,12 +93,13 @@ Run this before any UIE phase begins. The product outcome sentence (*Telos*) and
 | # | Building Principle (We prioritise X over Y) | Telos Link (What part of the Outcome this protects) | What This Explicitly Rules Out |
 |---|---|---|---|
 | BP-1 | [To be defined for the project] | [Link to Mission Stack / Outcome] | [Specific shortcut or solution pattern forbidden] |
+*Governance & Escalation Rule:* Any candidate solution in `Identify` that violates a Building Principle is disqualified before scoring. A Building Principle cannot be waived inside a PRD or sprint planning — waiving one requires re-opening Step Zero with leadership and rewriting the Product Outcome (*Telos*).
 
 ### Metric Hierarchy Table Structure
 
 | Category | Role | Rule |
 |---|---|---|
-| Primary (causal) | Proves the outcome sentence is true | Incremental metrics over attributed ones. Grounded in a counterfactual. |
+| Primary (causal) | Estimates the causal effect on the outcome sentence | Incremental metrics over attributed ones. Grounded in a clean counterfactual. |
 | Secondary (proxy) | Acceptable for rollout gating within experiment window | Document the assumption connecting it to primary. |
 | Guardrail | Must not degrade | Elevate to co-primary when a phase concentrates most financial or platform risk. |
 | Leading indicator | Gives signal in 2–4 weeks | Required. A quarter without a leading indicator is a quarter without a feedback loop. |
@@ -112,23 +114,25 @@ Run this before any UIE phase begins. The product outcome sentence (*Telos*) and
 
 A structured Opportunity Solution Tree (OST) where every opportunity:
 - Traces upward to the Product Outcome sentence
-- Pairs the **System Mechanism Gap** with the **Customer Situational Trigger** (*"When [situation]..."* — creating a clean handoff bridge into Section 2 of `write-prd`)
+- Pairs the **System Mechanism Gap** with the **Customer Situational Trigger** (*"When [situation]..."*) and **Target Customer Outcome** (*"[Direction verb]..."* — creating a mechanical handoff bridge into Section 2.1 and 2.2 of `write-prd`)
 - Explores **competing candidate solutions** (plus explicitly recorded **Rejected Alternatives** checked against the Building Principles)
 - Clears Cagan's **Four Risks** gate and names the single **Riskiest Assumption**
 
 ### Opportunity framing — non-negotiable rules
 
 1. **Value gap, not feature:** Call it out every time the PM frames an opportunity as a solution ("Add cart placement" is a solution; "53% of purchase-bound events occur on a surface the product cannot reach" is a value gap).
-2. **Bridge system telemetry to customer situation (JTBD handoff):** Do not let an opportunity remain purely a system metric. Ask: *Who experiences this gap, and in what specific triggering situation ("When...")?* This ensures that when discovery finishes, the validated opportunity translates directly into a Christensen Job Story and Ulwick Outcome Statements in the PRD.
+2. **Bridge system telemetry to customer situation and outcome (JTBD handoff):** Do not let an opportunity remain purely a system metric. Ask: *Who experiences this gap, in what specific triggering situation ("When..."), and what measurable outcome are they trying to achieve?* This ensures that when discovery finishes, the validated opportunity translates directly into a Christensen Job Story and Ulwick Outcome Statements (`JTBD-OS-NNN`) in the PRD.
 3. **Kill the 1:1 Opportunity-to-Solution anti-pattern:** If an opportunity has only one solution beneath it, push the PM to name at least one competing intervention or document the **Rejected Alternatives** (and why they were ruled out — e.g., violating a Building Principle).
 
 ### For each opportunity, require:
 
 1. **System mechanism gap:** What specifically fails in the system/product, with what quantitative magnitude and downstream consequence?
-2. **Customer situational trigger (seeds PRD JTBD):** *When [situational trigger], [customer segment] cannot [accomplish what] because [mechanism].*
-3. **Evidence:** `[KNOWN]` / `[BELIEVED]` / `[ASSUMED]` with source and magnitude.
-4. **Candidate solutions & rejected alternatives:** At least 2 options considered; verify no selected candidate violates the **Building Principles**.
-5. **The Four Risks** (Cagan): Value / Usability / Feasibility / Viability — each rated `H / M / L`. Any `High` without a named mitigation path = **blocker**. Do not advance.
+2. **Customer situational trigger (seeds PRD JTBD Job Story):** *When [situational trigger], [customer segment] cannot [accomplish what] because [mechanism].*
+3. **Target customer outcome (seeds PRD Ulwick `JTBD-OS-NNN`):** *[Direction verb: Minimize / Reduce / Increase / Improve / Eliminate / Ensure] + [metric/object] + [clarifier].*
+4. **Evidence:** `[KNOWN]` / `[BELIEVED]` / `[ASSUMED]` with source and magnitude.
+5. **Candidate solutions & rejected alternatives:** At least 2 options considered; verify no selected candidate violates the **Building Principles**.
+6. **The Four Risks** (Cagan): Value / Usability / Feasibility / Viability — each rated `H / M / L`. Any `High` without a named mitigation path = **blocker**. Do not advance.
+7. **The Four Risks** (Cagan): Value / Usability / Feasibility / Viability — each rated `H / M / L`. Any `High` without a named mitigation path = **blocker**. Do not advance.
 6. **The riskiest assumption:** The single assumption that, if wrong, invalidates the solution-opportunity link entirely.
 
 ### Gate
@@ -158,13 +162,12 @@ Build the scoring table:
 `Solution → Opportunity → Current Evidence → Rung 1 Pre-Build Falsification Gate → Expected Impact (labeled) → Effort → Priority / Phase`
 
 **Ask:** If one phase concentrates most of the financial upside, is the document naming that explicitly? Prior phases must be framed as validation sandboxes that de-risk the high-value phase, not as independent feature launches.
-
-### 2. Kill Switches
-
-For every phase of a phased rollout, require a kill switch before moving on. Not "we'll monitor." A specific metric, a specific number, a specific action, and a named owner.
+tatistical bound, a specific action, and a named owner.
 
 Push back on:
 - "If results are negative" — not a kill switch. What metric, what threshold, what action?
+- Arbitrary cross-surface parity — never anchor a kill switch to raw CTR/CVR parity with a structurally different surface; anchor to unit-economics break-even, calibration bounds, or user guardrail degradation.
+- Uncorrected peeking or slice-hunting — specify whether continuous monitoring uses sequential bounds (e.g., mSPRT) or fixed-horizon evaluation with multiple-testing corrections across segments/devices.
 - Thresholds defined post-experiment — by then the team is anchored to sunk cost.
 - Any undefined kill switch threshold — mark it explicitly as **`TBD — OPEN BLOCKER`** in the Kill Switch table and log it in the Open Risks Register at `High — BLOCKER` severity.
 
@@ -172,9 +175,29 @@ Push back on:
 
 Walk through:
 1. What validation methodology fits each rung? (Offline replay / shadow mode → A/B, geo-experiment, Budget Split for auction changes, Ghost Ads for incrementality)
-2. What is the correct randomisation unit, and is SUTVA preserved? Name the interference mechanism if one exists.
-3. What does the decision rule look like — with concrete numbers?
+2. What is the correct randomisation unit, and is SUTVA preserved? Name the interference mechanism if one exists. Where customer-side guardrails and supply/marketplace mechanics have different interference structures, separate the randomisation units explicitly.
+3. What variance reduction (e.g., CUPED) and decision rules apply — with concrete numbers?
 
+### 4. Open Risks Register
+
+Every significant risk in the document with: `ID / Risk / Severity (H/M/L) / Status / Owner / Next action & deadline`. High severity without a mitigation path = **BLOCKER**, not a risk to monitor.
+
+---
+
+## Handoff Mapping to `write-prd`
+
+When discovery concludes, the Product Master Doc feeds mechanically into the 7-section PRD (`write-prd`):
+
+| Product Master Doc Artifact | Target Section in `write-prd` |
+|---|---|
+| Ownership Boundary + Product Outcome (*Telos*) | **Section 1: Define the Product** |
+| OST Customer Situational Trigger (*"When..."*) | **Section 2.1: Job Stories** (Christensen situational format) |
+| OST Target Customer Outcome (*"[Direction verb]..."*) | **Section 2.2: Outcome Statements** (Ulwick `JTBD-OS-NNN` IDs) |
+| Building Principles (`BP-1..N`, Column 2: Principle) | **Section 4: Identify Assumptions & Constraints** (system/product constraints) |
+| Unresolved `[ASSUMED]` claims (`EPI-NNN`) | **Section 4: Identify Assumptions & Constraints** (discovery debt + implication if wrong) |
+| Building Principles (`BP-1..N`, Column 3: What This Rules Out) + OST Rejected Alternatives | **Section 5: Limit the Scope of Work — Out of Scope** (prevents silent de-scopes) |
+| Kill Switches & Rollback SLAs | **Section 6: Release Criteria** |
+| Four-Tier Metric Hierarchy (Primary / Guardrail / Leading Indicator) | **Section 7: Success Metrics** |
 ### 4. Open Risks Register
 
 Every significant risk in the document with: `ID / Risk / Severity (H/M/L) / Status / Owner / Next action & deadline`. High severity without a mitigation path = **BLOCKER**, not a risk to monitor.
