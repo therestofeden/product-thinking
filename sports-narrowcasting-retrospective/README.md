@@ -19,5 +19,5 @@ The scripts need Python 3 with pandas and matplotlib. They write the PNG and PDF
 - `paper.tex`, `references.bib`: the paper and its bibliography (author-year, natbib).
 - `figures/`: the six figures (PNG and PDF) and the two scripts that draw them (`fig_h1.py` for Figure 1, `make_figures_rest.py` for Figures 2 to 6).
 - `data/`: the CSV and JSON files the scripts read. `data/charts/` holds the chart CSVs, `data/oos/` the Google Trends results, `data/rights_real_terms.csv` the rights series in 2026 prices. The three advertising bounds in Figure 3 are typed into the script, with sources noted there.
-- `Sports-Narrowcasting-Ten-Years-On.pdf`: the built paper.
-- `sports-narrowcasting-ten-years-on.md`: the same paper as Markdown, readable on GitHub.
+- `Sports-Narrowcasting-Ten-Year-Retrospective.pdf`: the built paper.
+- `sports-narrowcasting-retrospective.md`: the same paper as Markdown, readable on GitHub.
