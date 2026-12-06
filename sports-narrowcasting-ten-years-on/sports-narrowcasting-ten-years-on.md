@@ -1,4 +1,4 @@
-# Sports Narrowcasting, Ten Years On: A Product Retrospective of My Bachelor Thesis
+# Sports Narrowcasting: A Ten-Year Retrospective Analysis
 
 *Stefano Restelli · December 2026 · [PDF](Sports-Narrowcasting-Ten-Years-On.pdf)*
 

@@ -1,4 +1,4 @@
-# Sports Narrowcasting, Ten Years On: A Product Retrospective of My Bachelor Thesis
+# Sports Narrowcasting: A Ten-Year Retrospective Analysis
 
 This folder holds a paper by Stefano Restelli (December 2026), a ten-year follow-up to his 2016 bachelor thesis "Sports Narrowcasting". It tests the thesis's two main claims against what happened by 2026: that live sport would move from broadcast to narrowcast, and that over-the-top platforms and large technology companies would buy the rights and pay for them with targeted advertising. Rights values, audience figures and advertising figures are partly trade estimates, company claims or the author's own arithmetic, as marked in the text and in the Limitations section.
 
