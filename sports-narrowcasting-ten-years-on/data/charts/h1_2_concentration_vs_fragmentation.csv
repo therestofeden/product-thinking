@@ -1,0 +1,14 @@
+series,period,value,unit,status,note,source_url
+ESPN linear households,2011,100,millions (approx; 'nearly 100m'),disclosed (Disney filings),peak,https://thedesk.net/2026/11/espn-fewer-cable-tv-customers-served-cord-cutting/
+ESPN linear households,Nov 2025,61,millions,disclosed (Disney filings),prior year in Nov 2026 filing,https://thedesk.net/2026/11/espn-fewer-cable-tv-customers-served-cord-cutting/
+ESPN linear households,Nov 2026,54,millions,disclosed (Disney filings),-11.5% y/y,https://thedesk.net/2026/11/espn-fewer-cable-tv-customers-served-cord-cutting/
+US pay-TV households,2016,96,millions,estimated (Ampere),,https://www.tvtechnology.com/business/mlbs-regional-broadcast-rights-worth-usd1-6b-despite-rsn-disruption
+US pay-TV households,end 2026,65,millions,estimated/projected (Ampere),,https://www.tvtechnology.com/business/mlbs-regional-broadcast-rights-worth-usd1-6b-despite-rsn-disruption
+US streaming households,2016,57,millions,estimated (Ampere),,https://www.tvtechnology.com/business/mlbs-regional-broadcast-rights-worth-usd1-6b-despite-rsn-disruption
+US streaming households,end 2026,112,millions,estimated/projected (Ampere),,https://www.tvtechnology.com/business/mlbs-regional-broadcast-rights-worth-usd1-6b-despite-rsn-disruption
+Sports programs in US top 100 telecasts,2023,96,count,reported (Nielsen via Barrett Media),record; NFL 93 (record),https://barrettmedia.com/2025/12/31/sports-owns-96-of-the-top-100-most-watched-television-programs-in-2025/
+Sports programs in US top 100 telecasts,2024,87,count,reported (Nielsen via Barrett Media),,https://barrettmedia.com/2025/12/31/sports-owns-96-of-the-top-100-most-watched-television-programs-in-2025/
+Sports programs in US top 100 telecasts,2025,96,count,reported (Nielsen via Barrett Media),NFL 84 projected,https://barrettmedia.com/2025/12/31/sports-owns-96-of-the-top-100-most-watched-television-programs-in-2025/
+NFL games in US top 50 telecasts,2016,33,count,reported (Sports Media Watch),top 50 only; not comparable to top-100 series,https://www.sportsmediawatch.com/2017/01/most-watched-sporting-events-2016-nfl-olympics-world-series-nba-college-football/
+MLB teams that lost RSN partner,2022-2026,13,of 30 teams,reported (Ampere via TV Tech),12 after Diamond/Main Street bankruptcies,https://www.tvtechnology.com/business/mlbs-regional-broadcast-rights-worth-usd1-6b-despite-rsn-disruption
+MLB regional rights value,2026,1.6,USD bn (43% of 3.7bn),reported (Ampere via TV Tech),Dodgers+Yankees 23% of regional fees,https://www.tvtechnology.com/business/mlbs-regional-broadcast-rights-worth-usd1-6b-despite-rsn-disruption

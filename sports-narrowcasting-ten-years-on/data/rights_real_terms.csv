@@ -1,0 +1,17 @@
+league,market,cycle,currency,nominal_per_season_bn,cpi_cycle_avg,real_per_season_bn_2026money,games_per_season,nominal_per_game_m,real_per_game_m_2026money,source_key
+Premier League,UK live,2016-19,GBP,1.712,103.33,2.358,168,10.19,14.03,PL-2015
+Premier League,UK live,2019-25,GBP,1.538,119.03,1.839,200,7.69,9.19,SB-2023
+Premier League,UK live,2025-29,GBP,1.6,143.48,1.587,267,5.99,5.94,SB-2023/PL-2023
+Premier League,UK headline incl. highlights,2016-19 (live only headline),GBP,1.712,103.33,2.358,168,10.19,14.03,PL-2015
+Premier League,UK headline incl. highlights,2025-29,GBP,1.675,143.48,1.661,267,6.27,6.22,PL-2023
+Premier League,International (low: 3.1bn),2016-19,GBP,1.033,103.33,1.423,380,2.72,3.75,SB-2019
+Premier League,International (high: 3.82bn),2016-19,GBP,1.273,103.33,1.754,380,3.35,4.61,IWF-2022
+Premier League,International,2019-22,GBP,1.4,109.37,1.822,380,3.68,4.79,SB-2019
+Premier League,International,2022-25,GBP,1.767,128.7,1.953,380,4.65,5.14,IWF-2022
+Premier League,International,2025-28,GBP,2.167,141.96,2.172,380,5.7,5.72,SI-2024
+NFL,US national,2016,USD,6.91,240.01,9.57,267,25.88,35.84,SI-2011/CBS-2014/AW-2016
+NFL,US national,2026,USD,12.3,332.4,12.3,285,43.16,43.16,WIKI-NFL/FOS-2026/FOS-2024
+NBA,US national,2016-17,USD,2.6,240.01,3.601,1230,2.11,2.93,THR-2014
+NBA,US national,2025-26,USD,6.9,321.96,7.124,1230,5.61,5.79,AP-2024
+MLB,US national,2016,USD,1.5,240.01,2.077,2430,0.62,0.85,ESPN-2012
+MLB,US national,2026,USD,2.149,332.4,2.149,2430,0.88,0.88,AXIOS-2025/YB-2026/WIKI-MLB
