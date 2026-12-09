@@ -1,0 +1,298 @@
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{textcomp}
+\usepackage{eurosym}
+\usepackage[a4paper,margin=2.5cm]{geometry}
+\usepackage{microtype}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{graphicx}
+\usepackage[authoryear,round]{natbib}
+\usepackage{xcolor}
+\definecolor{linkblue}{HTML}{1F3A64}
+\usepackage[colorlinks=true,linkcolor=linkblue,citecolor=linkblue,urlcolor=linkblue,
+            pdftitle={Is the Internet an Oligopoly, and Why? A Seven-Year Retrospective Analysis},
+            pdfauthor={Stefano Restelli},breaklinks=true]{hyperref}
+\usepackage{xurl}
+\providecommand{\doi}[1]{}
+\renewcommand{\doi}[1]{doi:~\href{https://doi.org/#1}{\nolinkurl{#1}}}
+
+\emergencystretch=3em
+\setlength{\parskip}{0.4em}
+\setlength{\parindent}{0pt}
+\setlength{\bibsep}{0.4em}
+\renewcommand{\topfraction}{0.9}
+\renewcommand{\bottomfraction}{0.8}
+\renewcommand{\textfraction}{0.08}
+\renewcommand{\floatpagefraction}{0.7}
+\newcolumntype{L}{>{\raggedright\arraybackslash}X}
+
+\title{Is the Internet an Oligopoly, and Why?\\ A Seven-Year Retrospective Analysis}
+\author{Stefano Restelli}
+\date{December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+
+In my 2019 master's thesis I argued that the internet was becoming an oligopoly, and proposed that consumers' acceptance of nudges was one of the reasons. This paper returns to the two questions under that argument: how concentrated digital markets are, and why. In five long series of market shares the leader last changed in 2017, and the firms that led their markets in 2019 still lead them. W.\ Brian Arthur's theory of increasing returns explains this persistence better than the thesis did. Network effects, learning from data and up-front costs make a product more attractive or cheaper as it gains users, and firms protect those returns with paid defaults, leverage across products and acquisitions. When EU law required search choice screens in 2024, Google's share fell by less than one point against comparable countries, which is consistent with users choosing the leader actively rather than staying because it was preset. Increasing returns undermine three assumptions of competition analysis: that a large share reflects a better product, that entry disciplines the leader, and that remedies at the margin can restore competition. Artificial intelligence serves as a test case. Its chip and cloud layers are concentrated and costly to leave. At the model layer few firms compete, but many businesses pay two suppliers, and the leader in sales to businesses changed within three years, which on my reading reflects weak increasing returns.
+
+\end{abstract}
+
+\section{Introduction}\label{sec:1}
+
+In 2019 I completed a master's thesis in Milan, in public and corporate communication, on consumer behaviour, freedom of choice and nudges in the digital economy. It started from a puzzle. The internet was supposed to free consumers, by giving them access to almost unlimited choice, and to free firms, by letting any of them reach any customer. Twenty years later, a few companies led most of its markets.
+
+The thesis made two claims about this. The first was descriptive: online consumption was becoming ``ever more polarized'' towards a few platforms, and the digital market was turning into an oligopoly. The second was an explanation. Faced with more options than they could compare, consumers relied on the defaults, recommendations and other nudges that platforms offered, welcomed the help and, once satisfied, did not switch. Added up across users, I wrote, this loyalty may be one of the reasons for the internet oligopoly.
+
+Reading the thesis again, I find the explanation its weakest part. Almost all the nudges it described act on what people choose within a platform, while the oligopoly concerns which platform they use, and the link between the two was argued rather than measured. The thesis did name the network effect and a ``first-takes-it-all'' phenomenon, and tied the rise of the largest firms to data, but it treated them as background. It did not draw on the theory that had already explained, from the bottom up, how individually sensible choices add up to concentration: W.\ Brian Arthur's work on increasing returns.
+
+This paper leaves the nudges aside and asks the two questions the thesis raised without answering. How concentrated are digital markets, and how long do their leaders stay on top? And why are they concentrated, and why does it matter? For the second I use Arthur's theory, test one of its premises against the choice screens that EU law required from March 2024, and ask which assumptions of standard competition analysis fail when markets work this way. Artificial intelligence, which was not a market in 2019, serves as a test case. My hypothesis for it was that concentration rises with the barriers to entry and with how deep a technology is, meaning how many problems and uses it covers. Section~\ref{sec:5} restates that hypothesis in Arthur's terms.
+
+Before collecting any evidence, I wrote down what would count as right or wrong for the thesis's descriptive claim. The evidence comes from court and regulator findings, company filings, market research and the academic literature. I also ran two analyses of my own on StatCounter's monthly market-share data: the persistence of leaders in five series since 2009, and a comparison of the European Union with similar countries before and after the choice screens. I did the research with AI assistants built on Claude, a model made by Anthropic. Anthropic is one of the firms discussed in Section~\ref{sec:5}, so I give its rivals' figures beside its own and name every source that has a financial stake in it. Reviewers who had not worked on the draft, also AI models built on Claude, looked for errors, checked figures against their sources and tested the structure and the economics of the argument. Section~\ref{sec:7} lists what could not be verified. The shares in this paper measure different things, among them page views, referrals, spending and users, so I do not compare them across markets.
+
+\section{Is it an oligopoly?}\label{sec:2}
+
+\subsection{What I wrote, and what would count}
+
+By leader I mean the firm with the largest share on a given measure, and by oligopoly a market in which a few firms hold most of the share. The first chapter of the thesis argued that the digital market was turning into an oligopoly. It cited Amazon's share of American online sales, put at ``more than 49 percent'', Facebook's 53\% of American social media visits and Google's 90\% of search worldwide. ``If numbers do not lie,'' I concluded, ``the answer is a resounding yes.'' Later it described online consumption as ``ever more polarized'' towards a few platforms. If the claim was right, the same firms would lead in 2026 with similar shares. If it was wrong, shares would have fallen materially or leaders would have changed. I did not define ``materially'' in advance. This paper tests whether leaders persisted, which is weaker than the thesis's claim that polarisation was rising.
+
+\subsection{The same leaders, seven years later}
+
+The firms that led their markets in 2019 still lead them, counting Facebook and Instagram together as Meta. Table~\ref{tab:1} sets the 2019 figures beside the latest ones. Google's share of search referrals worldwide averaged 92.6\% in 2019 and 90.6\% over the twelve months to November 2026, on StatCounter's measure, and a US court found in August 2024 that Google held 89.2\% of American general search. My Amazon figure was wrong when I used it. In June 2019 eMarketer cut its estimate of Amazon's share of American e-commerce from 47\% to 37.7\%, and Marketplace Pulse estimates 35.7\% for 2025, so Amazon's share has been roughly flat.
+
+Shares moved even where leaders did not. Amazon Web Services' share of cloud infrastructure spending fell from 33\% at the end of 2019 to 26\% in the third quarter of 2026, as Microsoft and Google gained. Netflix is still the largest subscription video service in the United States, but on JustWatch's measure of engagement it held 19\% in the third quarter of 2026 against Prime Video's 17\%. In advertising, eMarketer forecast that Google, Meta and Amazon would take 71.9\% of American digital spending in 2025, against 73.9\% in 2020. It also expects Meta's net advertising revenue to pass Google's in 2026, which would be a change of leader.
+
+\begin{table}[t]
+\centering
+\small
+\begin{tabularx}{\textwidth}{@{}l L r r l@{}}
+\toprule
+Market & Leader and measure & 2019 & 2026 & Source \\
+\midrule
+Search & Google, \% of search referrals, world & 92.6 & 90.6 & StatCounter \\
+Browsers & Chrome, \% of page views, world & 63.3 & 69.0 & StatCounter \\
+Mobile systems & Android, \% of mobile page views, world & 75.7 & 69.3 & StatCounter \\
+Social media & Facebook, \% of social referrals, world & 69.1 & 73.6 & StatCounter \\
+Video sharing & YouTube, \% of US adults using it & 73 & 84 & Pew \\
+E-commerce & Amazon, \% of US e-commerce & 37.7 & 35.7 & eMarketer; Marketplace Pulse \\
+Cloud & Amazon, \% of cloud infrastructure spending & 33 & 26 & Synergy \\
+Advertising & Google, Meta and Amazon, \% of US digital & 73.9 & 71.9 & eMarketer \\
+\bottomrule
+\end{tabularx}
+\caption{The leaders of 2019 in 2026. StatCounter figures are the 2019 average and the average of the twelve months to November 2026. YouTube's later figure is for 2025, and Pew changed its survey method in 2023. Amazon's 2019 figure is eMarketer's June 2019 estimate and its later figure Marketplace Pulse's for 2025. Cloud compares the end of 2019 with the third quarter of 2026. Advertising compares 2020 with eMarketer's forecast for 2025.}\label{tab:1}
+\end{table}
+
+\subsection{Leader changes since 2009}
+
+Seven years is a short period. StatCounter's monthly series go back to 2009 for search engines, browsers, social media referrals and operating systems, on mobile devices and across all devices. Figure~\ref{fig:1} plots four of them. I count a change of leader when a new firm holds first place for three months. Under that rule there were four changes in seventeen years, and none since March 2017. Facebook passed StumbleUpon in social referrals in August 2009. Chrome passed Internet Explorer in May 2012. Android passed Nokia's two systems, Symbian and Series 40, among mobile operating systems in August 2012. Across all devices, Android passed Windows in March 2017 as phones overtook computers. Google has led search in every month since the series began. The results are the same under a six-month rule. Under a one-month rule, iOS and Nokia swapped places several times in 2009 and 2010, and Android and Windows several times between 2017 and 2020. Three of the four current leaders, Google, Chrome and Android, belong to one firm, so they are not independent observations of persistence.
+
+National series show more movement than the worldwide ones. On mobile, Naver has had more search referrals than Google in South Korea every month since April 2024, and Yandex and Google have alternated in Turkey since September 2024. Social media is a further exception that the referral data cannot show. Referrals miss most use of TikTok, and Pew found that the share of American adults using TikTok rose from 21\% in 2021 to 37\% in 2025. In November 2025 a US court rejected the Federal Trade Commission's claim that Meta holds a monopoly, because it found that TikTok and YouTube compete with Facebook and Instagram for users' time. The FTC has appealed. Courts have confirmed Google's positions. A US court held in August 2024 that Google had unlawfully maintained monopolies in general search and in search text advertising, and in April 2025 another found that Google had monopolised two markets in advertising technology.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/fig1_leaders.pdf}
+\caption{Claim tested: the leaders of digital markets stay on top.}\label{fig:1}
+\end{figure}
+
+\subsection{Verdict}
+
+Digital markets are concentrated, and their leaders persist. Search is close to a monopoly. Browsers and mobile operating systems are markets in which one firm holds about 70\% and no rival more than a third. Cloud is an oligopoly of three. Social media and streaming are concentrated but contested. In five long series the leader changed four times in seventeen years and not since March 2017, and in search not at all. What the thesis called an oligopoly is better described as persistent leadership, in most markets by a single firm. Its stronger claim, that polarisation was increasing, is not supported: Google's search share has been close to 90\% since 2009.
+
+\section{Why: increasing returns}\label{sec:3}
+
+\subsection{Diminishing and increasing returns}
+
+The standard analysis of markets rests on diminishing returns. A firm that expands eventually meets rising costs or runs out of customers who prefer its product, so the market is shared, and it settles at prices and shares that can be predicted from supply and demand \citep{arthur1996}. Marshall saw in 1890 that if firms became more efficient as they grew, the market would go to whichever firm first got a good start, but static theory could not say which one \citep{arthur2021}.
+
+\citet{arthur1989} showed how this case can be analysed. In his model, adopters arrive one at a time and choose between two technologies. Half of them prefer one technology and half the other, and the order in which they arrive is random. Under constant or diminishing returns the market ends up shared, and its final split can be predicted. Under increasing returns, where each adoption makes a technology more attractive to the next adopter, the market eventually goes to one technology, and which one depends on the order of the early arrivals. Arthur listed four properties of this case (p.~121). The outcome cannot be predicted from preferences and technologies alone. It may be inefficient, because a technology that would have been better if equally developed can be shut out. It is inflexible, because once the market has locked in, the tax or subsidy needed to change future choices grows without limit (p.~122). And it is path-dependent, because small historical events are not averaged away but decide the result. None of this requires irrational adopters: each chooses the best option available at the moment of choice. An experiment with 14,341 participants showed the same process among songs on one website. When participants could see how often others had downloaded each song, success became both more unequal and less predictable \citep{salganik2006}.
+
+Lock-in to a single technology is assured only if returns keep increasing. If the gain from further adoption levels off, some histories end with a shared market \citep[p.~126]{arthur1989}. In a later article for managers, \citet{arthur1996} named three sources of increasing returns in technology markets (p.~103). Up-front costs are large relative to the cost of each additional unit: the first copy of Windows cost Microsoft 50 million dollars, and each further disk 3 dollars. Network effects make a product more valuable as more people use it. Users who invest in learning a product find its next version easier to adopt than a rival's. He added that lock-in lasts only as long as a wave of technology lasts (p.~103), and that firms carry a lead from one product to the next, as Microsoft carried its users from DOS to Windows and then to its online network (p.~106).
+
+\subsection{Increasing returns in digital markets}
+
+The mechanisms discussed in the literature on digital markets fall into two groups. Some are sources of increasing returns, which make a product more attractive or cheaper as it gains users. Others are conduct by which firms buy, protect or extend those returns. Table~\ref{tab:2} lists both, with the strength of the evidence.
+
+Network effects are the classic source. More users make a network more valuable to each new user, and more users on one side of a platform attract more on the other \citep{katz1994,farrell2007}. Their strength varies. In game consoles they were not strong enough to protect the incumbent against an entrant with a small advantage in quality \citep{zhu2012}, and in a market for local services a study found little evidence of them \citep{cullen2021}. They lock a market in only under conditions. Where users can use several platforms at once, or where products differ enough to serve different users, several firms can coexist. The UK's expert panel gives online dating as an example \citep[para.~1.94]{furman2019}, and the EU's expert report makes the size of the incumbent's advantage depend on multi-homing, data portability and interoperability \citep[p.~23]{cremer2019}.
+
+Learning from data is the source that the US court described in search. More users produce more queries and clicks, which improve the results, which attract more users and advertisers, whose spending funds more investment. The court found that thirteen months of Google's data on user interactions equal about seventeen years of Bing's. Learning from search data shows complementarities that favour the largest firm \citep{schaefer2023}. Elsewhere the effect is weaker. Amazon's forecasts improved only with diminishing returns as data accumulated \citep{bajari2019}, and shorter retention of search logs did not measurably worsen search results \citep{chiou2017}. In the model of \citet{hagiu2023}, data give a lasting advantage mainly when learning from one user improves the product for others, and an entrant whose product learns faster can still overtake the leader. Up-front costs, the third source, limit how many firms can afford to enter, and they are spread over a larger base for the leader than for anyone else.
+
+Firms act to protect and extend these returns. Google paid more than 26 billion dollars in 2021 for default placement on browsers and phones, according to the US court, which found that the contracts denied rivals the scale they needed to improve. Search revenue pays for the defaults that bring the queries that improve search. Bing, the default on Microsoft's Edge browser, has about 80\% of search on Edge, which shows how much use a default held by a rival can keep. Firms also carry a lead across products. In 2024 the Court of Justice of the EU upheld the fine on Google for favouring its own shopping service in its search results, and Amazon ranks its own-brand products higher in its search results than similar products \citep{farronato2023}. Acquisitions can keep entrants from reaching the scale at which increasing returns start to work for them. Venture investment fell after acquisitions by Facebook and Google in the same field \citep{kamepalli2020}, and acquisitions by large American technology firms reduced later entry into their targets' markets \citep{koski2026}, although another study found venture deals rising after such acquisitions \citep{prado2022}.
+
+\begin{table}[t]
+\centering
+\small
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}p{2.6cm} L >{\raggedright\arraybackslash}p{2.7cm} L@{}}
+\toprule
+Mechanism & How it works & Evidence & Best single source \\
+\midrule
+\multicolumn{4}{@{}l}{\emph{Sources of increasing returns}} \\
+Network effects & More users make the product more valuable to each new user, or to the other side of the platform & Strong in some markets, weak in others & \citet{zhu2012}; \citet{cullen2021} \\
+Learning from data & More use improves the product, which attracts more use & Strong in search, weak in forecasting & US v.\ Google (2024); \citet{schaefer2023} against \citet{bajari2019} \\
+Up-front costs & Fixed costs spread over more users lower the leader's cost per user & Plausible, little direct estimation & \citet{arthur1996}; \citet{cottier2024} for AI \\
+Switching costs & Users' investment in one product makes its next version easier to adopt than a rival's & Present, size unknown & \citet{syrmoudis2021} \\
+\midrule
+\multicolumn{4}{@{}l}{\emph{Conduct that protects or extends them}} \\
+Paid defaults & Revenue buys the placement that brings the use that earns revenue & Strong & US v.\ Google (2024); Bing on Edge \\
+Ecosystems and leverage & Firms carry a lead in one product to the next & Legal findings, little measurement & Google Shopping (CJEU 2024); \citet{farronato2023} \\
+Acquisitions & Buying entrants keeps them below the scale where returns start to increase & Mixed in sign & \citet{kamepalli2020}, \citet{koski2026}; against: \citet{prado2022} \\
+\bottomrule
+\end{tabularx}
+\caption{Sources of increasing returns in digital markets, conduct that protects or extends them, and the strength of the evidence.}\label{tab:2}
+\end{table}
+
+\subsection{When leaders change}
+
+Arthur's account also says when locked-in leaders fall: when a new wave of technology starts the process again. Two of the four changes in Section~\ref{sec:2} came with a new device, as Android passed Nokia in 2012 and Windows in 2017. The other two did not. Chrome displaced Internet Explorer, the default browser on most computers, while desktop computers still accounted for most page views, and Facebook took the lead in social referrals in 2009, when that market was young. Short video drew social media time away from Facebook after 2018, and AI assistants may now be doing the same for search. A new wave changes the leader, however, only if the incumbent cannot carry its users into it. Google carried search into browsers and phones through Chrome, which it built, and Android, which it bought, and it is now carrying search into AI assistants (Section~\ref{sec:5}). Arthur called this linking and leveraging. In 1996 he proposed that firms which dominate neighbouring technologies should not be allowed a head start when a new market opens \citep[p.~106]{arthur1996}.
+
+\subsection{Default or choice?}
+
+Arthur's account rests on a premise: adopters choose the best option available to them, and the market concentrates because each choice improves the leader. An account based on defaults, close to the one in the thesis, says instead that users stay because the leader is preset. The choice screens that EU law required from March 2024 allow a partial test. If users stayed with Google because it was the default, removing the default and asking them to choose would move many of them. If they chose Google actively, it would move few. Neither result can show whether Google is better on its merits or because of its scale.
+
+The EU has required such screens twice. From 2020 Android phones sold in the European Economic Area asked new users to pick a search engine from a screen whose places rivals bid for until September 2021. Google's share fell by less than two points \citep{decarolis2025}. The same study finds larger falls where local rivals were strong: about 7 points in Russia, after a choice screen, and about 12 points in Turkey, after a change in contracts let phone makers set other defaults. From March 2024 the Digital Markets Act required choice screens for search engines on Android and in Chrome, and for browsers on iPhones and Android phones.
+
+I compared Google's share of search referrals in the 27 EU countries with its share in eight comparable countries where no choice screen was required: the United Kingdom, Switzerland, the United States, Canada, Australia, New Zealand, Singapore and Israel. Figure~\ref{fig:2} shows the result, and Table~\ref{tab:a1} in Appendix~\ref{sec:a} the checks and the reasons for leaving out Japan, South Korea and Turkey. On mobile, Google's share in the EU fell 0.75 points more than in the comparison countries after March 2024 (95\% interval $-1.5$ to $0.0$). This estimate cannot be read as the effect of the screens. The EU was already losing ground against the comparison countries in 2023, and a placebo that pretends the screens arrived in March 2023 gives $-0.59$ points, with a bootstrap p-value of 0.005. Allowing for an EU-specific linear trend, the estimate after March 2024 is $-0.14$ points ($-0.6$ to $+0.3$), and adding South Korea or Turkey to the comparison group turns it positive. \citet{vasquezduque2025}, using the same data source with a different method and comparison group, estimates a fall of 0.56 points for Google. Whatever the screens did to search, it was small. Browser screens moved more users. \citet{akesson2026} find that daily users of Firefox on iPhones in the EU rose by about 113\% relative to other countries from the fifteenth month after the mandate, from a small base. Their data come from Mozilla, and two of the authors work there.
+
+The search results are consistent with active choice, as Arthur's premise requires, and not with a share held mainly by the default. Two further observations bear on the reading. \citet[p.~105]{arthur1996} noted that a new product often has to be two or three times better in some dimension to dislodge a locked-in rival, and a neutral screen offers only the chance to choose among products that lack the leader's scale. And a one-off prompt is not the same as a default held by a rival, which Bing's share on Edge shows can keep users and which is what Google paid to prevent. The Chrome case shows the limit in the other direction: users left the default browser on their computers when they preferred an alternative enough to install it themselves.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/fig2_choice_screens.pdf}
+\caption{Claim tested: if the default keeps users with Google, a choice screen should move them.}\label{fig:2}
+\end{figure}
+
+\subsection{Verdict}
+
+Increasing returns are the better explanation of the persistence in Section~\ref{sec:2}, although the evidence makes this an interpretation rather than a tested result. The returns are documented in search, where a court described them, and weaker or mixed in other markets. The search choice screens are consistent with users choosing the leader actively, and cannot show whether it is better on its merits or because of its scale. Leaders changed when a new device spread or a much better product appeared, and three of the four current leaders belong to the firm that carried its users into the new devices.
+
+\section{Why it is a problem}\label{sec:4}
+
+\subsection{What competition analysis assumes}
+
+Competition analysis relies on three working assumptions that hold under diminishing returns. The first is that the market outcome reflects preferences and costs, so that a large share is evidence that customers prefer what the leader offers. The second is that entry disciplines the leader. If it raises prices or lets quality slip, rivals come in, and in a contestable market, where entry and exit are free and no costs are sunk, even a single firm has to behave as if it faced competitors \citep{baumol1982}. The third is that policy can correct a market at the margin, with a tax, a subsidy, a remedy or a prompt to choose. In Arthur's model the first and third hold under diminishing returns and fail under increasing returns \citep[p.~121]{arthur1989}. The second fails when the costs of entry are sunk and an entrant must also match a quality that comes from scale.
+
+\subsection{A large share is not evidence of merit}
+
+Under increasing returns the winner may owe its position to an early lead rather than to a better product. Arthur therefore warned against any account that assumes the winner's superiority and asks only how it was translated into adoption \citep[p.~127]{arthur1989}. The EU's expert report reached a similar conclusion for platforms. A rival must both beat the incumbent and persuade users to move together, so network effects can keep a better platform from overtaking a worse one \citep[p.~23]{cremer2019}.
+
+Liebowitz and Margolis replied that this kind of failure is rare. They distinguish three degrees of path dependence and argue that only the third, an outcome that is both inefficient and remediable, conflicts with standard economics. It is rare, they argue, because those who would gain from a better standard can pay to bring it about, and the best-known example, the QWERTY keyboard, rests on weak evidence \citep{liebowitz1990,liebowitz1995}. Arthur later accepted that whether a locked-in outcome is inferior depends on the criterion, while maintaining that markets lock in often \citep{arthur2013}.
+
+The digital evidence supports Liebowitz and Margolis on quality and Arthur on lock-in. The US court described Google as having long been the best search engine, and the choice screens are consistent with users preferring it. Both expert reports accept that concentration in these markets can be efficient \citep[p.~23]{cremer2019}\citep[para.~1.118]{furman2019}. The problem lies elsewhere. Because increasing returns make quality depend on scale, the market cannot show whether a rival with the same scale would have been better, and a court or regulator cannot easily separate the leader's merit from the advantage its share gives it.
+
+\subsection{Entry does not discipline the leader}
+
+Contestability requires that an entrant can match the incumbent without sunk costs. In digital markets most of the costs are sunk, and the entrant must also match a quality that comes partly from scale it does not have. The UK panel concluded that these markets ``cannot generally be considered freely contestable'', and that the largest incumbents were not under imminent threat \citep[para.~1.112]{furman2019}.
+
+The usual defence of high shares in such markets is that firms compete for the market rather than in it. In software and internet industries, Evans and Schmalensee argued, leadership is won in a series of races. A leader's share reflects the current quality of its product rather than durable assets, so it lasts only until a better product wins the next race \citep{evans2002}. The defence predicts that leaders change, which can be checked. In nineteen markets for computer hardware, software and services between 1982 and 1999, leaders lasted about 3.8 years on average, and most changes of leader went to a challenger with better quality \citep{tellis2009}. Network effects delayed displacement but did not prevent it. In the five series of Section~\ref{sec:2} there were four changes of leader in seventeen years and none in the last nine, and search had the same leader throughout. The Stigler committee observed that the largest firms kept their shares and margins through the move to mobile \citep[p.~78]{stigler2019}. The UK panel concluded that competition for the market could not be counted on by itself to solve the problems of tipping \citep[p.~4]{furman2019}, and the EU report that authorities should protect it, treating as suspect any conduct by a dominant platform that blocks rivals from reaching a critical mass of users \citep[p.~5]{cremer2019}. The serial races that Evans and Schmalensee described fit the software markets of the 1980s and 1990s better than the platform markets since.
+
+\subsection{Remedies at the margin do not undo lock-in}
+
+Once a market has locked in, Section~\ref{sec:3} noted, the tax or subsidy needed to change future choices grows without limit. It follows that policy is cheapest before a market tips. The remedies of the last few years have changed shares little, although lock-in is not the only possible reason: if users prefer the leader, no remedy should move them. Since 2023 the European Commission has designated six gatekeepers under the Digital Markets Act and fined Apple, Meta and Google for non-compliance, and the CMA has found that Google has strategic market status in search and that Apple and Google have it in mobile platforms. The US remedies of September 2025 banned exclusive default contracts but let Google keep paying for placement, and required it to share some search data with qualified rivals. Data portability works poorly in practice \citep{syrmoudis2021}. Sharing data with rivals has a weakness of its own. In the model of \citet{hagiu2023}, firms that expect to be made to share invest less in winning users in the first place, and sharing helps consumers mainly when the rival is far behind. The EU report proposed placing on dominant platforms the burden of showing that their conduct is pro-competitive \citep[p.~51]{cremer2019}, and the UK panel a code of conduct with data mobility and interoperability \citep{furman2019}. Both kinds of rule now act on markets that had tipped years before, which is why the AI markets of Section~\ref{sec:5} matter now.
+
+\subsection{What harm, if the product is free?}
+
+Standard tests of harm look for higher prices, and consumers pay nothing for search, browsers or social networks. The EU report argues that market shares are often a poor guide to power when a service is free, and that analysis should turn to quality, data and attention \citep[pp.~44--49]{cremer2019}. Arthur expected monopoly pricing to be rarely the main worry in technology markets, because firms win them by discounting and a low price, once established, is hard to raise \citep[p.~106]{arthur1996}. He saw arguments on both sides. A single standard is convenient, and a firm whose product locked in because it was better has earned its position. Against this, a locked-in product can hold back better alternatives, and a lead carried over from a neighbouring market is unfair to rivals that had to earn theirs. The evidence bears on both concerns. Markups in digital-intensive sectors are higher and have risen faster than elsewhere \citep{calligaris2018}. The evidence on acquisitions is mixed, and the Stigler committee judged the evidence of a ``kill zone'' around the largest firms suggestive but not conclusive \citep[pp.~77--78]{stigler2019}. The self-preferencing described in Section~\ref{sec:3} is the leverage Arthur warned about. Concentration figures alone say little about harm \citep{berry2019}, so the case against locked-in leaders rests on the harms that price tests miss.
+
+\subsection{Verdict}
+
+Increasing returns do not make concentration harmful in itself. They break the link that standard analysis draws between a large share and a good product, they weaken the discipline of entry, and they make remedies weak once a market has tipped. The defence that firms compete for the market predicts changes of leader that the series of Section~\ref{sec:2} have not shown since 2017. Whether the leaders' products are worse than the alternatives would have been, the evidence cannot say. If they were, the market would not show it, and remedies applied afterwards would do little.
+
+\section{Artificial intelligence as a test case}\label{sec:5}
+
+\subsection{The hypothesis in Arthur's terms}
+
+Since 2022 a few firms have come to design the chips, run the data centres and train the largest models on which many others build. My hypothesis for this market was that the deeper a technology is, the more problems and uses it covers, the more concentrated its market. In Arthur's terms depth does two separate things. It raises up-front costs, because a model that covers many uses costs more to build, and that limits how many firms can enter. \citet{korinek2025} argue that economies of scale and scope in computing power, data and talent push AI towards concentration. Whether the leader then stays depends on something else: whether each new user makes the product better for the next one, or harder to leave. If every frontier model can do most tasks and nothing ties a customer to one, models become substitutes, and bounded returns can leave a market shared.
+
+The literature divides on which effect dominates. \citet{narechania2022} argues that some machine-learning applications may be natural monopolies, where fixed and computing costs are very high and use keeps improving the product, but notes that shared infrastructure, public data and differentiated products can keep several firms in a market. \citet{goldstein2026} argue that AI is not a natural monopoly, because near-frontier models cost far less to train than frontier ones and recent progress comes more from reinforcement learning than from user data, while accepting that chips and cloud are more concentrated than models. The CMA warned in 2024 that foundation-model markets could tip where returns to data, personalisation or network effects are high, and found these features in some uses but not others. I restated the hypothesis after collecting the AI data, so the comparison of layers that follows, summarised in Figure~\ref{fig:3}, is a reading rather than a test of a prior prediction.
+
+\subsection{The base of the stack}
+
+The physical layers look most like the platform markets of 2019. Epoch AI estimates that Nvidia designed 95.5\% of the new AI computing power installed in 2022, about 65\% in 2024 and 2025, and about 75\% in 2026, a figure that includes projected quarters. Google's own chips, the main alternative, have accounted for between 14\% and 20\% each year since 2023. In cloud infrastructure, Amazon, Microsoft and Google together held 61\% of spending in the third quarter of 2026, although Amazon's share fell by a fifth after 2019 (Section~\ref{sec:2}).
+
+Nvidia's position shows all three of Arthur's sources. Its chips carry large up-front design costs. Its software is the standard on which most AI code is written, so in Arthur's terms each developer who writes for it makes it more useful to the next, and the skills engineers build on it carry over to Nvidia's next chip more easily than to a rival's. Switching costs at these layers are high but have begun to fall for the largest buyers. The largest model developers have signed compute contracts worth hundreds of billions of dollars with the cloud providers, and the FTC's staff found in January 2025 that such partnerships may raise switching costs for model developers. Yet Anthropic trains and serves its models on chips from three designers, and Microsoft gave up its right of first refusal on OpenAI's computing needs in October 2025.
+
+\subsection{The model layer}
+
+At the model layer up-front costs are high and increasing returns are weak. The cost of training a frontier model has grown about 2.4 times a year \citep{cottier2024}, so few firms can enter at the frontier. Yet the best open-weight models, whose parameters anyone can download and most of which now come from Chinese developers, have trailed the best closed models by about four months during 2026, according to Epoch. An advantage that others match within months does not compound in the way Arthur's model requires. Nor is serving a model almost free, as serving a search page is: the CMA noted in 2023 that running a foundation model has a non-negligible cost for each use.
+
+The market for models sold to businesses is concentrated and changed leader. The most independent evidence comes from Ramp, a payments company whose data cover the card and bill payments of tens of thousands of American businesses, skewed towards smaller firms. I found no stake of Ramp's own in either developer. In May 2026 Anthropic passed OpenAI in the share of these businesses paying for it, 34.4\% against 32.3\%, and in October 2026 the figures were 44.7\% and 40.5\%. Measured by spending on tokens in late November 2026, Anthropic took 60.7\% and OpenAI 35.2\%. Menlo Ventures, which is an investor in Anthropic, put OpenAI at 50\% of enterprise use at the end of 2023, and in 2026 put Anthropic at 55\% of spending, OpenAI at 31\% and Google at 9\%. The two sources disagree on Google, which takes 1.7\% of token spending on Ramp's data. In October 2026, 56.8\% of the businesses in Ramp's data paid for some AI model. On my own calculation, and assuming the shares are of all businesses, the two leaders' shares add up to 85.2\%, so at least half of the businesses paying for AI pay both. This multi-homing is what both 2019 expert reports named as a check on tipping. The CMA heard in 2023 that businesses could switch between foundation models and use several at once with relative ease, and said it was unclear whether this would last.
+
+Increasing returns could still form at this layer. An assistant that remembers a user's work, tools built for one provider's interfaces, and agents that run inside one firm's software would all make the next use of the same model easier than a switch. In the model of \citet{hagiu2023}, learning from a user's own data creates a switching cost that grows over time, and the CMA warned that customisation could make leaving costlier unless the data can be moved. In 2019 the UK panel expected the large incumbents to lead in AI because they held the data \citep[para.~1.115]{furman2019}. The expectation holds for chips, cloud and consumer distribution. In models sold to businesses the two leaders are not the platforms of 2019, although both depend on those platforms' clouds and investment.
+
+\subsection{The consumer layer}
+
+For consumers the leader has not changed, but its share has fallen fast. Similarweb estimates that ChatGPT's share of visits to generative AI websites fell from about 76\% in June 2025 to about 53\% in May 2026, as Gemini rose from under 9\% to about 27\% and Claude from about 2\% to about 9\%. Sensor Tower's measure put ChatGPT at 46.4\% in May 2026, Gemini at 27.7\% and Claude at 10.3\%. Google grew Gemini through both quality and distribution. Gemini 3 Pro reached first place on the LMArena leaderboard in November 2025, and Google placed Gemini in Search, Android, Chrome and its office software. This is the linking and leveraging of Section~\ref{sec:3}: the firm with the most distribution from the last wave is carrying it into the next. The US remedies of September 2025 bar Google from exclusive contracts for the Gemini app, and in June 2026 the European Commission imposed interim measures against Meta's restriction of rival assistants on WhatsApp.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/fig3_ai_stack.pdf}
+\caption{Claim tested (2026 hypothesis, restated): AI markets stay concentrated where increasing returns are strong.}\label{fig:3}
+\end{figure}
+
+\subsection{Verdict}
+
+AI is concentrated at its base, about as much as the platform markets of 2019, and less locked in above it. Where switching is costly, in chips and cloud, the leaders have kept their positions while their shares fell. In models sold to businesses, up-front costs keep the number of firms small, but increasing returns are weak, many customers use both leaders, and the order of the two leaders changed within three years. Among consumers, the leader's share is falling, and the firm gaining most is the one that carries the most distribution from the last wave. On this reading depth explains how few firms there are, and increasing returns explain whether the leader stays. That is my reading of four data sources, not a measured relation.
+
+\section{Answers and predictions}\label{sec:6}
+
+Digital markets are concentrated, and their leaders persist. In five long series of market shares the leader has not changed since 2017, and Google has led search throughout. What the thesis called an oligopoly is better described as persistent leadership, in most markets by a single firm.
+
+Increasing returns are the better explanation of that persistence. Network effects, learning from data and up-front costs make a product more attractive or cheaper as it gains users, and paid defaults, leverage across products and acquisitions protect and extend those returns. The search choice screens are consistent with users choosing the leader actively. Leaders changed when a new device or a much better product arrived, unless the incumbent carried its users into the new device. The thesis named the network effect and the role of data and treated them as background. On the evidence here, they were the better explanation.
+
+This matters because increasing returns break three working assumptions of competition analysis. A large share is no longer evidence of a better product, entry no longer disciplines a leader whose rivals face sunk costs and a quality gap that comes from scale, and remedies at the margin do little once a market has tipped. The defence that firms compete for the market predicts changes of leader that have not occurred since 2017. For policy, the account points to acting before a market tips and at the boundary between waves, where a leader can carry its users into the next market. For someone building products, it places advantage in the increasing returns a product generates and in control of the default, more than in design within the product. In AI the same reasoning predicts concentration at the base of the stack and contest above it, which is what the data show so far.
+
+I built this account after seeing the outcomes, so it earns credit only if its predictions hold. It makes three that could fail. First, two years after Japan's choice screens took effect in December 2025, a comparison like the one in Section~\ref{sec:3} will find that Google's share of mobile search referrals in Japan fell by less than two points relative to comparable countries. Second, by the end of 2028 the leading supplier of models to American businesses on Ramp's measure of firms paying will have changed at least once more for three consecutive months, while Nvidia will still design more than half of new AI computing power on Epoch's estimates. Third, by the end of 2028 assistants distributed by firms that own an operating system, a search engine or a messaging app will together hold a larger share of consumer use than in May 2026, on Similarweb's or Sensor Tower's measures, and ChatGPT a smaller one.
+
+\section{Limitations}\label{sec:7}
+
+Arthur's model is a theory of adoption, not an estimate. I did not measure the strength of any source of increasing returns, and the evidence on each comes from other studies, often of a single market. Reading the persistence of leaders as lock-in, rather than as the continuing superiority of their products, is an interpretation that the data allow but do not prove.
+
+StatCounter counts page views and referrals on the websites that use its tracking code, not users or queries, and its worldwide shares weight countries by their traffic. The social media series measures referrals from social sites to other websites, which misses most use of TikTok and of messaging apps. StatCounter reclassified Nokia's systems in 2012, and the count of leader changes depends on the three-month rule and on the five series for which long data exist. The choice-screen comparison uses unweighted country averages of a share of referrals, which a rising share of iPhones in the EU sample also affects, and its window ends in November 2025.
+
+The AI figures are the weakest in the paper. Enterprise shares come from card data skewed towards smaller companies and from a survey by an investor in one of the firms, and the survey changed its basis from use to spending in 2025. Consumer shares come from web-visit and app panels that miss assistants built into other products. Epoch's chip shares for 2026 include projections. Anthropic built the research assistants and the reviewers, and its shares are reported here.
+
+Several court decisions, including the US Google and Meta rulings, I read through summaries by law firms, the Congressional Research Service and the press rather than in full, and the court's account of data in search and the figure for Bing's share on Edge come from such summaries. Some market figures come from trade press citing research firms whose reports I could not open. I read Arthur's papers and the EU and UK expert reports in full, and the CMA's reports, Narechania's article and the Stigler report in the parts cited. I read Baumol's paper only through a secondary summary, Evans and Schmalensee's chapter, the study by Tellis and colleagues and Goldstein and Salib's essay through automated summaries of their full texts, and Hagiu and Wright's model in its 2020 working-paper version. Several of the empirical studies in Sections~\ref{sec:3} and \ref{sec:5}, among them those by Zhu and Iansiti, Kamepalli and colleagues, Prado and Bauer, Decarolis and colleagues and Akesson and colleagues, I read through their abstracts or summaries of their results. The research notes in the repository record how each source was read.
+
+\bibliographystyle{plainnat}
+\bibliography{references}
+
+\subsection*{Primary documents and data}
+
+StatCounter Global Stats, monthly browser, search engine, operating system and social media series by country and worldwide, downloaded 9 December 2026. Epoch AI, AI Chip Sales and Notable AI Models datasets, downloaded 9 December 2026; Epoch AI data insights on open-weight models (May 2026). United States v.\ Google LLC, D.D.C., liability opinion (5 August 2024) and remedies opinion (2 September 2025), as summarised by Simpson Thacher, Jenner \& Block, the Congressional Research Service (LSB11362) and Tech Policy Press. United States v.\ Google LLC (advertising technology), E.D.\ Va., liability opinion (17 April 2025) and remedies (2 September 2026), and US Department of Justice release of 16 September 2026. FTC v.\ Meta Platforms, D.D.C.\ (18 November 2025), as summarised by Skadden. FTC staff report on AI partnerships and investments (17 January 2025). UK Competition and Markets Authority, \emph{AI Foundation Models: Initial Report} (18 September 2023), and \emph{AI Foundation Models: Update Paper} and technical update report (April 2024). European Commission, DMA gatekeeper designations (6 September 2023) and non-compliance decisions (23 April 2025; 23 July 2026); interim measures on Meta's WhatsApp policy, IP/26/1276 (June 2026). Court of Justice of the EU, Case C-48/22 P, Google Shopping (10 September 2024). UK Competition and Markets Authority, Mobile Ecosystems Market Study (June 2022) and strategic market status decisions on Google search (10 October 2025) and mobile platforms (22 October 2025). Synergy Research Group, cloud market releases (February 2020; via TechInsights, October 2026). eMarketer estimates of Amazon's US e-commerce share (June 2019; forecast for 2025) and of US digital advertising shares (forecasts of July 2025 and 2026). Marketplace Pulse (2025). Pew Research Center, social media use (2019, 2025). JustWatch (Q3 2026). Nielsen, The Gauge (August 2026). Meta, third-quarter 2026 results. Jones Day report on the Bundeskartellamt's Amazon decision (February 2026). Counterpoint Research, foundry market share (November 2026). IDC, as reported by Khaleej Times (April 2026). Menlo Ventures, \emph{The State of Enterprise AI} (2024, mid-2025 and November 2026 reports). Ramp AI Index (October and November 2026) and TechCrunch on Ramp data (13 May 2026). Similarweb, generative AI statistics (2025, 2026). Sensor Tower, \emph{State of AI 2026}, as reported by TechCrunch (16 June 2026). Microsoft, ``The next chapter of the Microsoft--OpenAI partnership'' (28 October 2025). Fast Company on AI chip platforms (5 December 2025). Axios on the Apple and Google Gemini agreement (13 January 2026). Google, AI Overviews launch announcements (May 2024; March 2025). MacRumors on Eddy Cue's testimony (1 May 2024).
+
+\appendix
+\section{Robustness of the choice-screen estimate}\label{sec:a}
+
+\begin{table}[h]
+\centering
+\small
+\begin{tabularx}{\textwidth}{@{}L r l@{}}
+\toprule
+Specification (mobile search, EU-27 against comparison countries) & Estimate & 95\% interval or p-value \\
+\midrule
+Main, eight comparison countries, January 2021 to November 2025 & $-0.75$ & $-1.53$ to $+0.02$ \\
+\quad wild cluster bootstrap; randomisation inference & & p = 0.085; p = 0.09 \\
+With an EU-specific linear trend & $-0.14$ & $-0.57$ to $+0.30$ \\
+Trend estimated before March 2024 only & $-0.15$ & $-0.93$ to $+0.63$ \\
+Short window, from March 2023 & $-0.35$ & $-1.05$ to $+0.35$ \\
+Placebo date, March 2022 & $-0.31$ & bootstrap p = 0.018 \\
+Placebo date, March 2023 & $-0.59$ & bootstrap p = 0.005 \\
+Placebo date, March 2023, with EU-specific trend & $-0.57$ & bootstrap p = 0.006 \\
+Adding Japan to the comparison group & $-1.52$ & $-3.14$ to $+0.11$ \\
+Adding South Korea & $+2.22$ & $-3.52$ to $+7.96$ \\
+Adding Turkey & $+1.16$ & $-2.58$ to $+4.90$ \\
+Adding Japan, South Korea and Turkey & $+2.62$ & $-3.06$ to $+8.30$ \\
+Dropping Czechia, where Seznam is a strong local rival & $-0.77$ & $-1.55$ to $+0.02$ \\
+Adding Norway to the treated group & $-0.76$ & $-1.53$ to $+0.01$ \\
+\bottomrule
+\end{tabularx}
+\caption{Robustness of the choice-screen estimate. Percentage points of Google's share of mobile search referrals, StatCounter data, two-way fixed effects, standard errors clustered by country unless a p-value is shown. Bootstrap p-values use a wild cluster restricted bootstrap with Webb weights (4,999 draws). Randomisation inference draws 2,000 sets of eight comparison countries from the 35 in the main sample.}\label{tab:a1}
+\end{table}
+
+Japan, South Korea and Turkey are left out of the main comparison because Google's share moved there for reasons of their own: Naver's rise in Korea and Yandex's in Turkey took tens of points from it, and in Japan Google gained against Yahoo Japan, which uses Google's search technology. In the average EU country about 96\% of mobile search referrals went to Google in 2025, from 87\% in Czechia to 99\% in Hungary. A proxy for the browser screens on iPhones, Safari's share of mobile page views divided by iOS's share, showed no change specific to the EU, unlike Akesson and colleagues' usage data. I give it little weight, because it cannot separate Safari from other browsing on iPhones in StatCounter's classification.
+
+\end{document}

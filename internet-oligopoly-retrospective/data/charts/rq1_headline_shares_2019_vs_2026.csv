@@ -1,0 +1,17 @@
+market,metric,geography,value_2019,date_2019,source_2019,value_2026,date_2026,source_2026,source_type,url_2019,url_2026,note
+General search,Google share of search referrals,World,92.63,2019 annual,StatCounter via searchlab.nl,91.05,Oct 2026,StatCounter via searchlab.nl,traffic-measurement firm via secondary site,https://searchlab.nl/en/statistics/search-engine-market-share-statistics-2026,https://searchlab.nl/en/statistics/search-engine-market-share-statistics-2026,"Thesis cited 89.95% (US, p.17). Court found 89.2% US general search (94.9% on mobile), Aug 2024. Another analyst holds the full StatCounter series."
+General search,Google share on mobile,World,,,,96.35,Oct 2026,StatCounter via searchlab.nl,traffic-measurement firm via secondary site,,https://searchlab.nl/en/statistics/search-engine-market-share-statistics-2026,Desktop series break Aug-Sep 2026
+Browsers,Chrome share,World all platforms,,,UNVERIFIED (not retrieved),69.63,Nov 2026,StatCounter,traffic-measurement firm,,https://gs.statcounter.com/browser-market-share/all/worldwide,Safari 16.24; Edge 5; Firefox 2.48; Samsung 2.01
+Mobile OS,Android share,World mobile+tablet,,,UNVERIFIED (not retrieved),68.6,Sep 2026,StatCounter,traffic-measurement firm,,https://gs.statcounter.com/os-market-share/mobile-tablet/worldwide/,iOS 31.37
+Social,Facebook share of US social media visits,US,53.26,2019,Thesis p.17,,,UNVERIFIED (not retrieved),,,,Use other analyst's StatCounter series
+Social,Share of US adults using YouTube,US,73,Feb 2019,Pew Research,84,Feb-Jun 2025,Pew Research,survey (research institute),https://www.pewresearch.org/internet/fact-sheet/social-media/,https://www.pewresearch.org/internet/2025/11/20/americans-social-media-use-2025/,Mode change 2023 limits comparability
+Social,Share of US adults using Facebook,US,,,UNVERIFIED (Pew 2019 not retrieved),71,Feb-Jun 2025,Pew Research,survey,,https://www.pewresearch.org/internet/2025/11/20/americans-social-media-use-2025/,
+Social,Share of US adults using Instagram,US,,,,50,Feb-Jun 2025,Pew Research,survey,,https://www.pewresearch.org/internet/2025/11/20/americans-social-media-use-2025/,40% in 2021
+Social,Share of US adults using TikTok,US,,,,37,Feb-Jun 2025,Pew Research,survey,,https://www.pewresearch.org/internet/2025/11/20/americans-social-media-use-2025/,21% in 2021
+Social,Meta family daily active people,World,,,,3.64bn,Sep 2026,Meta Q3 2026 results,company filing,,https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Third-Quarter-2026-Results/default.aspx,+3% y/y
+TV/streaming,Netflix share of demand for US SVOD digital originals,US,63.1,Q1 2019,Parrot Analytics,,,,research firm,https://www.parrotanalytics.com/insights/united-states-svod-tv-market-share-q1-2019,,Demand-based; not comparable to engagement shares
+TV/streaming,Netflix share of SVOD engagement (JustWatch),US,,,,19,Q3 2026,JustWatch via MacTech,research firm via trade press,,https://www.mactech.com/2026/10/06/justwatch-hulu-climbs-to-13-market-share-as-apple-tv-posts-strongest-annual-growth-justwatch-reports/,Prime Video 17; Disney+ 14; Apple TV 13; Hulu 13; HBO Max 11
+TV viewing,YouTube share of US TV watch time,US,,,,15.8,Aug 2026,Nielsen The Gauge via Tubefilter,audience-measurement firm via trade press,,https://www.tubefilter.com/2026/10/22/nielsen-the-gauge-youtube-record-watch-time-share-us-tv/,Netflix 7.7
+E-commerce,See rq1_us_amazon_ecommerce_share.csv,,,,,,,,,,,
+Digital ads,See rq1_us_digital_ad_share.csv,,,,,,,,,,,
+Cloud,See rq1_cloud_share.csv,,,,,,,,,,,

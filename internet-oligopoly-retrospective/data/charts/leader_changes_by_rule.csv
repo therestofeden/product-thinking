@@ -1,0 +1,19 @@
+market,rule_months,n_changes,changes
+Search engines,1,0,
+Search engines,3,0,
+Search engines,6,0,
+Browsers,1,1,IE->Chrome 2012-05
+Browsers,3,1,IE->Chrome 2012-05
+Browsers,6,1,IE->Chrome 2012-05
+Mobile operating systems,1,7,SymbianOS->iOS 2009-03; iOS->SymbianOS 2009-05; SymbianOS->iOS 2009-07; iOS->SymbianOS 2009-08; SymbianOS->iOS 2010-02; iOS->SymbianOS 2010-03; SymbianOS->Android 2012-05
+Mobile operating systems,3,1,SymbianOS->Android 2012-05
+Mobile operating systems,6,1,SymbianOS->Android 2012-05
+"Mobile operating systems, Nokia combined",1,7,Nokia->iOS 2009-03; iOS->Nokia 2009-05; Nokia->iOS 2009-07; iOS->Nokia 2009-08; Nokia->iOS 2010-02; iOS->Nokia 2010-03; Nokia->Android 2012-08
+"Mobile operating systems, Nokia combined",3,1,Nokia->Android 2012-08
+"Mobile operating systems, Nokia combined",6,1,Nokia->Android 2012-08
+"Operating systems, all devices",1,9,Windows->Android 2017-03; Android->Windows 2017-11; Windows->Android 2017-12; Android->Windows 2018-10; Windows->Android 2018-12; Android->Windows 2019-04; Windows->Android 2019-06; Android->Windows 2020-10; Windows->Android 2020-11
+"Operating systems, all devices",3,1,Windows->Android 2017-03
+"Operating systems, all devices",6,1,Windows->Android 2017-03
+Social media referrals,1,1,StumbleUpon->Facebook 2009-08
+Social media referrals,3,1,StumbleUpon->Facebook 2009-08
+Social media referrals,6,1,StumbleUpon->Facebook 2009-08

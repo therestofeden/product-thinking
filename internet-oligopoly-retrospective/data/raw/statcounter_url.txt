@@ -1,0 +1,1 @@
+https://gs.statcounter.com/ai-chatbot-market-share/all/worldwide/chart.php?device=All%20Platforms&device_hidden=all&multi-device=true&statType_hidden=ai_chatbot&region_hidden=ww&granularity=monthly&statType=AI%20Chatbot&region=Worldwide&fromInt=202401&toInt=202611&fromMonthYear=2024-01&toMonthYear=2026-11&csv=1

@@ -1,0 +1,1288 @@
+market,date,leader,leader_share,second,second_share,hhi
+Search engines,2009-01,Google,90.25,Yahoo!,5.91,8184.165300000001
+Search engines,2009-02,Google,89.69,Yahoo!,5.74,8083.7402
+Search engines,2009-03,Google,89.14,Yahoo!,6.01,7988.6612000000005
+Search engines,2009-04,Google,89.91,Yahoo!,5.47,8119.675899999998
+Search engines,2009-05,Google,89.86,Yahoo!,5.25,8108.7329
+Search engines,2009-06,Google,89.85,Yahoo!,5.14,8110.506799999999
+Search engines,2009-07,Google,89.28,Yahoo!,5.17,8011.0650000000005
+Search engines,2009-08,Google,89.62,Yahoo!,4.82,8068.319700000001
+Search engines,2009-09,Google,90.6,Yahoo!,4.34,8238.135099999998
+Search engines,2009-10,Google,90.86,Yahoo!,4.08,8283.4508
+Search engines,2009-11,Google,91.43,Yahoo!,3.93,8384.099999999999
+Search engines,2009-12,Google,91.3,Yahoo!,3.87,8361.518
+Search engines,2010-01,Google,90.86,Yahoo!,4.08,8284.0241
+Search engines,2010-02,Google,90.6,Yahoo!,4.14,8238.940199999997
+Search engines,2010-03,Google,90.67,Yahoo!,4.15,8251.054299999998
+Search engines,2010-04,Google,90.53,Yahoo!,4.22,8226.3273
+Search engines,2010-05,Google,90.6,Yahoo!,4.22,8238.757
+Search engines,2010-06,Google,90.25,Yahoo!,4.32,8177.716299999999
+Search engines,2010-07,Google,90.79,Yahoo!,3.81,8271.237800000003
+Search engines,2010-08,Google,91.44,Yahoo!,3.58,8385.562900000003
+Search engines,2010-09,Google,91.59,Yahoo!,3.46,8412.272500000001
+Search engines,2010-10,Google,91.41,Yahoo!,3.54,8380.178
+Search engines,2010-11,Google,91.13,Yahoo!,3.84,8330.849599999998
+Search engines,2010-12,Google,90.82,Yahoo!,4.02,8276.419899999999
+Search engines,2011-01,Google,90.4,bing,4.12,8204.599800000002
+Search engines,2011-02,Google,90.23,bing,4.22,8174.431100000002
+Search engines,2011-03,Google,90.41,bing,4.07,8205.7801
+Search engines,2011-04,Google,90.61,bing,3.84,8239.336199999998
+Search engines,2011-05,Google,91.07,bing,3.68,8319.718199999998
+Search engines,2011-06,Google,91.61,Yahoo!,3.44,8414.310299999997
+Search engines,2011-07,Google,91.4,Yahoo!,3.44,8376.7921
+Search engines,2011-08,Google,91.33,Yahoo!,3.53,8364.158599999999
+Search engines,2011-09,Google,91.25,Yahoo!,3.59,8350.773200000001
+Search engines,2011-10,Google,91.2,Yahoo!,3.59,8342.117
+Search engines,2011-11,Google,91.55,bing,3.42,8405.105599999999
+Search engines,2011-12,Google,91.77,bing,3.34,8444.219299999997
+Search engines,2012-01,Google,91.98,bing,3.33,8482.063100000001
+Search engines,2012-02,Google,92.2,bing,3.24,8521.910200000002
+Search engines,2012-03,Google,92.41,Yahoo!,3.14,8559.470699999998
+Search engines,2012-04,Google,92.14,bing,3.26,8511.237
+Search engines,2012-05,Google,92.46,Yahoo!,3.15,8568.8617
+Search engines,2012-06,Google,92.24,bing,3.02,8526.432700000001
+Search engines,2012-07,Google,91.75,bing,2.96,8435.7844
+Search engines,2012-08,Google,91.64,bing,2.95,8415.748100000003
+Search engines,2012-09,Google,91.63,bing,2.9,8413.3556
+Search engines,2012-10,Google,91.26,bing,3.12,8347.353600000004
+Search engines,2012-11,Google,91.28,bing,3.06,8350.406200000001
+Search engines,2012-12,Google,91.05,bing,2.98,8308.486499999999
+Search engines,2013-01,Google,91.0,Yahoo!,2.94,8299.3117
+Search engines,2013-02,Google,90.24,bing,3.28,8165.6567
+Search engines,2013-03,Google,90.51,bing,3.26,8214.3745
+Search engines,2013-04,Google,90.78,bing,3.29,8262.753
+Search engines,2013-05,Google,90.86,bing,3.4,8277.155899999998
+Search engines,2013-06,Google,90.59,bing,3.44,8228.6921
+Search engines,2013-07,Google,90.54,bing,3.51,8220.491200000004
+Search engines,2013-08,Google,90.77,bing,3.41,8260.998599999999
+Search engines,2013-09,Google,90.4,bing,3.62,8196.0586
+Search engines,2013-10,Google,88.73,bing,3.48,7898.506200000002
+Search engines,2013-11,Google,89.04,bing,3.4,7952.6743000000015
+Search engines,2013-12,Google,89.41,bing,3.39,8017.780899999999
+Search engines,2014-01,Google,90.11,bing,3.51,8141.053199999999
+Search engines,2014-02,Google,90.11,bing,3.58,8141.5635999999995
+Search engines,2014-03,Google,89.27,bing,3.66,7995.660900000001
+Search engines,2014-04,Google,89.73,bing,3.56,8076.429800000001
+Search engines,2014-05,Google,90.02,bing,3.58,8129.3948
+Search engines,2014-06,Google,90.12,bing,3.65,8148.475600000001
+Search engines,2014-07,Google,89.47,Yahoo!,3.99,8036.4089
+Search engines,2014-08,Google,89.68,Yahoo!,3.92,8072.682800000001
+Search engines,2014-09,Google,89.77,Yahoo!,3.95,8089.094499999999
+Search engines,2014-10,Google,89.99,Yahoo!,3.88,8126.9753
+Search engines,2014-11,Google,90.08,Yahoo!,3.78,8141.9518
+Search engines,2014-12,Google,89.41,Yahoo!,4.22,8026.252299999999
+Search engines,2015-01,Google,89.62,Yahoo!,4.19,8063.249900000001
+Search engines,2015-02,Google,89.47,Yahoo!,4.11,8036.086300000001
+Search engines,2015-03,Google,89.52,Yahoo!,3.96,8043.008599999998
+Search engines,2015-04,Google,90.01,Yahoo!,3.73,8127.3235
+Search engines,2015-05,Google,90.24,Yahoo!,3.56,8166.6379
+Search engines,2015-06,Google,90.78,Yahoo!,3.32,8261.8895
+Search engines,2015-07,Google,90.94,Yahoo!,3.3,8289.285199999998
+Search engines,2015-08,Google,91.23,Yahoo!,2.97,8340.6453
+Search engines,2015-09,Google,91.31,Yahoo!,2.89,8355.1985
+Search engines,2015-10,Google,91.55,Yahoo!,2.84,8398.4822
+Search engines,2015-11,Google,91.5,Yahoo!,2.96,8390.192799999999
+Search engines,2015-12,Google,91.1,bing,3.05,8318.826299999999
+Search engines,2016-01,Google,91.01,bing,3.16,8302.839500000002
+Search engines,2016-02,Google,91.13,bing,3.09,8324.424299999997
+Search engines,2016-03,Google,91.71,bing,2.84,8427.723399999999
+Search engines,2016-04,Google,91.77,bing,2.89,8439.3691
+Search engines,2016-05,Google,91.76,Yahoo!,2.88,8437.3731
+Search engines,2016-06,Google,91.89,Yahoo!,2.77,8460.3989
+Search engines,2016-07,Google,91.7,Yahoo!,2.77,8425.5716
+Search engines,2016-08,Google,92.12,Yahoo!,2.61,8501.229
+Search engines,2016-09,Google,92.54,bing,2.62,8577.5481
+Search engines,2016-10,Google,92.82,bing,2.67,8628.962599999999
+Search engines,2016-11,Google,92.99,bing,2.67,8659.956899999997
+Search engines,2016-12,Google,92.57,bing,2.75,8582.628299999998
+Search engines,2017-01,Google,92.78,bing,2.55,8620.5939
+Search engines,2017-02,Google,92.35,bing,2.91,8543.083899999998
+Search engines,2017-03,Google,92.31,bing,2.96,8536.1755
+Search engines,2017-04,Google,92.48,bing,2.89,8566.503999999999
+Search engines,2017-05,Google,92.06,bing,2.92,8490.116799999998
+Search engines,2017-06,Google,91.88,bing,2.88,8457.462899999997
+Search engines,2017-07,Google,92.01,bing,2.55,8479.8855
+Search engines,2017-08,Google,91.64,bing,2.52,8412.5074
+Search engines,2017-09,Google,91.84,bing,2.59,8449.204399999999
+Search engines,2017-10,Google,91.47,bing,2.75,8383.0801
+Search engines,2017-11,Google,92.06,bing,2.76,8488.846100000002
+Search engines,2017-12,Google,91.79,bing,2.75,8439.034600000003
+Search engines,2018-01,Google,91.74,bing,2.76,8429.911599999998
+Search engines,2018-02,Google,91.63,bing,2.71,8409.829499999998
+Search engines,2018-03,Google,91.24,bing,3.07,8341.654499999997
+Search engines,2018-04,Google,90.61,bing,3.24,8229.9076
+Search engines,2018-05,Google,90.14,bing,3.24,8145.7039
+Search engines,2018-06,Google,90.31,bing,3.2,8175.207
+Search engines,2018-07,Google,90.46,bing,3.13,8202.186300000001
+Search engines,2018-08,Google,90.91,bing,3.18,8283.2918
+Search engines,2018-09,Google,92.31,Yahoo!,2.51,8533.9829
+Search engines,2018-10,Google,92.74,Yahoo!,2.32,8612.090499999998
+Search engines,2018-11,Google,92.37,bing,2.37,8544.526300000001
+Search engines,2018-12,Google,92.25,bing,2.41,8522.0789
+Search engines,2019-01,Google,92.86,bing,2.41,8633.6021
+Search engines,2019-02,Google,92.92,bing,2.38,8644.6703
+Search engines,2019-03,Google,92.51,bing,2.45,8569.252300000002
+Search engines,2019-04,Google,92.81,bing,2.38,8624.554400000003
+Search engines,2019-05,Google,91.89,Yahoo!,2.76,8458.7027
+Search engines,2019-06,Google,92.62,bing,2.51,8589.805
+Search engines,2019-07,Google,92.18,bing,2.62,8509.7365
+Search engines,2019-08,Google,92.37,bing,2.63,8544.340400000001
+Search engines,2019-09,Google,92.96,bing,2.34,8651.2434
+Search engines,2019-10,Google,92.78,bing,2.55,8618.726100000002
+Search engines,2019-11,Google,92.95,bing,2.31,8649.189500000002
+Search engines,2019-12,Google,92.71,bing,2.32,8605.057499999999
+Search engines,2020-01,Google,92.51,bing,2.45,8568.865000000002
+Search engines,2020-02,Google,92.07,bing,2.44,8488.5486
+Search engines,2020-03,Google,91.98,bing,2.55,8472.4634
+Search engines,2020-04,Google,91.89,bing,2.79,8457.0991
+Search engines,2020-05,Google,92.06,bing,2.61,8487.339
+Search engines,2020-06,Google,91.75,bing,2.75,8431.021100000002
+Search engines,2020-07,Google,92.17,bing,2.78,8507.693000000003
+Search engines,2020-08,Google,92.05,bing,2.83,8486.0303
+Search engines,2020-09,Google,92.27,bing,2.83,8526.333099999998
+Search engines,2020-10,Google,92.71,bing,2.73,8606.5924
+Search engines,2020-11,Google,92.16,bing,2.88,8506.278199999999
+Search engines,2020-12,Google,91.38,bing,2.69,8363.3911
+Search engines,2021-01,Google,91.86,bing,2.71,8450.5679
+Search engines,2021-02,Google,92.05,bing,2.69,8485.501199999999
+Search engines,2021-03,Google,92.4,bing,2.45,8548.646600000002
+Search engines,2021-04,Google,92.26,bing,2.29,8522.6906
+Search engines,2021-05,Google,92.2,bing,2.27,8511.5403
+Search engines,2021-06,Google,92.47,bing,2.31,8561.233299999998
+Search engines,2021-07,Google,91.84,bing,2.33,8446.877700000001
+Search engines,2021-08,Google,92.03,bing,2.48,8481.824
+Search engines,2021-09,Google,92.04,bing,2.66,8484.5632
+Search engines,2021-10,Google,91.66,bing,2.74,8416.2996
+Search engines,2021-11,Google,91.42,bing,3.14,8374.216400000003
+Search engines,2021-12,Google,91.94,bing,2.86,8466.9797
+Search engines,2022-01,Google,91.9,bing,2.88,8459.654700000001
+Search engines,2022-02,Google,92.0,bing,2.97,8478.1469
+Search engines,2022-03,Google,91.56,bing,3.1,8398.938400000001
+Search engines,2022-04,Google,92.09,bing,3.02,8494.527400000003
+Search engines,2022-05,Google,92.48,bing,3.08,8565.91
+Search engines,2022-06,Google,91.86,bing,3.2,8453.630699999998
+Search engines,2022-07,Google,91.46,bing,3.29,8381.182799999999
+Search engines,2022-08,Google,92.0,bing,3.34,8479.169699999999
+Search engines,2022-09,Google,92.42,bing,3.45,8556.6041
+Search engines,2022-10,Google,92.34,bing,3.59,8542.7563
+Search engines,2022-11,Google,92.21,bing,3.42,8517.898799999999
+Search engines,2022-12,Google,92.58,bing,3.03,8583.753099999998
+Search engines,2023-01,Google,92.9,bing,3.03,8642.6369
+Search engines,2023-02,Google,93.37,bing,2.81,8728.447100000001
+Search engines,2023-03,Google,93.21,bing,2.86,8699.109199999997
+Search engines,2023-04,Google,92.82,bing,2.76,8627.084099999998
+Search engines,2023-05,Google,93.11,bing,2.77,8680.329399999997
+Search engines,2023-06,Google,92.64,bing,2.77,8593.534399999997
+Search engines,2023-07,Google,92.07,bing,2.99,8490.385599999998
+Search engines,2023-08,Google,91.85,bing,3.03,8450.716299999998
+Search engines,2023-09,Google,91.58,bing,3.01,8402.1905
+Search engines,2023-10,Google,91.56,bing,3.1,8399.082199999999
+Search engines,2023-11,Google,91.54,bing,3.2,8395.732700000002
+Search engines,2023-12,Google,91.62,bing,3.37,8410.8382
+Search engines,2024-01,Google,91.47,bing,3.43,8384.014199999998
+Search engines,2024-02,Google,91.61,bing,3.32,8408.929099999998
+Search engines,2024-03,Google,91.38,bing,3.35,8366.914699999998
+Search engines,2024-04,Google,90.91,bing,3.64,8283.5558
+Search engines,2024-05,Google,90.8,bing,3.72,8263.913399999998
+Search engines,2024-06,Google,91.06,bing,3.72,8310.7825
+Search engines,2024-07,Google,91.02,bing,3.88,8304.513899999998
+Search engines,2024-08,Google,90.5,bing,3.91,8212.2623
+Search engines,2024-09,Google,90.0,bing,3.96,8124.2586
+Search engines,2024-10,Google,89.34,bing,4.16,8009.7585
+Search engines,2024-11,Google,89.99,bing,3.92,8122.375499999998
+Search engines,2024-12,Google,89.73,bing,3.98,8076.773400000001
+Search engines,2025-01,Google,89.78,bing,3.94,8086.2048
+Search engines,2025-02,Google,90.15,bing,3.95,8150.6539
+Search engines,2025-03,Google,89.71,bing,4.01,8073.2725
+Search engines,2025-04,Google,89.65,bing,3.89,8061.880200000001
+Search engines,2025-05,Google,89.57,bing,3.98,8048.0774999999985
+Search engines,2025-06,Google,89.54,bing,3.96,8042.395700000002
+Search engines,2025-07,Google,89.54,bing,4.02,8042.3635
+Search engines,2025-08,Google,89.89,bing,3.92,8104.0905
+Search engines,2025-09,Google,90.38,bing,4.1,8191.649099999999
+Search engines,2025-10,Google,90.04,bing,4.31,8132.7575000000015
+Search engines,2025-11,Google,89.99,bing,4.19,8123.6622
+Search engines,2025-12,Google,90.82,bing,4.03,8269.759699999999
+Search engines,2026-01,Google,89.87,bing,4.43,8102.9868000000015
+Search engines,2026-02,Google,90.01,bing,4.98,8131.3807000000015
+Search engines,2026-03,Google,89.85,bing,5.13,8104.2356
+Search engines,2026-04,Google,90.02,bing,5.14,8134.5816
+Search engines,2026-05,Google,90.46,bing,4.98,8211.639
+Search engines,2026-06,Google,91.25,bing,4.68,8351.511900000001
+Search engines,2026-07,Google,91.32,bing,4.46,8362.556199999999
+Search engines,2026-08,Google,91.02,bing,4.55,8308.921799999998
+Search engines,2026-09,Google,89.94,bing,5.29,8121.6549
+Search engines,2026-10,Google,91.04,bing,4.77,8314.502
+Search engines,2026-11,Google,91.07,bing,4.69,8319.123799999998
+Browsers,2009-01,IE,64.97,Firefox,26.85,4961.2690999999995
+Browsers,2009-02,IE,63.98,Firefox,27.66,4878.4746
+Browsers,2009-03,IE,62.02,Firefox,29.17,4719.117400000001
+Browsers,2009-04,IE,61.34,Firefox,29.41,4651.175400000001
+Browsers,2009-05,IE,61.55,Firefox,28.5,4627.008699999999
+Browsers,2009-06,IE,58.93,Firefox,30.05,4407.1942
+Browsers,2009-07,IE,59.48,Firefox,30.18,4477.2838
+Browsers,2009-08,IE,58.04,Firefox,30.93,4358.0746
+Browsers,2009-09,IE,57.72,Firefox,30.99,4326.7420999999995
+Browsers,2009-10,IE,57.3,Firefox,31.45,4308.501399999998
+Browsers,2009-11,IE,55.89,Firefox,31.82,4179.1557
+Browsers,2009-12,IE,55.01,Firefox,31.56,4072.085899999999
+Browsers,2010-01,IE,54.39,Firefox,31.15,3987.8451
+Browsers,2010-02,IE,53.56,Firefox,31.28,3917.6645000000008
+Browsers,2010-03,IE,53.37,Firefox,30.65,3867.0090999999993
+Browsers,2010-04,IE,52.1,Firefox,31.05,3769.3798000000006
+Browsers,2010-05,IE,51.54,Firefox,30.91,3711.6049000000003
+Browsers,2010-06,IE,51.5,Firefox,30.35,3682.8914000000004
+Browsers,2010-07,IE,51.17,Firefox,29.81,3628.3844000000004
+Browsers,2010-08,IE,49.69,Firefox,30.09,3514.4563
+Browsers,2010-09,IE,48.13,Firefox,30.39,3398.7148
+Browsers,2010-10,IE,47.33,Firefox,30.05,3321.8841999999995
+Browsers,2010-11,IE,46.22,Firefox,29.92,3233.9125
+Browsers,2010-12,IE,45.02,Firefox,29.5,3139.9920000000006
+Browsers,2011-01,IE,44.03,Firefox,29.36,3070.4845
+Browsers,2011-02,IE,43.42,Firefox,29.02,3022.3424
+Browsers,2011-03,IE,42.99,Firefox,28.57,2983.3267
+Browsers,2011-04,IE,42.2,Firefox,28.13,2919.0710000000004
+Browsers,2011-05,IE,41.35,Firefox,27.61,2852.4863000000005
+Browsers,2011-06,IE,40.74,Firefox,26.49,2783.6817
+Browsers,2011-07,IE,39.47,Firefox,25.99,2709.4544
+Browsers,2011-08,IE,38.9,Firefox,25.53,2680.1631999999995
+Browsers,2011-09,IE,38.85,Firefox,24.98,2675.9413
+Browsers,2011-10,IE,37.55,Firefox,24.66,2626.8760999999995
+Browsers,2011-11,IE,37.8,Chrome,23.9,2617.7076999999995
+Browsers,2011-12,IE,35.54,Chrome,25.08,2506.8044
+Browsers,2012-01,IE,34.27,Chrome,25.99,2450.2490000000003
+Browsers,2012-02,IE,32.7,Chrome,27.3,2422.8076000000005
+Browsers,2012-03,IE,31.68,Chrome,28.1,2399.1751
+Browsers,2012-04,IE,30.8,Chrome,28.24,2349.2244
+Browsers,2012-05,Chrome,29.15,IE,28.87,2309.6641000000004
+Browsers,2012-06,Chrome,29.36,IE,28.95,2286.8363
+Browsers,2012-07,Chrome,30.13,IE,28.49,2273.6935
+Browsers,2012-08,Chrome,29.82,IE,29.1,2260.6712
+Browsers,2012-09,Chrome,30.28,IE,28.89,2263.7756000000004
+Browsers,2012-10,Chrome,30.69,IE,28.26,2252.2151000000003
+Browsers,2012-11,Chrome,31.28,IE,27.28,2234.2138000000004
+Browsers,2012-12,Chrome,31.42,IE,26.47,2182.033
+Browsers,2013-01,Chrome,31.71,IE,26.55,2203.9616
+Browsers,2013-02,Chrome,32.2,IE,25.74,2201.1860999999994
+Browsers,2013-03,Chrome,33.11,IE,25.26,2218.7686
+Browsers,2013-04,Chrome,34.25,IE,25.76,2283.3386
+Browsers,2013-05,Chrome,35.99,IE,23.85,2300.2948000000006
+Browsers,2013-06,Chrome,36.64,IE,21.54,2257.1758
+Browsers,2013-07,Chrome,36.63,IE,20.49,2218.9706000000006
+Browsers,2013-08,Chrome,36.19,IE,21.18,2190.0064
+Browsers,2013-09,Chrome,34.66,IE,23.71,2167.8474
+Browsers,2013-10,Chrome,33.75,IE,23.53,2093.4834
+Browsers,2013-11,Chrome,35.09,IE,22.1,2117.283900000001
+Browsers,2013-12,Chrome,35.82,IE,18.09,2046.9699999999998
+Browsers,2014-01,Chrome,35.85,IE,17.75,2054.9407
+Browsers,2014-02,Chrome,36.44,IE,17.34,2084.7084999999997
+Browsers,2014-03,Chrome,36.47,IE,17.19,2076.7562
+Browsers,2014-04,Chrome,38.26,IE,16.39,2172.2697999999996
+Browsers,2014-05,Chrome,38.68,IE,15.51,2186.1514
+Browsers,2014-06,Chrome,38.53,IE,15.4,2170.3369000000007
+Browsers,2014-07,Chrome,38.75,IE,15.51,2189.608
+Browsers,2014-08,Chrome,39.53,IE,14.52,2217.6123000000002
+Browsers,2014-09,Chrome,39.39,Safari,14.9,2216.8401000000003
+Browsers,2014-10,Chrome,41.53,Safari,15.3,2357.5018
+Browsers,2014-11,Chrome,42.24,Safari,14.25,2384.7978000000003
+Browsers,2014-12,Chrome,40.93,IE,15.21,2314.7389000000003
+Browsers,2015-01,Chrome,42.27,Safari,13.79,2375.0192000000006
+Browsers,2015-02,Chrome,43.16,Safari,13.8,2436.2371
+Browsers,2015-03,Chrome,43.61,Safari,13.8,2461.8752999999997
+Browsers,2015-04,Chrome,44.31,Safari,12.91,2500.9028000000008
+Browsers,2015-05,Chrome,43.97,Safari,13.47,2477.0754000000006
+Browsers,2015-06,Chrome,43.95,Safari,13.39,2468.1286000000005
+Browsers,2015-07,Chrome,45.09,Safari,13.2,2529.8580000000006
+Browsers,2015-08,Chrome,45.26,Safari,12.53,2515.2187000000004
+Browsers,2015-09,Chrome,45.83,Safari,12.1,2556.5921999999996
+Browsers,2015-10,Chrome,46.7,Safari,11.96,2622.4152000000004
+Browsers,2015-11,Chrome,47.85,Safari,12.59,2725.7764
+Browsers,2015-12,Chrome,47.14,Safari,13.01,2667.3671000000004
+Browsers,2016-01,Chrome,47.79,Safari,12.9,2719.1222
+Browsers,2016-02,Chrome,47.77,Safari,12.87,2710.1684999999998
+Browsers,2016-03,Chrome,47.24,Safari,12.73,2644.456400000001
+Browsers,2016-04,Chrome,47.43,Safari,12.78,2659.8043
+Browsers,2016-05,Chrome,47.16,Safari,13.02,2642.8052000000007
+Browsers,2016-06,Chrome,49.72,Safari,13.51,2855.6826000000005
+Browsers,2016-07,Chrome,49.45,Safari,13.66,2829.7934000000005
+Browsers,2016-08,Chrome,49.82,Safari,13.61,2861.9191
+Browsers,2016-09,Chrome,49.93,Safari,13.34,2872.3895000000007
+Browsers,2016-10,Chrome,50.59,Safari,13.7,2942.2984000000006
+Browsers,2016-11,Chrome,51.42,Safari,13.78,3019.0784000000003
+Browsers,2016-12,Chrome,51.06,Safari,14.02,2992.109500000001
+Browsers,2017-01,Chrome,51.76,Safari,14.54,3065.9012999999995
+Browsers,2017-02,Chrome,52.39,Safari,14.4,3125.9603
+Browsers,2017-03,Chrome,52.81,Safari,14.44,3170.511000000001
+Browsers,2017-04,Chrome,53.69,Safari,14.64,3257.1432000000004
+Browsers,2017-05,Chrome,54.14,Safari,14.26,3293.8286000000003
+Browsers,2017-06,Chrome,53.92,Safari,14.39,3274.7996000000007
+Browsers,2017-07,Chrome,54.3,Safari,14.15,3306.7148
+Browsers,2017-08,Chrome,54.89,Safari,14.88,3374.4829
+Browsers,2017-09,Chrome,55.68,Safari,14.22,3441.3396000000002
+Browsers,2017-10,Chrome,54.57,Safari,14.59,3339.0566000000003
+Browsers,2017-11,Chrome,55.0,Safari,14.76,3389.8583
+Browsers,2017-12,Chrome,55.04,Safari,14.86,3401.4348
+Browsers,2018-01,Chrome,56.31,Safari,14.44,3521.0990000000006
+Browsers,2018-02,Chrome,57.46,Safari,14.39,3639.6895999999997
+Browsers,2018-03,Chrome,57.64,Safari,14.81,3661.9990000000003
+Browsers,2018-04,Chrome,57.36,Safari,13.96,3615.9328
+Browsers,2018-05,Chrome,58.09,Safari,13.78,3694.753500000001
+Browsers,2018-06,Chrome,58.94,Safari,13.7,3779.5913
+Browsers,2018-07,Chrome,59.69,Safari,13.85,3863.3450000000003
+Browsers,2018-08,Chrome,59.67,Safari,14.51,3870.4733
+Browsers,2018-09,Chrome,60.6,Safari,14.85,3980.8998000000006
+Browsers,2018-10,Chrome,61.55,Safari,15.13,4093.9824
+Browsers,2018-11,Chrome,61.77,Safari,15.09,4117.0169000000005
+Browsers,2018-12,Chrome,62.28,Safari,14.69,4167.6436
+Browsers,2019-01,Chrome,61.72,Safari,15.23,4113.0883
+Browsers,2019-02,Chrome,62.41,Safari,15.56,4203.137999999999
+Browsers,2019-03,Chrome,62.58,Safari,15.64,4226.1461
+Browsers,2019-04,Chrome,62.8,Safari,15.83,4258.658399999999
+Browsers,2019-05,Chrome,62.98,Safari,15.74,4278.939799999999
+Browsers,2019-06,Chrome,63.69,Safari,15.15,4348.5190999999995
+Browsers,2019-07,Chrome,63.37,Safari,15.05,4307.0737
+Browsers,2019-08,Chrome,63.99,Safari,15.48,4394.6027
+Browsers,2019-09,Chrome,63.72,Safari,16.34,4384.581499999999
+Browsers,2019-10,Chrome,64.92,Safari,15.97,4522.091600000001
+Browsers,2019-11,Chrome,64.26,Safari,16.74,4462.4253
+Browsers,2019-12,Chrome,63.62,Safari,17.68,4411.991599999999
+Browsers,2020-01,Chrome,64.1,Safari,17.21,4458.1276
+Browsers,2020-02,Chrome,64.45,Safari,17.57,4510.6593
+Browsers,2020-03,Chrome,63.69,Safari,18.35,4439.0444
+Browsers,2020-04,Chrome,62.48,Safari,19.94,4345.293299999999
+Browsers,2020-05,Chrome,63.93,Safari,18.19,4462.9856
+Browsers,2020-06,Chrome,65.47,Safari,16.97,4616.630800000001
+Browsers,2020-07,Chrome,65.89,Safari,16.65,4661.776500000001
+Browsers,2020-08,Chrome,65.99,Safari,16.82,4680.237999999999
+Browsers,2020-09,Chrome,66.34,Safari,16.73,4722.8102
+Browsers,2020-10,Chrome,66.12,Safari,17.24,4710.648000000001
+Browsers,2020-11,Chrome,63.54,Safari,19.24,4451.3071
+Browsers,2020-12,Chrome,63.38,Safari,19.25,4432.2499
+Browsers,2021-01,Chrome,63.54,Safari,19.45,4459.5821
+Browsers,2021-02,Chrome,63.59,Safari,19.14,4455.1296
+Browsers,2021-03,Chrome,64.19,Safari,19.03,4526.0901
+Browsers,2021-04,Chrome,64.47,Safari,18.68,4548.293700000001
+Browsers,2021-05,Chrome,64.75,Safari,18.43,4573.9177
+Browsers,2021-06,Chrome,65.27,Safari,18.34,4636.780400000001
+Browsers,2021-07,Chrome,65.12,Safari,18.65,4628.7625
+Browsers,2021-08,Chrome,64.94,Safari,18.75,4610.456099999999
+Browsers,2021-09,Chrome,65.15,Safari,18.4,4626.549100000001
+Browsers,2021-10,Chrome,64.67,Safari,19.06,4590.0379
+Browsers,2021-11,Chrome,64.06,Safari,19.22,4521.0527
+Browsers,2021-12,Chrome,63.8,Safari,19.6,4501.2625
+Browsers,2022-01,Chrome,63.06,Safari,19.84,4420.096100000001
+Browsers,2022-02,Chrome,62.78,Safari,19.3,4363.873500000001
+Browsers,2022-03,Chrome,64.53,Safari,18.84,4562.1851
+Browsers,2022-04,Chrome,64.34,Safari,19.16,4549.294200000001
+Browsers,2022-05,Chrome,64.95,Safari,19.01,4620.787500000001
+Browsers,2022-06,Chrome,65.87,Safari,18.61,4726.8411
+Browsers,2022-07,Chrome,65.12,Safari,18.86,4639.115900000001
+Browsers,2022-08,Chrome,65.52,Safari,18.78,4688.4373
+Browsers,2022-09,Chrome,65.68,Safari,18.68,4705.501000000001
+Browsers,2022-10,Chrome,65.27,Safari,19.03,4665.883099999999
+Browsers,2022-11,Chrome,65.86,Safari,18.67,4728.7438999999995
+Browsers,2022-12,Chrome,64.68,Safari,18.29,4563.416000000001
+Browsers,2023-01,Chrome,65.43,Safari,18.69,4673.5773
+Browsers,2023-02,Chrome,65.76,Safari,18.84,4719.685600000001
+Browsers,2023-03,Chrome,64.76,Safari,19.52,4618.6343
+Browsers,2023-04,Chrome,63.45,Safari,20.48,4491.870599999999
+Browsers,2023-05,Chrome,62.87,Safari,20.7,4432.587199999999
+Browsers,2023-06,Chrome,62.58,Safari,20.47,4388.6783
+Browsers,2023-07,Chrome,63.55,Safari,19.95,4487.035499999999
+Browsers,2023-08,Chrome,63.56,Safari,19.84,4486.157000000001
+Browsers,2023-09,Chrome,63.45,Safari,19.91,4474.6772
+Browsers,2023-10,Chrome,63.17,Safari,19.9,4442.9129
+Browsers,2023-11,Chrome,62.92,Safari,19.97,4415.4938
+Browsers,2023-12,Chrome,64.7,Safari,18.59,4583.701499999999
+Browsers,2024-01,Chrome,64.41,Safari,18.82,4556.719299999999
+Browsers,2024-02,Chrome,65.3,Safari,18.3,4648.457799999999
+Browsers,2024-03,Chrome,65.0,Safari,18.57,4617.871699999999
+Browsers,2024-04,Chrome,65.34,Safari,18.12,4647.6562
+Browsers,2024-05,Chrome,65.12,Safari,18.17,4621.037
+Browsers,2024-06,Chrome,65.69,Safari,17.98,4686.948799999998
+Browsers,2024-07,Chrome,65.39,Safari,18.39,4662.112099999999
+Browsers,2024-08,Chrome,65.2,Safari,18.57,4644.1530999999995
+Browsers,2024-09,Chrome,65.74,Safari,18.21,4702.0335
+Browsers,2024-10,Chrome,66.65,Safari,18.09,4815.3146
+Browsers,2024-11,Chrome,67.53,Safari,18.2,4931.308799999999
+Browsers,2024-12,Chrome,68.34,Safari,17.12,5004.243700000001
+Browsers,2025-01,Chrome,67.05,Safari,17.96,4862.682699999999
+Browsers,2025-02,Chrome,66.3,Safari,17.99,4766.2433999999985
+Browsers,2025-03,Chrome,66.17,Safari,17.59,4733.1049
+Browsers,2025-04,Chrome,66.21,Safari,17.23,4726.613599999999
+Browsers,2025-05,Chrome,66.85,Safari,17.19,4808.1792
+Browsers,2025-06,Chrome,68.32,Safari,16.25,4972.2135
+Browsers,2025-07,Chrome,67.92,Safari,16.23,4918.768099999999
+Browsers,2025-08,Chrome,69.26,Safari,14.98,5062.144
+Browsers,2025-09,Chrome,71.86,Safari,13.86,5391.298099999999
+Browsers,2025-10,Chrome,73.17,Safari,13.27,5563.8434
+Browsers,2025-11,Chrome,71.17,Safari,14.41,5311.4118
+Browsers,2025-12,Chrome,71.3,Safari,14.81,5337.499099999999
+Browsers,2026-01,Chrome,71.36,Safari,14.77,5345.283199999998
+Browsers,2026-02,Chrome,68.9,Safari,16.46,5061.805100000001
+Browsers,2026-03,Chrome,66.7,Safari,17.9,4818.252399999999
+Browsers,2026-04,Chrome,68.02,Safari,17.04,4962.0449
+Browsers,2026-05,Chrome,70.3,Safari,15.71,5227.9114
+Browsers,2026-06,Chrome,69.54,Safari,15.33,5117.9045
+Browsers,2026-07,Chrome,68.28,Safari,16.47,4981.944399999999
+Browsers,2026-08,Chrome,69.28,Safari,15.92,5099.844899999999
+Browsers,2026-09,Chrome,66.45,Safari,18.2,4800.068599999999
+Browsers,2026-10,Chrome,68.81,Safari,16.6,5055.044299999999
+Browsers,2026-11,Chrome,69.6,Safari,16.24,5147.738099999999
+Mobile operating systems,2009-01,SymbianOS,46.1,iOS,41.7,3903.4272000000005
+Mobile operating systems,2009-02,SymbianOS,42.02,iOS,41.34,3545.7066
+Mobile operating systems,2009-03,iOS,44.65,SymbianOS,39.59,3630.6869
+Mobile operating systems,2009-04,iOS,46.67,SymbianOS,38.14,3702.7329
+Mobile operating systems,2009-05,SymbianOS,43.39,iOS,41.41,3673.2667999999994
+Mobile operating systems,2009-06,SymbianOS,45.43,iOS,40.06,3760.0952
+Mobile operating systems,2009-07,iOS,44.78,SymbianOS,31.51,3155.1947000000005
+Mobile operating systems,2009-08,SymbianOS,36.28,iOS,36.13,2787.6194000000005
+Mobile operating systems,2009-09,SymbianOS,39.07,iOS,33.51,2816.5509999999995
+Mobile operating systems,2009-10,SymbianOS,40.71,iOS,32.52,2881.019
+Mobile operating systems,2009-11,SymbianOS,38.44,iOS,33.55,2789.0665999999997
+Mobile operating systems,2009-12,SymbianOS,37.31,iOS,34.12,2748.5251000000003
+Mobile operating systems,2010-01,SymbianOS,36.25,iOS,35.15,2752.8147
+Mobile operating systems,2010-02,iOS,35.88,SymbianOS,34.6,2707.7977
+Mobile operating systems,2010-03,SymbianOS,36.6,iOS,31.96,2632.6103000000003
+Mobile operating systems,2010-04,SymbianOS,35.94,iOS,31.48,2594.2922000000003
+Mobile operating systems,2010-05,SymbianOS,36.21,iOS,31.91,2644.808
+Mobile operating systems,2010-06,SymbianOS,37.03,iOS,29.56,2597.1449000000002
+Mobile operating systems,2010-07,SymbianOS,34.36,iOS,27.94,2391.3233
+Mobile operating systems,2010-08,SymbianOS,33.61,iOS,27.4,2347.7563
+Mobile operating systems,2010-09,SymbianOS,34.99,iOS,24.46,2346.5493000000006
+Mobile operating systems,2010-10,SymbianOS,34.89,iOS,23.86,2333.4547
+Mobile operating systems,2010-11,SymbianOS,33.73,iOS,23.17,2279.3918999999996
+Mobile operating systems,2010-12,SymbianOS,31.27,iOS,24.85,2202.5780999999997
+Mobile operating systems,2011-01,SymbianOS,31.91,iOS,26.39,2242.0809999999997
+Mobile operating systems,2011-02,SymbianOS,32.32,iOS,25.88,2243.8968999999997
+Mobile operating systems,2011-03,SymbianOS,32.26,iOS,25.7,2240.2234000000003
+Mobile operating systems,2011-04,SymbianOS,33.32,iOS,24.65,2252.4933
+Mobile operating systems,2011-05,SymbianOS,33.28,iOS,23.44,2238.8407
+Mobile operating systems,2011-06,SymbianOS,35.69,iOS,21.3,2305.1865
+Mobile operating systems,2011-07,SymbianOS,34.48,iOS,21.28,2270.0018999999998
+Mobile operating systems,2011-08,SymbianOS,34.07,Android,21.85,2269.7424000000005
+Mobile operating systems,2011-09,SymbianOS,33.82,iOS,22.54,2316.9625
+Mobile operating systems,2011-10,SymbianOS,31.75,iOS,24.98,2324.1252000000004
+Mobile operating systems,2011-11,SymbianOS,32.68,iOS,25.56,2373.0755
+Mobile operating systems,2011-12,SymbianOS,35.13,iOS,23.84,2434.4494999999997
+Mobile operating systems,2012-01,SymbianOS,33.38,iOS,25.16,2431.5681
+Mobile operating systems,2012-02,SymbianOS,31.57,iOS,26.65,2458.717
+Mobile operating systems,2012-03,SymbianOS,33.07,iOS,25.19,2433.1577000000007
+Mobile operating systems,2012-04,SymbianOS,29.8,iOS,24.98,2236.7832000000003
+Mobile operating systems,2012-05,Android,24.96,iOS,24.05,1901.5784999999998
+Mobile operating systems,2012-06,Android,26.22,iOS,25.69,1955.3444000000002
+Mobile operating systems,2012-07,Android,27.78,iOS,26.61,1996.1214
+Mobile operating systems,2012-08,Android,29.61,iOS,25.7,2034.5719
+Mobile operating systems,2012-09,Android,30.73,iOS,24.83,2054.8404
+Mobile operating systems,2012-10,Android,31.72,iOS,24.92,2100.0238
+Mobile operating systems,2012-11,Android,33.24,iOS,24.91,2174.742
+Mobile operating systems,2012-12,Android,34.83,iOS,24.4,2242.1175
+Mobile operating systems,2013-01,Android,38.53,iOS,27.01,2522.8438000000006
+Mobile operating systems,2013-02,Android,38.54,iOS,28.41,2577.9788999999996
+Mobile operating systems,2013-03,Android,38.9,iOS,28.35,2597.3506999999995
+Mobile operating systems,2013-04,Android,40.09,iOS,27.67,2645.9364
+Mobile operating systems,2013-05,Android,40.14,iOS,27.13,2629.846
+Mobile operating systems,2013-06,Android,39.87,iOS,26.37,2590.6277999999998
+Mobile operating systems,2013-07,Android,39.78,iOS,25.72,2552.7057999999997
+Mobile operating systems,2013-08,Android,40.97,iOS,24.31,2574.2336
+Mobile operating systems,2013-09,Android,41.37,iOS,23.61,2574.1391999999996
+Mobile operating systems,2013-10,Android,41.62,iOS,21.7,2540.1772999999994
+Mobile operating systems,2013-11,Android,43.09,iOS,22.88,2661.0676
+Mobile operating systems,2013-12,Android,44.92,iOS,22.81,2793.6202000000003
+Mobile operating systems,2014-01,Android,46.49,iOS,24.54,2968.4703999999997
+Mobile operating systems,2014-02,Android,49.32,iOS,23.87,3177.2888
+Mobile operating systems,2014-03,Android,50.1,iOS,24.5,3265.6270000000004
+Mobile operating systems,2014-04,Android,51.83,iOS,24.12,3404.8407
+Mobile operating systems,2014-05,Android,54.11,iOS,24.08,3620.7407000000003
+Mobile operating systems,2014-06,Android,54.83,iOS,25.14,3731.4506
+Mobile operating systems,2014-07,Android,55.39,iOS,25.78,3814.0178
+Mobile operating systems,2014-08,Android,56.91,iOS,24.45,3915.9724
+Mobile operating systems,2014-09,Android,57.24,iOS,25.41,3992.3364
+Mobile operating systems,2014-10,Android,58.8,iOS,26.58,4212.4982
+Mobile operating systems,2014-11,Android,61.51,iOS,23.64,4392.3245
+Mobile operating systems,2014-12,Android,60.81,iOS,24.17,4332.2597000000005
+Mobile operating systems,2015-01,Android,61.47,iOS,23.39,4375.9135
+Mobile operating systems,2015-02,Android,62.39,iOS,23.79,4499.012699999999
+Mobile operating systems,2015-03,Android,63.63,iOS,23.25,4625.4487
+Mobile operating systems,2015-04,Android,65.27,iOS,21.38,4754.7648
+Mobile operating systems,2015-05,Android,65.92,iOS,20.83,4814.6372
+Mobile operating systems,2015-06,Android,65.89,iOS,20.9,4811.5328
+Mobile operating systems,2015-07,Android,66.21,iOS,21.09,4858.5515
+Mobile operating systems,2015-08,Android,67.81,iOS,19.68,5012.7142
+Mobile operating systems,2015-09,Android,69.05,iOS,18.76,5145.489099999999
+Mobile operating systems,2015-10,Android,69.57,iOS,18.33,5201.7091
+Mobile operating systems,2015-11,Android,68.21,iOS,20.03,5078.811299999999
+Mobile operating systems,2015-12,Android,68.44,iOS,19.95,5106.538100000001
+Mobile operating systems,2016-01,Android,68.75,iOS,20.31,5160.6720000000005
+Mobile operating systems,2016-02,Android,68.98,iOS,20.23,5188.4005
+Mobile operating systems,2016-03,Android,70.58,iOS,19.52,5380.1237
+Mobile operating systems,2016-04,Android,70.81,iOS,19.5,5411.086400000001
+Mobile operating systems,2016-05,Android,71.29,iOS,19.29,5470.087100000002
+Mobile operating systems,2016-06,Android,70.46,iOS,20.94,5415.874499999999
+Mobile operating systems,2016-07,Android,71.02,iOS,20.53,5477.786999999998
+Mobile operating systems,2016-08,Android,71.08,iOS,20.81,5496.8896
+Mobile operating systems,2016-09,Android,72.28,iOS,20.1,5638.518100000001
+Mobile operating systems,2016-10,Android,73.32,iOS,19.79,5775.995899999999
+Mobile operating systems,2016-11,Android,74.38,iOS,19.47,5918.150099999998
+Mobile operating systems,2016-12,Android,74.58,iOS,19.58,5951.438499999999
+Mobile operating systems,2017-01,Android,74.1,iOS,20.42,5913.1482
+Mobile operating systems,2017-02,Android,74.52,iOS,20.14,5963.987099999999
+Mobile operating systems,2017-03,Android,74.76,iOS,20.36,6007.8297
+Mobile operating systems,2017-04,Android,74.91,iOS,20.72,6044.330299999999
+Mobile operating systems,2017-05,Android,75.61,iOS,20.09,6123.9495
+Mobile operating systems,2017-06,Android,75.82,iOS,20.13,6156.9686999999985
+Mobile operating systems,2017-07,Android,76.47,iOS,19.57,6233.5714
+Mobile operating systems,2017-08,Android,75.32,iOS,21.04,6118.265199999999
+Mobile operating systems,2017-09,Android,76.41,iOS,20.14,6246.2508
+Mobile operating systems,2017-10,Android,75.82,iOS,20.74,6180.831299999998
+Mobile operating systems,2017-11,Android,75.71,iOS,21.07,6177.407799999999
+Mobile operating systems,2017-12,Android,76.23,iOS,20.64,6238.355600000001
+Mobile operating systems,2018-01,Android,76.71,iOS,20.25,6295.7370999999985
+Mobile operating systems,2018-02,Android,76.72,iOS,20.68,6314.5779999999995
+Mobile operating systems,2018-03,Android,76.4,iOS,21.44,6297.282900000001
+Mobile operating systems,2018-04,Android,78.04,iOS,19.84,6484.537700000002
+Mobile operating systems,2018-05,Android,78.64,iOS,19.49,6564.637200000001
+Mobile operating systems,2018-06,Android,78.84,iOS,19.36,6591.0362000000005
+Mobile operating systems,2018-07,Android,78.68,iOS,19.74,6580.598600000001
+Mobile operating systems,2018-08,Android,77.77,iOS,20.7,6477.0289999999995
+Mobile operating systems,2018-09,Android,77.25,iOS,20.83,6402.0713000000005
+Mobile operating systems,2018-10,Android,75.2,iOS,22.49,6162.0357
+Mobile operating systems,2018-11,Android,72.8,iOS,24.59,5906.1475
+Mobile operating systems,2018-12,Android,75.51,iOS,22.08,6190.858700000001
+Mobile operating systems,2019-01,Android,74.76,iOS,22.95,6117.209400000002
+Mobile operating systems,2019-02,Android,74.47,iOS,23.38,6093.565199999999
+Mobile operating systems,2019-03,Android,75.6,iOS,22.48,6221.616599999999
+Mobile operating systems,2019-04,Android,75.46,iOS,22.84,6216.573499999999
+Mobile operating systems,2019-05,Android,75.59,iOS,22.73,6231.253200000001
+Mobile operating systems,2019-06,Android,76.27,iOS,22.11,6306.706399999999
+Mobile operating systems,2019-07,Android,76.31,iOS,22.08,6311.511000000001
+Mobile operating systems,2019-08,Android,76.43,iOS,22.23,6336.173300000001
+Mobile operating systems,2019-09,Android,76.42,iOS,22.54,6348.292500000001
+Mobile operating systems,2019-10,Android,76.83,iOS,22.14,6393.2788
+Mobile operating systems,2019-11,Android,75.97,iOS,22.95,6298.4511
+Mobile operating systems,2019-12,Android,74.27,iOS,24.84,6133.2420999999995
+Mobile operating systems,2020-01,Android,74.44,iOS,24.81,6156.9565999999995
+Mobile operating systems,2020-02,Android,73.4,iOS,25.92,6059.510200000001
+Mobile operating systems,2020-03,Android,72.3,iOS,27.05,5959.1311
+Mobile operating systems,2020-04,Android,70.74,iOS,28.82,5834.789699999999
+Mobile operating systems,2020-05,Android,72.68,iOS,26.76,5998.566800000001
+Mobile operating systems,2020-06,Android,74.23,iOS,25.29,6149.741300000001
+Mobile operating systems,2020-07,Android,74.69,iOS,24.85,6196.1759999999995
+Mobile operating systems,2020-08,Android,74.35,iOS,25.19,6162.521599999999
+Mobile operating systems,2020-09,Android,74.54,iOS,25.01,6181.769700000001
+Mobile operating systems,2020-10,Android,73.01,iOS,26.56,6035.949400000001
+Mobile operating systems,2020-11,Android,71.27,iOS,28.22,5875.8582
+Mobile operating systems,2020-12,Android,72.58,iOS,26.95,5994.230599999999
+Mobile operating systems,2021-01,Android,72.02,iOS,27.51,5943.770699999999
+Mobile operating systems,2021-02,Android,72.0,iOS,27.37,5933.290400000001
+Mobile operating systems,2021-03,Android,71.92,iOS,27.45,5926.154700000002
+Mobile operating systems,2021-04,Android,72.3,iOS,27.04,5958.634400000001
+Mobile operating systems,2021-05,Android,72.83,iOS,26.5,6006.6496
+Mobile operating systems,2021-06,Android,72.93,iOS,26.38,6014.892100000001
+Mobile operating systems,2021-07,Android,72.32,iOS,26.96,5957.246999999998
+Mobile operating systems,2021-08,Android,72.84,iOS,26.45,6005.482099999999
+Mobile operating systems,2021-09,Android,72.54,iOS,26.79,5979.953900000001
+Mobile operating systems,2021-10,Android,71.18,iOS,28.25,5864.812200000002
+Mobile operating systems,2021-11,Android,70.83,iOS,28.58,5833.8701
+Mobile operating systems,2021-12,Android,70.09,iOS,29.28,5770.1291
+Mobile operating systems,2022-01,Android,69.81,iOS,29.52,5745.089399999999
+Mobile operating systems,2022-02,Android,71.01,iOS,28.32,5844.656800000001
+Mobile operating systems,2022-03,Android,71.78,iOS,27.6,5914.3249000000005
+Mobile operating systems,2022-04,Android,71.7,iOS,27.72,5909.4557
+Mobile operating systems,2022-05,Android,71.54,iOS,27.87,5894.891400000001
+Mobile operating systems,2022-06,Android,72.19,iOS,27.25,5954.1418
+Mobile operating systems,2022-07,Android,71.94,iOS,27.54,5933.9947999999995
+Mobile operating systems,2022-08,Android,71.62,iOS,27.86,5905.782800000001
+Mobile operating systems,2022-09,Android,71.67,iOS,27.84,5911.801600000001
+Mobile operating systems,2022-10,Android,71.09,iOS,28.45,5863.305100000001
+Mobile operating systems,2022-11,Android,72.03,iOS,27.51,5945.2422
+Mobile operating systems,2022-12,Android,72.47,iOS,27.02,5982.1237
+Mobile operating systems,2023-01,Android,71.86,iOS,27.63,5927.4048999999995
+Mobile operating systems,2023-02,Android,72.35,iOS,27.13,5970.692599999999
+Mobile operating systems,2023-03,Android,70.99,iOS,28.47,5850.2658
+Mobile operating systems,2023-04,Android,68.72,iOS,30.66,5662.665600000001
+Mobile operating systems,2023-05,Android,67.82,iOS,31.49,5591.3980999999985
+Mobile operating systems,2023-06,Android,70.89,iOS,28.48,5836.6804
+Mobile operating systems,2023-07,Android,70.98,iOS,28.43,5846.5929000000015
+Mobile operating systems,2023-08,Android,70.88,iOS,28.58,5840.938799999998
+Mobile operating systems,2023-09,Android,69.84,iOS,29.62,5755.1107
+Mobile operating systems,2023-10,Android,69.76,iOS,29.69,5748.103800000001
+Mobile operating systems,2023-11,Android,70.28,iOS,29.16,5789.7439
+Mobile operating systems,2023-12,Android,70.59,iOS,28.84,5814.851000000001
+Mobile operating systems,2024-01,Android,70.1,iOS,29.32,5773.835599999999
+Mobile operating systems,2024-02,Android,71.54,iOS,27.89,5895.9809000000005
+Mobile operating systems,2024-03,Android,70.91,iOS,28.51,5841.2179
+Mobile operating systems,2024-04,Android,71.44,iOS,28.01,5888.3932
+Mobile operating systems,2024-05,Android,71.64,iOS,27.78,5904.185600000001
+Mobile operating systems,2024-06,Android,72.26,iOS,27.2,5961.5019999999995
+Mobile operating systems,2024-07,Android,71.7,iOS,27.78,5912.760700000001
+Mobile operating systems,2024-08,Android,71.78,iOS,27.74,5922.0055
+Mobile operating systems,2024-09,Android,71.93,iOS,27.65,5938.5658
+Mobile operating systems,2024-10,Android,71.2,iOS,28.41,5876.6724
+Mobile operating systems,2024-11,Android,71.91,iOS,27.72,5939.543699999999
+Mobile operating systems,2024-12,Android,73.56,iOS,26.06,6090.300700000001
+Mobile operating systems,2025-01,Android,72.28,iOS,27.34,5971.9712
+Mobile operating systems,2025-02,Android,71.83,iOS,27.82,5933.5865
+Mobile operating systems,2025-03,Android,72.03,iOS,27.66,5953.4596
+Mobile operating systems,2025-04,Android,72.31,iOS,27.42,5980.6415
+Mobile operating systems,2025-05,Android,72.8,iOS,26.95,6026.183099999999
+Mobile operating systems,2025-06,Android,74.26,iOS,25.49,6164.328300000001
+Mobile operating systems,2025-07,Android,72.12,iOS,27.62,5964.2035000000005
+Mobile operating systems,2025-08,Android,74.03,iOS,25.71,6141.489700000001
+Mobile operating systems,2025-09,Android,75.27,iOS,24.48,6264.884399999999
+Mobile operating systems,2025-10,Android,72.68,iOS,27.04,6013.593500000001
+Mobile operating systems,2025-11,Android,71.99,iOS,27.71,5950.4636
+Mobile operating systems,2025-12,Android,71.78,iOS,27.94,5933.0615
+Mobile operating systems,2026-01,Android,70.44,iOS,29.27,5818.5896
+Mobile operating systems,2026-02,Android,68.27,iOS,31.49,5652.4617
+Mobile operating systems,2026-03,Android,67.49,iOS,32.28,5596.938799999999
+Mobile operating systems,2026-04,Android,67.37,iOS,32.56,5598.8732
+Mobile operating systems,2026-05,Android,68.01,iOS,31.96,5646.8020000000015
+Mobile operating systems,2026-06,Android,69.11,iOS,30.86,5728.532000000001
+Mobile operating systems,2026-07,Android,68.38,iOS,31.58,5673.1211
+Mobile operating systems,2026-08,Android,67.45,iOS,32.52,5607.053200000001
+Mobile operating systems,2026-09,Android,69.31,iOS,30.66,5743.911900000001
+Mobile operating systems,2026-10,Android,72.39,iOS,27.58,6000.9687
+Mobile operating systems,2026-11,Android,71.99,iOS,27.98,5965.4407
+"Mobile operating systems, Nokia combined",2009-01,Nokia,46.1,iOS,41.7,3903.4272000000005
+"Mobile operating systems, Nokia combined",2009-02,Nokia,42.02,iOS,41.34,3545.7066000000004
+"Mobile operating systems, Nokia combined",2009-03,iOS,44.65,Nokia,39.59,3630.6869000000006
+"Mobile operating systems, Nokia combined",2009-04,iOS,46.67,Nokia,38.14,3702.7329000000004
+"Mobile operating systems, Nokia combined",2009-05,Nokia,43.39,iOS,41.41,3673.2668
+"Mobile operating systems, Nokia combined",2009-06,Nokia,45.43,iOS,40.06,3760.0952
+"Mobile operating systems, Nokia combined",2009-07,iOS,44.78,Nokia,31.51,3155.1947
+"Mobile operating systems, Nokia combined",2009-08,Nokia,36.28,iOS,36.13,2787.6194000000005
+"Mobile operating systems, Nokia combined",2009-09,Nokia,39.07,iOS,33.51,2816.5509999999995
+"Mobile operating systems, Nokia combined",2009-10,Nokia,40.71,iOS,32.52,2881.0190000000002
+"Mobile operating systems, Nokia combined",2009-11,Nokia,38.44,iOS,33.55,2789.0665999999997
+"Mobile operating systems, Nokia combined",2009-12,Nokia,37.31,iOS,34.12,2748.5251
+"Mobile operating systems, Nokia combined",2010-01,Nokia,36.25,iOS,35.15,2752.8147
+"Mobile operating systems, Nokia combined",2010-02,iOS,35.88,Nokia,34.6,2707.7977
+"Mobile operating systems, Nokia combined",2010-03,Nokia,36.6,iOS,31.96,2632.6103000000003
+"Mobile operating systems, Nokia combined",2010-04,Nokia,35.94,iOS,31.48,2594.2922
+"Mobile operating systems, Nokia combined",2010-05,Nokia,36.21,iOS,31.91,2644.808
+"Mobile operating systems, Nokia combined",2010-06,Nokia,37.03,iOS,29.56,2597.1449000000002
+"Mobile operating systems, Nokia combined",2010-07,Nokia,34.36,iOS,27.94,2391.3233
+"Mobile operating systems, Nokia combined",2010-08,Nokia,33.61,iOS,27.4,2347.7563
+"Mobile operating systems, Nokia combined",2010-09,Nokia,34.99,iOS,24.46,2346.5493
+"Mobile operating systems, Nokia combined",2010-10,Nokia,34.89,iOS,23.86,2333.4547000000002
+"Mobile operating systems, Nokia combined",2010-11,Nokia,33.73,iOS,23.17,2279.3918999999996
+"Mobile operating systems, Nokia combined",2010-12,Nokia,31.27,iOS,24.85,2202.5781
+"Mobile operating systems, Nokia combined",2011-01,Nokia,31.91,iOS,26.39,2242.081
+"Mobile operating systems, Nokia combined",2011-02,Nokia,32.32,iOS,25.88,2243.8968999999997
+"Mobile operating systems, Nokia combined",2011-03,Nokia,32.26,iOS,25.7,2240.2234
+"Mobile operating systems, Nokia combined",2011-04,Nokia,33.32,iOS,24.65,2252.4933
+"Mobile operating systems, Nokia combined",2011-05,Nokia,33.28,iOS,23.44,2238.8407000000007
+"Mobile operating systems, Nokia combined",2011-06,Nokia,35.69,iOS,21.3,2305.1865
+"Mobile operating systems, Nokia combined",2011-07,Nokia,34.48,iOS,21.28,2270.0018999999998
+"Mobile operating systems, Nokia combined",2011-08,Nokia,34.07,Android,21.85,2269.7424
+"Mobile operating systems, Nokia combined",2011-09,Nokia,33.82,iOS,22.54,2316.9625
+"Mobile operating systems, Nokia combined",2011-10,Nokia,31.75,iOS,24.98,2324.1252000000004
+"Mobile operating systems, Nokia combined",2011-11,Nokia,32.68,iOS,25.56,2373.0755
+"Mobile operating systems, Nokia combined",2011-12,Nokia,35.13,iOS,23.84,2434.4495
+"Mobile operating systems, Nokia combined",2012-01,Nokia,33.38,iOS,25.16,2431.5681000000004
+"Mobile operating systems, Nokia combined",2012-02,Nokia,31.57,iOS,26.65,2458.717
+"Mobile operating systems, Nokia combined",2012-03,Nokia,33.07,iOS,25.19,2433.1576999999997
+"Mobile operating systems, Nokia combined",2012-04,Nokia,32.67,iOS,24.98,2407.8352000000004
+"Mobile operating systems, Nokia combined",2012-05,Nokia,33.64,Android,24.96,2428.5071
+"Mobile operating systems, Nokia combined",2012-06,Nokia,32.41,Android,26.22,2473.5172000000002
+"Mobile operating systems, Nokia combined",2012-07,Nokia,29.53,Android,27.78,2431.2738000000004
+"Mobile operating systems, Nokia combined",2012-08,Android,29.61,Nokia,28.96,2450.6868999999997
+"Mobile operating systems, Nokia combined",2012-09,Android,30.73,Nokia,28.75,2463.4092
+"Mobile operating systems, Nokia combined",2012-10,Android,31.72,Nokia,28.049999999999997,2487.4046
+"Mobile operating systems, Nokia combined",2012-11,Android,33.24,Nokia,27.310000000000002,2538.1988000000006
+"Mobile operating systems, Nokia combined",2012-12,Android,34.83,Nokia,26.84,2592.8924999999995
+"Mobile operating systems, Nokia combined",2013-01,Android,38.53,iOS,27.01,2771.7526000000003
+"Mobile operating systems, Nokia combined",2013-02,Android,38.54,iOS,28.41,2802.9225000000006
+"Mobile operating systems, Nokia combined",2013-03,Android,38.9,iOS,28.35,2816.6927
+"Mobile operating systems, Nokia combined",2013-04,Android,40.09,iOS,27.67,2857.9318000000003
+"Mobile operating systems, Nokia combined",2013-05,Android,40.14,iOS,27.13,2845.3704000000002
+"Mobile operating systems, Nokia combined",2013-06,Android,39.87,iOS,26.37,2818.807
+"Mobile operating systems, Nokia combined",2013-07,Android,39.78,iOS,25.72,2750.8434
+"Mobile operating systems, Nokia combined",2013-08,Android,40.97,iOS,24.31,2768.1800000000003
+"Mobile operating systems, Nokia combined",2013-09,Android,41.37,iOS,23.61,2766.4472
+"Mobile operating systems, Nokia combined",2013-10,Android,41.62,Nokia,22.330000000000002,2752.4257
+"Mobile operating systems, Nokia combined",2013-11,Android,43.09,iOS,22.88,2843.4982
+"Mobile operating systems, Nokia combined",2013-12,Android,44.92,iOS,22.81,2958.2952
+"Mobile operating systems, Nokia combined",2014-01,Android,46.49,iOS,24.54,3101.5964000000004
+"Mobile operating systems, Nokia combined",2014-02,Android,49.32,iOS,23.87,3290.8548
+"Mobile operating systems, Nokia combined",2014-03,Android,50.1,iOS,24.5,3366.1400000000003
+"Mobile operating systems, Nokia combined",2014-04,Android,51.83,iOS,24.12,3493.1537
+"Mobile operating systems, Nokia combined",2014-05,Android,54.11,iOS,24.08,3693.2277
+"Mobile operating systems, Nokia combined",2014-06,Android,54.83,iOS,25.14,3791.1983999999998
+"Mobile operating systems, Nokia combined",2014-07,Android,55.39,iOS,25.78,3865.5334000000003
+"Mobile operating systems, Nokia combined",2014-08,Android,56.91,iOS,24.45,3966.832
+"Mobile operating systems, Nokia combined",2014-09,Android,57.24,iOS,25.41,4036.6472
+"Mobile operating systems, Nokia combined",2014-10,Android,58.8,iOS,26.58,4242.446999999999
+"Mobile operating systems, Nokia combined",2014-11,Android,61.51,iOS,23.64,4423.4607000000005
+"Mobile operating systems, Nokia combined",2014-12,Android,60.81,iOS,24.17,4371.1173
+"Mobile operating systems, Nokia combined",2015-01,Android,61.47,iOS,23.39,4420.0504999999985
+"Mobile operating systems, Nokia combined",2015-02,Android,62.39,iOS,23.79,4534.3909
+"Mobile operating systems, Nokia combined",2015-03,Android,63.63,iOS,23.25,4656.7339
+"Mobile operating systems, Nokia combined",2015-04,Android,65.27,iOS,21.38,4787.9374
+"Mobile operating systems, Nokia combined",2015-05,Android,65.92,iOS,20.83,4850.1122
+"Mobile operating systems, Nokia combined",2015-06,Android,65.89,iOS,20.9,4848.215400000001
+"Mobile operating systems, Nokia combined",2015-07,Android,66.21,iOS,21.09,4891.223499999999
+"Mobile operating systems, Nokia combined",2015-08,Android,67.81,iOS,19.68,5041.892600000001
+"Mobile operating systems, Nokia combined",2015-09,Android,69.05,iOS,18.76,5172.6603
+"Mobile operating systems, Nokia combined",2015-10,Android,69.57,iOS,18.33,5229.126699999998
+"Mobile operating systems, Nokia combined",2015-11,Android,68.21,iOS,20.03,5105.3651
+"Mobile operating systems, Nokia combined",2015-12,Android,68.44,iOS,19.95,5131.935499999999
+"Mobile operating systems, Nokia combined",2016-01,Android,68.75,iOS,20.31,5182.8758
+"Mobile operating systems, Nokia combined",2016-02,Android,68.98,iOS,20.23,5210.0633
+"Mobile operating systems, Nokia combined",2016-03,Android,70.58,iOS,19.52,5398.301299999998
+"Mobile operating systems, Nokia combined",2016-04,Android,70.81,iOS,19.5,5427.9246
+"Mobile operating systems, Nokia combined",2016-05,Android,71.29,iOS,19.29,5485.648700000001
+"Mobile operating systems, Nokia combined",2016-06,Android,70.46,iOS,20.94,5426.595499999999
+"Mobile operating systems, Nokia combined",2016-07,Android,71.02,iOS,20.53,5488.828599999999
+"Mobile operating systems, Nokia combined",2016-08,Android,71.08,iOS,20.81,5507.116399999999
+"Mobile operating systems, Nokia combined",2016-09,Android,72.28,iOS,20.1,5647.404100000001
+"Mobile operating systems, Nokia combined",2016-10,Android,73.32,iOS,19.79,5783.114099999999
+"Mobile operating systems, Nokia combined",2016-11,Android,74.38,iOS,19.47,5923.492899999999
+"Mobile operating systems, Nokia combined",2016-12,Android,74.58,iOS,19.58,5956.1725
+"Mobile operating systems, Nokia combined",2017-01,Android,74.1,iOS,20.42,5917.542399999999
+"Mobile operating systems, Nokia combined",2017-02,Android,74.52,iOS,20.14,5968.0273
+"Mobile operating systems, Nokia combined",2017-03,Android,74.76,iOS,20.36,6011.234900000001
+"Mobile operating systems, Nokia combined",2017-04,Android,74.91,iOS,20.72,6047.114299999998
+"Mobile operating systems, Nokia combined",2017-05,Android,75.61,iOS,20.09,6126.751899999999
+"Mobile operating systems, Nokia combined",2017-06,Android,75.82,iOS,20.13,6159.2874999999985
+"Mobile operating systems, Nokia combined",2017-07,Android,76.47,iOS,19.57,6235.747400000001
+"Mobile operating systems, Nokia combined",2017-08,Android,75.32,iOS,21.04,6119.985399999999
+"Mobile operating systems, Nokia combined",2017-09,Android,76.41,iOS,20.14,6247.757
+"Mobile operating systems, Nokia combined",2017-10,Android,75.82,iOS,20.74,6182.313499999999
+"Mobile operating systems, Nokia combined",2017-11,Android,75.71,iOS,21.07,6178.364999999999
+"Mobile operating systems, Nokia combined",2017-12,Android,76.23,iOS,20.64,6238.991600000002
+"Mobile operating systems, Nokia combined",2018-01,Android,76.71,iOS,20.25,6296.304899999998
+"Mobile operating systems, Nokia combined",2018-02,Android,76.72,iOS,20.68,6314.956999999999
+"Mobile operating systems, Nokia combined",2018-03,Android,76.4,iOS,21.44,6297.6063
+"Mobile operating systems, Nokia combined",2018-04,Android,78.04,iOS,19.84,6484.896300000001
+"Mobile operating systems, Nokia combined",2018-05,Android,78.64,iOS,19.49,6564.8967999999995
+"Mobile operating systems, Nokia combined",2018-06,Android,78.84,iOS,19.36,6591.257999999999
+"Mobile operating systems, Nokia combined",2018-07,Android,78.68,iOS,19.74,6580.758600000002
+"Mobile operating systems, Nokia combined",2018-08,Android,77.77,iOS,20.7,6477.1774
+"Mobile operating systems, Nokia combined",2018-09,Android,77.25,iOS,20.83,6402.190299999999
+"Mobile operating systems, Nokia combined",2018-10,Android,75.2,iOS,22.49,6162.150100000001
+"Mobile operating systems, Nokia combined",2018-11,Android,72.8,iOS,24.59,5906.2769
+"Mobile operating systems, Nokia combined",2018-12,Android,75.51,iOS,22.08,6190.9565
+"Mobile operating systems, Nokia combined",2019-01,Android,74.76,iOS,22.95,6117.298200000001
+"Mobile operating systems, Nokia combined",2019-02,Android,74.47,iOS,23.38,6093.6539999999995
+"Mobile operating systems, Nokia combined",2019-03,Android,75.6,iOS,22.48,6221.6799999999985
+"Mobile operating systems, Nokia combined",2019-04,Android,75.46,iOS,22.84,6216.622899999999
+"Mobile operating systems, Nokia combined",2019-05,Android,75.59,iOS,22.73,6231.298000000001
+"Mobile operating systems, Nokia combined",2019-06,Android,76.27,iOS,22.11,6306.742399999999
+"Mobile operating systems, Nokia combined",2019-07,Android,76.31,iOS,22.08,6311.543
+"Mobile operating systems, Nokia combined",2019-08,Android,76.43,iOS,22.23,6336.196700000001
+"Mobile operating systems, Nokia combined",2019-09,Android,76.42,iOS,22.54,6348.3117
+"Mobile operating systems, Nokia combined",2019-10,Android,76.83,iOS,22.14,6393.2942
+"Mobile operating systems, Nokia combined",2019-11,Android,75.97,iOS,22.95,6298.4646999999995
+"Mobile operating systems, Nokia combined",2019-12,Android,74.27,iOS,24.84,6133.255699999999
+"Mobile operating systems, Nokia combined",2020-01,Android,74.44,iOS,24.81,6156.9648
+"Mobile operating systems, Nokia combined",2020-02,Android,73.4,iOS,25.92,6059.5132
+"Mobile operating systems, Nokia combined",2020-03,Android,72.3,iOS,27.05,5959.1311000000005
+"Mobile operating systems, Nokia combined",2020-04,Android,70.74,iOS,28.82,5834.7913
+"Mobile operating systems, Nokia combined",2020-05,Android,72.68,iOS,26.76,5998.568400000001
+"Mobile operating systems, Nokia combined",2020-06,Android,74.23,iOS,25.29,6149.7421
+"Mobile operating systems, Nokia combined",2020-07,Android,74.69,iOS,24.85,6196.176799999999
+"Mobile operating systems, Nokia combined",2020-08,Android,74.35,iOS,25.19,6162.524599999999
+"Mobile operating systems, Nokia combined",2020-09,Android,74.54,iOS,25.01,6181.771900000001
+"Mobile operating systems, Nokia combined",2020-10,Android,73.01,iOS,26.56,6035.951
+"Mobile operating systems, Nokia combined",2020-11,Android,71.27,iOS,28.22,5875.859799999999
+"Mobile operating systems, Nokia combined",2020-12,Android,72.58,iOS,26.95,5994.2321999999995
+"Mobile operating systems, Nokia combined",2021-01,Android,72.02,iOS,27.51,5943.771499999998
+"Mobile operating systems, Nokia combined",2021-02,Android,72.0,iOS,27.37,5933.291200000001
+"Mobile operating systems, Nokia combined",2021-03,Android,71.92,iOS,27.45,5926.155500000001
+"Mobile operating systems, Nokia combined",2021-04,Android,72.3,iOS,27.04,5958.6352
+"Mobile operating systems, Nokia combined",2021-05,Android,72.83,iOS,26.5,6006.6503999999995
+"Mobile operating systems, Nokia combined",2021-06,Android,72.93,iOS,26.38,6014.8933
+"Mobile operating systems, Nokia combined",2021-07,Android,72.32,iOS,26.96,5957.247599999999
+"Mobile operating systems, Nokia combined",2021-08,Android,72.84,iOS,26.45,6005.4825
+"Mobile operating systems, Nokia combined",2021-09,Android,72.54,iOS,26.79,5979.954300000001
+"Mobile operating systems, Nokia combined",2021-10,Android,71.18,iOS,28.25,5864.812600000002
+"Mobile operating systems, Nokia combined",2021-11,Android,70.83,iOS,28.58,5833.8705
+"Mobile operating systems, Nokia combined",2021-12,Android,70.09,iOS,29.28,5770.129500000001
+"Mobile operating systems, Nokia combined",2022-01,Android,69.81,iOS,29.52,5745.0898
+"Mobile operating systems, Nokia combined",2022-02,Android,71.01,iOS,28.32,5844.657
+"Mobile operating systems, Nokia combined",2022-03,Android,71.78,iOS,27.6,5914.325100000001
+"Mobile operating systems, Nokia combined",2022-04,Android,71.7,iOS,27.72,5909.456100000001
+"Mobile operating systems, Nokia combined",2022-05,Android,71.54,iOS,27.87,5894.891600000001
+"Mobile operating systems, Nokia combined",2022-06,Android,72.19,iOS,27.25,5954.142
+"Mobile operating systems, Nokia combined",2022-07,Android,71.94,iOS,27.54,5933.995
+"Mobile operating systems, Nokia combined",2022-08,Android,71.62,iOS,27.86,5905.783400000001
+"Mobile operating systems, Nokia combined",2022-09,Android,71.67,iOS,27.84,5911.8026
+"Mobile operating systems, Nokia combined",2022-10,Android,71.09,iOS,28.45,5863.305300000001
+"Mobile operating systems, Nokia combined",2022-11,Android,72.03,iOS,27.51,5945.2424
+"Mobile operating systems, Nokia combined",2022-12,Android,72.47,iOS,27.02,5982.1239
+"Mobile operating systems, Nokia combined",2023-01,Android,71.86,iOS,27.63,5927.4051
+"Mobile operating systems, Nokia combined",2023-02,Android,72.35,iOS,27.13,5970.692799999999
+"Mobile operating systems, Nokia combined",2023-03,Android,70.99,iOS,28.47,5850.2663999999995
+"Mobile operating systems, Nokia combined",2023-04,Android,68.72,iOS,30.66,5662.666200000001
+"Mobile operating systems, Nokia combined",2023-05,Android,67.82,iOS,31.49,5591.398299999999
+"Mobile operating systems, Nokia combined",2023-06,Android,70.89,iOS,28.48,5836.6810000000005
+"Mobile operating systems, Nokia combined",2023-07,Android,70.98,iOS,28.43,5846.593100000001
+"Mobile operating systems, Nokia combined",2023-08,Android,70.88,iOS,28.58,5840.939399999999
+"Mobile operating systems, Nokia combined",2023-09,Android,69.84,iOS,29.62,5755.1113000000005
+"Mobile operating systems, Nokia combined",2023-10,Android,69.76,iOS,29.69,5748.104400000001
+"Mobile operating systems, Nokia combined",2023-11,Android,70.28,iOS,29.16,5789.7445
+"Mobile operating systems, Nokia combined",2023-12,Android,70.59,iOS,28.84,5814.851600000001
+"Mobile operating systems, Nokia combined",2024-01,Android,70.1,iOS,29.32,5773.8358
+"Mobile operating systems, Nokia combined",2024-02,Android,71.54,iOS,27.89,5895.981100000001
+"Mobile operating systems, Nokia combined",2024-03,Android,70.91,iOS,28.51,5841.218099999999
+"Mobile operating systems, Nokia combined",2024-04,Android,71.44,iOS,28.01,5888.3934
+"Mobile operating systems, Nokia combined",2024-05,Android,71.64,iOS,27.78,5904.1858
+"Mobile operating systems, Nokia combined",2024-06,Android,72.26,iOS,27.2,5961.502000000001
+"Mobile operating systems, Nokia combined",2024-07,Android,71.7,iOS,27.78,5912.760700000001
+"Mobile operating systems, Nokia combined",2024-08,Android,71.78,iOS,27.74,5922.005500000001
+"Mobile operating systems, Nokia combined",2024-09,Android,71.93,iOS,27.65,5938.565800000001
+"Mobile operating systems, Nokia combined",2024-10,Android,71.2,iOS,28.41,5876.6724
+"Mobile operating systems, Nokia combined",2024-11,Android,71.91,iOS,27.72,5939.543699999999
+"Mobile operating systems, Nokia combined",2024-12,Android,73.56,iOS,26.06,6090.300700000001
+"Mobile operating systems, Nokia combined",2025-01,Android,72.28,iOS,27.34,5971.9712
+"Mobile operating systems, Nokia combined",2025-02,Android,71.83,iOS,27.82,5933.5865
+"Mobile operating systems, Nokia combined",2025-03,Android,72.03,iOS,27.66,5953.4596
+"Mobile operating systems, Nokia combined",2025-04,Android,72.31,iOS,27.42,5980.641500000001
+"Mobile operating systems, Nokia combined",2025-05,Android,72.8,iOS,26.95,6026.183099999999
+"Mobile operating systems, Nokia combined",2025-06,Android,74.26,iOS,25.49,6164.328300000001
+"Mobile operating systems, Nokia combined",2025-07,Android,72.12,iOS,27.62,5964.203500000001
+"Mobile operating systems, Nokia combined",2025-08,Android,74.03,iOS,25.71,6141.489700000001
+"Mobile operating systems, Nokia combined",2025-09,Android,75.27,iOS,24.48,6264.8844
+"Mobile operating systems, Nokia combined",2025-10,Android,72.68,iOS,27.04,6013.593500000002
+"Mobile operating systems, Nokia combined",2025-11,Android,71.99,iOS,27.71,5950.4636
+"Mobile operating systems, Nokia combined",2025-12,Android,71.78,iOS,27.94,5933.061500000001
+"Mobile operating systems, Nokia combined",2026-01,Android,70.44,iOS,29.27,5818.5896
+"Mobile operating systems, Nokia combined",2026-02,Android,68.27,iOS,31.49,5652.461699999999
+"Mobile operating systems, Nokia combined",2026-03,Android,67.49,iOS,32.28,5596.938799999999
+"Mobile operating systems, Nokia combined",2026-04,Android,67.37,iOS,32.56,5598.873200000001
+"Mobile operating systems, Nokia combined",2026-05,Android,68.01,iOS,31.96,5646.802000000001
+"Mobile operating systems, Nokia combined",2026-06,Android,69.11,iOS,30.86,5728.532
+"Mobile operating systems, Nokia combined",2026-07,Android,68.38,iOS,31.58,5673.121099999999
+"Mobile operating systems, Nokia combined",2026-08,Android,67.45,iOS,32.52,5607.0532
+"Mobile operating systems, Nokia combined",2026-09,Android,69.31,iOS,30.66,5743.911900000001
+"Mobile operating systems, Nokia combined",2026-10,Android,72.39,iOS,27.58,6000.9687
+"Mobile operating systems, Nokia combined",2026-11,Android,71.99,iOS,27.98,5965.4407
+"Operating systems, all devices",2009-01,Windows,95.05,OS X,3.67,9048.521799999997
+"Operating systems, all devices",2009-02,Windows,94.95,OS X,3.74,9030.004500000001
+"Operating systems, all devices",2009-03,Windows,94.71,OS X,3.85,8985.412199999999
+"Operating systems, all devices",2009-04,Windows,94.57,OS X,3.9,8959.368699999999
+"Operating systems, all devices",2009-05,Windows,94.75,OS X,3.73,8992.121599999999
+"Operating systems, all devices",2009-06,Windows,94.24,OS X,4.05,8898.412699999999
+"Operating systems, all devices",2009-07,Windows,94.21,OS X,4.09,8893.0572
+"Operating systems, all devices",2009-08,Windows,93.82,OS X,4.31,8821.5671
+"Operating systems, all devices",2009-09,Windows,93.74,OS X,4.4,8807.3524
+"Operating systems, all devices",2009-10,Windows,93.45,OS X,4.67,8755.533000000001
+"Operating systems, all devices",2009-11,Windows,93.09,OS X,4.92,8690.847500000002
+"Operating systems, all devices",2009-12,Windows,93.29,OS X,4.67,8725.721100000002
+"Operating systems, all devices",2010-01,Windows,92.58,OS X,5.1,8598.177700000002
+"Operating systems, all devices",2010-02,Windows,91.96,OS X,5.54,8488.596599999999
+"Operating systems, all devices",2010-03,Windows,91.56,OS X,5.68,8417.0149
+"Operating systems, all devices",2010-04,Windows,91.22,OS X,5.8,8356.434700000002
+"Operating systems, all devices",2010-05,Windows,91.24,OS X,5.65,8358.552399999999
+"Operating systems, all devices",2010-06,Windows,91.18,OS X,5.43,8345.488000000001
+"Operating systems, all devices",2010-07,Windows,90.88,OS X,5.39,8290.749799999998
+"Operating systems, all devices",2010-08,Windows,90.38,OS X,5.49,8201.781599999997
+"Operating systems, all devices",2010-09,Windows,89.91,OS X,5.71,8119.8980999999985
+"Operating systems, all devices",2010-10,Windows,89.47,OS X,5.83,8042.909
+"Operating systems, all devices",2010-11,Windows,89.06,OS X,5.99,7971.977
+"Operating systems, all devices",2010-12,Windows,88.9,OS X,6.01,7943.924700000001
+"Operating systems, all devices",2011-01,Windows,88.34,OS X,6.3,7849.013800000001
+"Operating systems, all devices",2011-02,Windows,88.18,OS X,6.32,7821.321100000001
+"Operating systems, all devices",2011-03,Windows,87.98,OS X,6.24,7785.6671
+"Operating systems, all devices",2011-04,Windows,87.52,OS X,6.15,7705.1776
+"Operating systems, all devices",2011-05,Windows,87.05,OS X,6.01,7622.930099999999
+"Operating systems, all devices",2011-06,Windows,86.37,OS X,5.89,7506.071200000001
+"Operating systems, all devices",2011-07,Windows,85.86,OS X,5.82,7419.3272
+"Operating systems, all devices",2011-08,Windows,85.63,OS X,5.85,7380.843199999999
+"Operating systems, all devices",2011-09,Windows,85.39,OS X,6.35,7345.566600000001
+"Operating systems, all devices",2011-10,Windows,84.97,OS X,6.74,7279.6391
+"Operating systems, all devices",2011-11,Windows,84.59,OS X,6.58,7215.531
+"Operating systems, all devices",2011-12,Windows,83.44,OS X,6.48,7026.397099999999
+"Operating systems, all devices",2012-01,Windows,82.43,OS X,6.74,6866.7217
+"Operating systems, all devices",2012-02,Windows,82.29,OS X,6.81,6846.282200000001
+"Operating systems, all devices",2012-03,Windows,81.86,OS X,6.7,6776.299599999999
+"Operating systems, all devices",2012-04,Windows,80.69,OS X,6.96,6592.783999999999
+"Operating systems, all devices",2012-05,Windows,80.3,OS X,6.73,6526.962599999999
+"Operating systems, all devices",2012-06,Windows,80.13,OS X,6.35,6499.131699999999
+"Operating systems, all devices",2012-07,Windows,79.58,OS X,6.19,6415.666700000001
+"Operating systems, all devices",2012-08,Windows,78.94,OS X,6.39,6320.0055999999995
+"Operating systems, all devices",2012-09,Windows,78.32,OS X,6.65,6228.325999999999
+"Operating systems, all devices",2012-10,Windows,77.94,OS X,6.73,6172.931899999999
+"Operating systems, all devices",2012-11,Windows,77.15,OS X,6.65,6057.0218
+"Operating systems, all devices",2012-12,Windows,75.81,OS X,6.38,5863.259999999999
+"Operating systems, all devices",2013-01,Windows,75.5,iOS,6.63,5828.7292
+"Operating systems, all devices",2013-02,Windows,74.94,iOS,7.19,5753.3348000000005
+"Operating systems, all devices",2013-03,Windows,75.06,iOS,7.26,5770.0831
+"Operating systems, all devices",2013-04,Windows,75.83,iOS,6.82,5877.4125
+"Operating systems, all devices",2013-05,Windows,74.86,iOS,6.96,5739.1332999999995
+"Operating systems, all devices",2013-06,Windows,73.12,iOS,7.43,5499.5185
+"Operating systems, all devices",2013-07,Windows,71.85,iOS,7.77,5329.298199999998
+"Operating systems, all devices",2013-08,Windows,71.41,Android,8.23,5271.129999999998
+"Operating systems, all devices",2013-09,Windows,72.01,Android,8.26,5351.4539
+"Operating systems, all devices",2013-10,Windows,70.55,Android,9.05,5157.747199999999
+"Operating systems, all devices",2013-11,Windows,69.73,Android,9.69,5061.066
+"Operating systems, all devices",2013-12,Windows,66.06,Android,11.78,4625.964100000001
+"Operating systems, all devices",2014-01,Windows,65.0,Android,12.4,4516.9801
+"Operating systems, all devices",2014-02,Windows,64.81,Android,12.8,4502.4899000000005
+"Operating systems, all devices",2014-03,Windows,64.19,Android,13.09,4438.199399999999
+"Operating systems, all devices",2014-04,Windows,64.24,Android,13.35,4448.993699999999
+"Operating systems, all devices",2014-05,Windows,62.24,Android,14.97,4251.070799999999
+"Operating systems, all devices",2014-06,Windows,61.14,Android,15.95,4158.789999999999
+"Operating systems, all devices",2014-07,Windows,60.18,Android,16.61,4075.9224999999997
+"Operating systems, all devices",2014-08,Windows,59.1,Android,17.59,3980.3624
+"Operating systems, all devices",2014-09,Windows,57.85,Android,18.2,3872.4106999999995
+"Operating systems, all devices",2014-10,Windows,56.82,Android,19.53,3813.21
+"Operating systems, all devices",2014-11,Windows,56.29,Android,21.0,3789.6267000000003
+"Operating systems, all devices",2014-12,Windows,56.26,Android,20.92,3783.8111
+"Operating systems, all devices",2015-01,Windows,56.54,Android,20.76,3800.4109000000003
+"Operating systems, all devices",2015-02,Windows,56.65,Android,20.94,3821.3001999999997
+"Operating systems, all devices",2015-03,Windows,55.71,Android,21.69,3747.1706999999997
+"Operating systems, all devices",2015-04,Windows,56.2,Android,22.04,3797.418100000001
+"Operating systems, all devices",2015-05,Windows,54.64,Android,23.15,3680.154
+"Operating systems, all devices",2015-06,Windows,53.72,Android,24.04,3624.2995
+"Operating systems, all devices",2015-07,Windows,52.04,Android,26.22,3560.6162000000004
+"Operating systems, all devices",2015-08,Windows,50.72,Android,28.06,3515.4350999999997
+"Operating systems, all devices",2015-09,Windows,50.97,Android,28.18,3537.4046
+"Operating systems, all devices",2015-10,Windows,50.58,Android,28.64,3520.5566
+"Operating systems, all devices",2015-11,Windows,51.5,Android,27.14,3544.5489
+"Operating systems, all devices",2015-12,Windows,50.29,Android,27.97,3472.8537
+"Operating systems, all devices",2016-01,Windows,50.18,Android,28.42,3488.8939
+"Operating systems, all devices",2016-02,Windows,49.96,Android,28.54,3474.3940000000002
+"Operating systems, all devices",2016-03,Windows,48.75,Android,30.24,3450.6414999999997
+"Operating systems, all devices",2016-04,Windows,47.94,Android,30.86,3413.3345999999997
+"Operating systems, all devices",2016-05,Windows,45.82,Android,32.7,3338.1110000000003
+"Operating systems, all devices",2016-06,Windows,47.15,Android,31.21,3379.6962000000008
+"Operating systems, all devices",2016-07,Windows,44.33,Android,33.83,3300.3406000000004
+"Operating systems, all devices",2016-08,Windows,44.5,Android,33.59,3300.5794000000005
+"Operating systems, all devices",2016-09,Windows,43.73,Android,34.51,3289.7386000000006
+"Operating systems, all devices",2016-10,Windows,41.98,Android,36.11,3258.3498000000004
+"Operating systems, all devices",2016-11,Windows,40.93,Android,37.46,3270.3751000000007
+"Operating systems, all devices",2016-12,Windows,39.47,Android,38.91,3270.6058
+"Operating systems, all devices",2017-01,Windows,39.8,Android,38.16,3251.8084999999996
+"Operating systems, all devices",2017-02,Windows,39.6,Android,38.4,3251.0396000000005
+"Operating systems, all devices",2017-03,Android,39.04,Windows,39.02,3258.3177000000005
+"Operating systems, all devices",2017-04,Android,40.07,Windows,37.97,3266.8977
+"Operating systems, all devices",2017-05,Android,40.26,Windows,38.1,3281.7738
+"Operating systems, all devices",2017-06,Android,41.42,Windows,37.06,3303.635800000001
+"Operating systems, all devices",2017-07,Android,42.51,Windows,36.33,3336.5266000000006
+"Operating systems, all devices",2017-08,Android,40.93,Windows,37.11,3278.8888
+"Operating systems, all devices",2017-09,Android,40.98,Windows,37.41,3287.6159
+"Operating systems, all devices",2017-10,Android,39.48,Windows,38.39,3247.1596
+"Operating systems, all devices",2017-11,Windows,39.05,Android,38.84,3250.8954
+"Operating systems, all devices",2017-12,Android,41.07,Windows,37.04,3277.5591999999997
+"Operating systems, all devices",2018-01,Android,41.09,Windows,37.51,3304.4499
+"Operating systems, all devices",2018-02,Android,41.13,Windows,37.61,3317.582
+"Operating systems, all devices",2018-03,Android,40.74,Windows,37.57,3297.6515
+"Operating systems, all devices",2018-04,Android,41.15,Windows,37.74,3322.4983
+"Operating systems, all devices",2018-05,Android,42.0,Windows,37.15,3343.1246000000006
+"Operating systems, all devices",2018-06,Android,42.62,Windows,36.98,3380.0604000000003
+"Operating systems, all devices",2018-07,Android,43.1,Windows,36.64,3401.9075000000007
+"Operating systems, all devices",2018-08,Android,42.39,Windows,36.56,3354.111500000001
+"Operating systems, all devices",2018-09,Android,41.4,Windows,36.71,3287.0519999999997
+"Operating systems, all devices",2018-10,Windows,38.55,Android,38.25,3192.0101
+"Operating systems, all devices",2018-11,Windows,39.92,Android,35.75,3139.0383000000006
+"Operating systems, all devices",2018-12,Android,39.52,Windows,37.67,3217.2324000000003
+"Operating systems, all devices",2019-01,Android,39.37,Windows,37.33,3198.7131999999997
+"Operating systems, all devices",2019-02,Android,38.33,Windows,37.8,3159.8115999999995
+"Operating systems, all devices",2019-03,Android,38.65,Windows,38.11,3190.824800000001
+"Operating systems, all devices",2019-04,Windows,38.78,Android,38.14,3202.8178000000007
+"Operating systems, all devices",2019-05,Windows,39.04,Android,37.99,3208.1686000000004
+"Operating systems, all devices",2019-06,Android,40.73,Windows,36.79,3254.497
+"Operating systems, all devices",2019-07,Android,41.28,Windows,36.33,3267.9811
+"Operating systems, all devices",2019-08,Android,41.53,Windows,36.0,3269.5213000000003
+"Operating systems, all devices",2019-09,Android,41.09,Windows,35.89,3230.7214000000004
+"Operating systems, all devices",2019-10,Android,41.75,Windows,35.28,3228.7897
+"Operating systems, all devices",2019-11,Android,40.98,Windows,35.41,3184.8841999999995
+"Operating systems, all devices",2019-12,Android,40.98,Windows,34.63,3161.5163999999995
+"Operating systems, all devices",2020-01,Android,40.04,Windows,35.56,3143.8709000000003
+"Operating systems, all devices",2020-02,Android,39.23,Windows,35.59,3100.9045000000006
+"Operating systems, all devices",2020-03,Android,38.91,Windows,35.22,3073.3691999999996
+"Operating systems, all devices",2020-04,Android,39.45,Windows,33.37,3040.7355000000002
+"Operating systems, all devices",2020-05,Android,38.16,Windows,36.15,3076.0059
+"Operating systems, all devices",2020-06,Android,38.69,Windows,36.93,3141.6134
+"Operating systems, all devices",2020-07,Android,39.57,Windows,36.53,3172.9229000000005
+"Operating systems, all devices",2020-08,Android,39.82,Windows,35.96,3159.679600000001
+"Operating systems, all devices",2020-09,Android,38.82,Windows,36.75,3131.3434000000007
+"Operating systems, all devices",2020-10,Windows,37.86,Android,37.01,3093.4752000000003
+"Operating systems, all devices",2020-11,Android,40.01,Windows,33.36,3063.5870000000004
+"Operating systems, all devices",2020-12,Android,42.08,Windows,32.12,3136.6139000000003
+"Operating systems, all devices",2021-01,Android,41.83,Windows,32.02,3119.5204
+"Operating systems, all devices",2021-02,Android,41.01,Windows,32.84,3095.4880000000003
+"Operating systems, all devices",2021-03,Android,40.87,Windows,33.0,3093.0647999999997
+"Operating systems, all devices",2021-04,Android,41.48,Windows,32.66,3113.3160999999996
+"Operating systems, all devices",2021-05,Android,42.51,Windows,31.67,3131.7324
+"Operating systems, all devices",2021-06,Android,42.8,Windows,31.6,3152.7793
+"Operating systems, all devices",2021-07,Android,43.0,Windows,31.25,3163.6275000000005
+"Operating systems, all devices",2021-08,Android,43.22,Windows,31.21,3168.8504000000007
+"Operating systems, all devices",2021-09,Android,41.36,Windows,32.85,3104.059
+"Operating systems, all devices",2021-10,Android,40.51,Windows,33.07,3075.4319
+"Operating systems, all devices",2021-11,Android,40.16,Windows,33.08,3055.1625999999997
+"Operating systems, all devices",2021-12,Android,40.68,Windows,32.38,3072.2956
+"Operating systems, all devices",2022-01,Android,40.13,Windows,32.67,3046.3924000000006
+"Operating systems, all devices",2022-02,Android,41.41,Windows,32.0,3087.8253
+"Operating systems, all devices",2022-03,Android,42.25,Windows,31.67,3124.9904999999994
+"Operating systems, all devices",2022-04,Android,43.66,Windows,30.06,3166.437099999999
+"Operating systems, all devices",2022-05,Android,44.08,Windows,29.77,3190.596
+"Operating systems, all devices",2022-06,Android,45.01,Windows,29.57,3250.3083999999994
+"Operating systems, all devices",2022-07,Android,45.76,Windows,28.48,3271.6152
+"Operating systems, all devices",2022-08,Android,44.53,Windows,29.52,3215.3443
+"Operating systems, all devices",2022-09,Android,43.84,Windows,30.08,3178.4211
+"Operating systems, all devices",2022-10,Android,42.95,Windows,30.61,3141.2318
+"Operating systems, all devices",2022-11,Android,44.15,Windows,29.78,3183.0759
+"Operating systems, all devices",2022-12,Android,45.45,Windows,28.96,3248.6504999999997
+"Operating systems, all devices",2023-01,Android,43.93,Windows,29.86,3171.2859000000003
+"Operating systems, all devices",2023-02,Android,44.98,Windows,28.4,3182.1784
+"Operating systems, all devices",2023-03,Android,42.79,Windows,29.22,3059.1718000000005
+"Operating systems, all devices",2023-04,Android,40.02,Windows,29.56,2895.9588000000003
+"Operating systems, all devices",2023-05,Android,37.23,Windows,31.15,2775.9556
+"Operating systems, all devices",2023-06,Android,40.76,Windows,29.03,2882.4204999999997
+"Operating systems, all devices",2023-07,Android,40.78,Windows,29.83,2924.6842
+"Operating systems, all devices",2023-08,Android,39.89,Windows,30.71,2900.4631
+"Operating systems, all devices",2023-09,Android,38.47,Windows,31.42,2846.7477999999996
+"Operating systems, all devices",2023-10,Android,38.02,Windows,31.8,2833.1766000000007
+"Operating systems, all devices",2023-11,Android,38.88,Windows,31.05,2852.0878000000007
+"Operating systems, all devices",2023-12,Android,42.55,Windows,29.72,3069.6800999999996
+"Operating systems, all devices",2024-01,Android,42.57,Windows,29.69,3084.0242000000003
+"Operating systems, all devices",2024-02,Android,44.8,Windows,28.1,3169.4055000000003
+"Operating systems, all devices",2024-03,Android,44.65,Windows,28.11,3169.1961
+"Operating systems, all devices",2024-04,Android,44.31,Windows,28.86,3162.7535000000003
+"Operating systems, all devices",2024-05,Android,44.74,Windows,28.53,3181.2968
+"Operating systems, all devices",2024-06,Android,45.86,Windows,27.67,3232.7242
+"Operating systems, all devices",2024-07,Android,46.37,Windows,26.74,3253.8152999999998
+"Operating systems, all devices",2024-08,Android,46.64,Windows,26.18,3252.5560000000005
+"Operating systems, all devices",2024-09,Android,45.94,Windows,27.13,3222.3127999999997
+"Operating systems, all devices",2024-10,Android,45.43,Windows,27.32,3201.0097
+"Operating systems, all devices",2024-11,Android,46.98,Windows,26.19,3279.7593999999995
+"Operating systems, all devices",2024-12,Android,48.33,Windows,26.34,3375.6667
+"Operating systems, all devices",2025-01,Android,47.41,Windows,26.18,3312.1062999999995
+"Operating systems, all devices",2025-02,Android,46.91,Windows,26.13,3273.1396999999993
+"Operating systems, all devices",2025-03,Android,46.78,Windows,26.52,3263.1710000000003
+"Operating systems, all devices",2025-04,Android,46.88,Windows,26.5,3256.6857
+"Operating systems, all devices",2025-05,Android,48.09,Windows,25.52,3320.7990000000004
+"Operating systems, all devices",2025-06,Android,49.29,Windows,25.56,3406.0526
+"Operating systems, all devices",2025-07,Android,44.56,Windows,29.98,3212.8644000000004
+"Operating systems, all devices",2025-08,Android,46.85,Windows,28.43,3304.5523000000003
+"Operating systems, all devices",2025-09,Android,46.33,Windows,30.28,3324.8236999999995
+"Operating systems, all devices",2025-10,Android,40.59,Windows,32.58,3006.1416
+"Operating systems, all devices",2025-11,Android,40.38,Windows,34.67,3115.2391
+"Operating systems, all devices",2025-12,Android,41.95,Windows,32.44,3119.6069
+"Operating systems, all devices",2026-01,Android,39.17,Windows,34.99,3065.7073000000005
+"Operating systems, all devices",2026-02,Android,39.09,Windows,33.77,3034.9494000000004
+"Operating systems, all devices",2026-03,Android,41.46,Windows,28.79,2991.6580000000004
+"Operating systems, all devices",2026-04,Android,39.83,Windows,31.84,3014.2733
+"Operating systems, all devices",2026-05,Android,38.37,Windows,32.91,2936.3627999999994
+"Operating systems, all devices",2026-06,Android,40.22,Windows,29.68,2891.49
+"Operating systems, all devices",2026-07,Android,41.44,Windows,27.59,2906.4623
+"Operating systems, all devices",2026-08,Android,38.56,Windows,26.65,2640.978
+"Operating systems, all devices",2026-09,Android,42.65,Windows,28.98,3059.4858999999997
+"Operating systems, all devices",2026-10,Android,44.7,Windows,28.94,3165.1489000000006
+"Operating systems, all devices",2026-11,Android,45.15,Windows,27.98,3169.5513
+Social media referrals,2009-04,StumbleUpon,36.79,Facebook,20.16,2163.3078
+Social media referrals,2009-05,StumbleUpon,33.78,Facebook,24.3,2038.1785000000004
+Social media referrals,2009-06,StumbleUpon,29.65,Facebook,26.48,1944.8546999999999
+Social media referrals,2009-07,StumbleUpon,33.55,Facebook,29.1,2239.3819
+Social media referrals,2009-08,Facebook,34.25,StumbleUpon,29.01,2280.5732000000003
+Social media referrals,2009-09,Facebook,39.89,StumbleUpon,27.31,2540.0585
+Social media referrals,2009-10,Facebook,36.6,StumbleUpon,25.73,2255.2216
+Social media referrals,2009-11,Facebook,53.39,StumbleUpon,19.42,3367.3721
+Social media referrals,2009-12,Facebook,74.39,StumbleUpon,10.55,5691.6862
+Social media referrals,2010-01,Facebook,70.08,StumbleUpon,13.59,5150.6449999999995
+Social media referrals,2010-02,Facebook,60.61,StumbleUpon,17.52,4070.1731999999997
+Social media referrals,2010-03,Facebook,48.59,StumbleUpon,24.68,3108.5947000000006
+Social media referrals,2010-04,Facebook,55.35,StumbleUpon,21.62,3626.1578000000004
+Social media referrals,2010-05,Facebook,54.03,StumbleUpon,22.27,3521.9700000000003
+Social media referrals,2010-06,Facebook,62.48,StumbleUpon,17.12,4271.828099999999
+Social media referrals,2010-07,Facebook,61.6,StumbleUpon,16.56,4157.873900000001
+Social media referrals,2010-08,Facebook,63.28,StumbleUpon,16.22,4358.2568
+Social media referrals,2010-09,Facebook,58.51,StumbleUpon,18.06,3887.7457000000004
+Social media referrals,2010-10,Facebook,57.97,StumbleUpon,19.24,3864.8691
+Social media referrals,2010-11,Facebook,59.05,StumbleUpon,19.9,4000.2416000000003
+Social media referrals,2010-12,Facebook,60.88,StumbleUpon,18.7,4175.967900000001
+Social media referrals,2011-01,Facebook,64.54,StumbleUpon,17.15,4558.5221
+Social media referrals,2011-02,Facebook,62.23,StumbleUpon,19.54,4354.733499999999
+Social media referrals,2011-03,Facebook,71.36,StumbleUpon,15.71,5387.9571
+Social media referrals,2011-04,Facebook,77.19,StumbleUpon,13.73,6170.921999999999
+Social media referrals,2011-05,Facebook,69.47,StumbleUpon,18.17,5199.551399999999
+Social media referrals,2011-06,Facebook,66.95,StumbleUpon,19.57,4918.558700000001
+Social media referrals,2011-07,Facebook,62.29,StumbleUpon,23.52,4490.123200000001
+Social media referrals,2011-08,Facebook,60.36,StumbleUpon,27.09,4422.474099999999
+Social media referrals,2011-09,Facebook,60.61,StumbleUpon,25.34,4371.947799999999
+Social media referrals,2011-10,Facebook,60.01,StumbleUpon,26.07,4335.797899999999
+Social media referrals,2011-11,Facebook,62.79,StumbleUpon,24.71,4599.510299999999
+Social media referrals,2011-12,Facebook,67.39,StumbleUpon,18.26,4933.846399999999
+Social media referrals,2012-01,Facebook,70.21,StumbleUpon,14.72,5212.667499999999
+Social media referrals,2012-02,Facebook,69.58,StumbleUpon,13.91,5113.661100000001
+Social media referrals,2012-03,Facebook,67.43,YouTube,10.97,4799.210100000002
+Social media referrals,2012-04,Facebook,68.25,YouTube,8.94,4874.4107
+Social media referrals,2012-05,Facebook,66.81,YouTube,9.2,4687.4607
+Social media referrals,2012-06,Facebook,63.45,YouTube,11.04,4304.1109
+Social media referrals,2012-07,Facebook,63.12,YouTube,8.81,4255.819199999999
+Social media referrals,2012-08,Facebook,63.46,Pinterest,9.49,4298.231
+Social media referrals,2012-09,Facebook,60.72,Pinterest,12.43,4014.0127
+Social media referrals,2012-10,Facebook,60.27,Pinterest,13.3,3976.3581000000004
+Social media referrals,2012-11,Facebook,63.43,Pinterest,13.48,4332.4776999999995
+Social media referrals,2012-12,Facebook,66.24,Pinterest,12.36,4660.471999999999
+Social media referrals,2013-01,Facebook,63.64,Pinterest,14.54,4390.983
+Social media referrals,2013-02,Facebook,63.3,Pinterest,14.71,4355.8303000000005
+Social media referrals,2013-03,Facebook,63.08,Pinterest,13.95,4324.902499999999
+Social media referrals,2013-04,Facebook,66.73,Pinterest,11.6,4725.532600000001
+Social media referrals,2013-05,Facebook,67.03,Pinterest,10.26,4745.8751
+Social media referrals,2013-06,Facebook,68.92,Pinterest,10.03,4978.1164
+Social media referrals,2013-07,Facebook,67.56,Pinterest,11.13,4829.2167
+Social media referrals,2013-08,Facebook,66.58,Twitter,11.87,4721.794499999999
+Social media referrals,2013-09,Facebook,66.39,Twitter,12.47,4705.3498
+Social media referrals,2013-10,Facebook,67.79,Twitter,11.49,4841.359399999999
+Social media referrals,2013-11,Facebook,68.86,Tumblr,8.52,4944.036599999999
+Social media referrals,2013-12,Facebook,64.64,Tumblr,10.25,4446.3072
+Social media referrals,2014-01,Facebook,65.34,Pinterest,10.86,4536.526500000001
+Social media referrals,2014-02,Facebook,66.19,Pinterest,10.61,4630.989399999999
+Social media referrals,2014-03,Facebook,65.58,Pinterest,10.92,4575.0199999999995
+Social media referrals,2014-04,Facebook,65.81,Pinterest,11.07,4606.627300000001
+Social media referrals,2014-05,Facebook,69.66,Pinterest,9.85,5063.750499999999
+Social media referrals,2014-06,Facebook,71.47,Pinterest,9.05,5297.3384
+Social media referrals,2014-07,Facebook,72.84,Pinterest,9.58,5487.8162
+Social media referrals,2014-08,Facebook,74.18,Pinterest,9.45,5677.069400000001
+Social media referrals,2014-09,Facebook,77.05,Pinterest,8.45,6070.711299999999
+Social media referrals,2014-10,Facebook,79.95,Pinterest,8.07,6503.8268
+Social media referrals,2014-11,Facebook,79.97,Pinterest,8.2,6507.561
+Social media referrals,2014-12,Facebook,81.04,Pinterest,8.28,6674.586600000002
+Social media referrals,2015-01,Facebook,79.55,Pinterest,8.68,6453.7438
+Social media referrals,2015-02,Facebook,79.95,Pinterest,7.45,6503.9788
+Social media referrals,2015-03,Facebook,82.25,Pinterest,6.48,6850.2545
+Social media referrals,2015-04,Facebook,84.32,Twitter,6.01,7181.4226
+Social media referrals,2015-05,Facebook,86.05,Pinterest,5.25,7460.1745
+Social media referrals,2015-06,Facebook,86.26,Pinterest,5.41,7495.1085
+Social media referrals,2015-07,Facebook,85.86,Pinterest,5.73,7428.933499999999
+Social media referrals,2015-08,Facebook,84.22,Pinterest,6.44,7163.9406
+Social media referrals,2015-09,Facebook,84.13,Pinterest,6.38,7147.425099999999
+Social media referrals,2015-10,Facebook,83.0,Pinterest,7.15,6971.2372000000005
+Social media referrals,2015-11,Facebook,82.61,Pinterest,7.47,6912.3611
+Social media referrals,2015-12,Facebook,82.95,Pinterest,7.44,6967.719200000001
+Social media referrals,2016-01,Facebook,85.24,Pinterest,6.75,7332.839599999999
+Social media referrals,2016-02,Facebook,85.04,Pinterest,6.6,7301.729200000001
+Social media referrals,2016-03,Facebook,86.82,Twitter,4.73,7585.530699999999
+Social media referrals,2016-04,Facebook,87.12,Twitter,4.93,7635.1246
+Social media referrals,2016-05,Facebook,86.1,Pinterest,6.03,7472.260399999998
+Social media referrals,2016-06,Facebook,87.04,Pinterest,5.56,7627.318900000002
+Social media referrals,2016-07,Facebook,85.8,Pinterest,6.23,7424.734399999999
+Social media referrals,2016-08,Facebook,85.23,Pinterest,6.53,7332.654200000001
+Social media referrals,2016-09,Facebook,85.89,Pinterest,6.8,7443.8217
+Social media referrals,2016-10,Facebook,86.9,Pinterest,6.42,7605.385
+Social media referrals,2016-11,Facebook,86.54,Pinterest,6.45,7545.0209
+Social media referrals,2016-12,Facebook,85.98,Pinterest,7.23,7460.289500000001
+Social media referrals,2017-01,Facebook,85.9,Pinterest,7.37,7448.549600000001
+Social media referrals,2017-02,Facebook,86.47,Pinterest,7.11,7541.6933
+Social media referrals,2017-03,Facebook,87.15,Pinterest,6.53,7652.542600000002
+Social media referrals,2017-04,Facebook,86.02,Pinterest,7.07,7467.547299999999
+Social media referrals,2017-05,Facebook,87.83,Pinterest,4.82,7756.966699999999
+Social media referrals,2017-06,Facebook,85.87,Pinterest,5.88,7431.560000000002
+Social media referrals,2017-07,Facebook,82.39,Pinterest,7.25,6876.0614
+Social media referrals,2017-08,Facebook,81.8,Pinterest,7.55,6783.777300000001
+Social media referrals,2017-09,Facebook,80.31,Pinterest,8.39,6562.016100000001
+Social media referrals,2017-10,Facebook,79.68,Pinterest,9.11,6471.1446000000005
+Social media referrals,2017-11,Facebook,75.54,Pinterest,10.22,5869.091400000001
+Social media referrals,2017-12,Facebook,75.54,Pinterest,10.05,5866.493100000001
+Social media referrals,2018-01,Facebook,75.45,Pinterest,10.31,5857.262900000001
+Social media referrals,2018-02,Facebook,75.6,Pinterest,9.98,5874.629599999998
+Social media referrals,2018-03,Facebook,69.72,Pinterest,12.38,5106.641799999999
+Social media referrals,2018-04,Facebook,65.73,Pinterest,15.06,4660.398700000001
+Social media referrals,2018-05,Facebook,66.92,Pinterest,13.97,4786.2764
+Social media referrals,2018-06,Facebook,63.03,Pinterest,14.23,4343.3509
+Social media referrals,2018-07,Facebook,63.71,Pinterest,14.88,4426.717000000001
+Social media referrals,2018-08,Facebook,65.15,Pinterest,13.49,4578.753300000001
+Social media referrals,2018-09,Facebook,66.25,Pinterest,12.84,4699.9517000000005
+Social media referrals,2018-10,Facebook,66.81,Pinterest,12.99,4766.3047000000015
+Social media referrals,2018-11,Facebook,69.33,Pinterest,13.05,5070.2054
+Social media referrals,2018-12,Facebook,66.33,Pinterest,16.25,4759.280699999999
+Social media referrals,2019-01,Facebook,65.88,Pinterest,16.36,4712.0139
+Social media referrals,2019-02,Facebook,68.95,Pinterest,15.15,5058.644
+Social media referrals,2019-03,Facebook,67.46,Pinterest,16.96,4912.686099999999
+Social media referrals,2019-04,Facebook,68.36,Pinterest,16.26,5009.5065
+Social media referrals,2019-05,Facebook,70.42,Pinterest,13.01,5199.2608
+Social media referrals,2019-06,Facebook,73.91,Pinterest,13.16,5691.2780999999995
+Social media referrals,2019-07,Facebook,72.16,Pinterest,14.46,5471.7267999999995
+Social media referrals,2019-08,Facebook,71.75,Pinterest,15.5,5441.5789
+Social media referrals,2019-09,Facebook,72.94,Pinterest,13.18,5556.7292
+Social media referrals,2019-10,Facebook,67.73,Pinterest,11.08,4868.915200000001
+Social media referrals,2019-11,Facebook,66.01,Pinterest,11.63,4677.905200000001
+Social media referrals,2019-12,Facebook,64.22,Twitter,12.96,4476.838400000001
+Social media referrals,2020-01,Facebook,61.3,Twitter,14.51,4181.2553
+Social media referrals,2020-02,Facebook,62.11,Twitter,14.44,4268.5806999999995
+Social media referrals,2020-03,Facebook,64.99,Twitter,14.29,4579.662199999999
+Social media referrals,2020-04,Facebook,60.15,Twitter,15.48,4061.1986
+Social media referrals,2020-05,Facebook,72.02,Pinterest,13.49,5441.075399999998
+Social media referrals,2020-06,Facebook,74.0,Pinterest,12.11,5691.7026000000005
+Social media referrals,2020-07,Facebook,74.17,Pinterest,11.68,5709.402800000001
+Social media referrals,2020-08,Facebook,75.15,Pinterest,11.51,5837.320100000002
+Social media referrals,2020-09,Facebook,74.59,Pinterest,11.58,5764.0289
+Social media referrals,2020-10,Facebook,71.85,Pinterest,12.31,5411.497299999998
+Social media referrals,2020-11,Facebook,68.72,Pinterest,12.11,5027.7816
+Social media referrals,2020-12,Facebook,68.39,Pinterest,13.61,4991.1821
+Social media referrals,2021-01,Facebook,69.8,Pinterest,11.88,5135.256600000001
+Social media referrals,2021-02,Facebook,71.92,Pinterest,9.94,5380.923400000001
+Social media referrals,2021-03,Facebook,72.03,Pinterest,9.63,5395.662699999999
+Social media referrals,2021-04,Facebook,69.94,Twitter,9.58,5113.323599999999
+Social media referrals,2021-05,Facebook,71.51,Twitter,8.49,5306.3576
+Social media referrals,2021-06,Facebook,71.53,Twitter,10.01,5314.751
+Social media referrals,2021-07,Facebook,74.81,Twitter,8.84,5748.0624
+Social media referrals,2021-08,Facebook,73.27,Twitter,8.91,5536.312199999999
+Social media referrals,2021-09,Facebook,72.19,Twitter,8.7,5393.0381
+Social media referrals,2021-10,Facebook,72.22,Twitter,8.77,5400.177099999999
+Social media referrals,2021-11,Facebook,74.13,Twitter,7.73,5650.307199999999
+Social media referrals,2021-12,Facebook,76.47,Twitter,7.45,5977.2969
+Social media referrals,2022-01,Facebook,76.95,Twitter,7.1,6041.9352
+Social media referrals,2022-02,Facebook,73.12,Twitter,7.44,5508.889400000001
+Social media referrals,2022-03,Facebook,73.44,Twitter,7.22,5551.9412999999995
+Social media referrals,2022-04,Facebook,75.1,Twitter,7.13,5781.529999999999
+Social media referrals,2022-05,Facebook,75.49,Twitter,7.52,5838.44
+Social media referrals,2022-06,Facebook,75.27,Twitter,7.5,5807.8868999999995
+Social media referrals,2022-07,Facebook,75.86,Twitter,7.89,5896.1687
+Social media referrals,2022-08,Facebook,74.65,Twitter,8.22,5728.629100000001
+Social media referrals,2022-09,Facebook,71.64,Twitter,9.02,5328.018300000001
+Social media referrals,2022-10,Facebook,68.87,Twitter,10.37,4987.140100000001
+Social media referrals,2022-11,Facebook,67.13,Twitter,10.38,4775.4369
+Social media referrals,2022-12,Facebook,67.67,Instagram,10.57,4853.288400000001
+Social media referrals,2023-01,Facebook,66.9,Twitter,12.36,4771.1783000000005
+Social media referrals,2023-02,Facebook,69.33,Twitter,10.46,5057.189700000001
+Social media referrals,2023-03,Facebook,67.41,Instagram,11.04,4825.7444
+Social media referrals,2023-04,Facebook,66.31,Instagram,11.94,4714.876600000001
+Social media referrals,2023-05,Facebook,65.7,Instagram,12.63,4648.771800000001
+Social media referrals,2023-06,Facebook,63.94,Instagram,13.93,4467.9241
+Social media referrals,2023-07,Facebook,65.78,Instagram,14.32,4660.7481
+Social media referrals,2023-08,Facebook,66.91,Instagram,13.05,4774.070299999999
+Social media referrals,2023-09,Facebook,65.24,Instagram,13.31,4579.527499999999
+Social media referrals,2023-10,Facebook,65.15,Instagram,12.05,4558.070100000001
+Social media referrals,2023-11,Facebook,63.56,Instagram,11.38,4367.8245
+Social media referrals,2023-12,Facebook,64.79,Instagram,10.03,4493.2296000000015
+Social media referrals,2024-01,Facebook,66.22,Instagram,9.71,4647.6295
+Social media referrals,2024-02,Facebook,64.44,Instagram,9.95,4447.145599999999
+Social media referrals,2024-03,Facebook,62.15,Instagram,11.74,4191.918000000001
+Social media referrals,2024-04,Facebook,61.21,Instagram,11.59,4086.3505999999993
+Social media referrals,2024-05,Facebook,61.18,Instagram,11.55,4079.535
+Social media referrals,2024-06,Facebook,62.5,Instagram,10.84,4227.4313
+Social media referrals,2024-07,Facebook,61.9,Instagram,11.77,4159.8147
+Social media referrals,2024-08,Facebook,60.8,Instagram,11.34,4026.554600000001
+Social media referrals,2024-09,Facebook,58.35,Instagram,11.36,3779.9424000000004
+Social media referrals,2024-10,Facebook,60.89,Instagram,10.93,4044.3561
+Social media referrals,2024-11,Facebook,61.11,Instagram,11.71,4086.4703
+Social media referrals,2024-12,Facebook,63.9,Instagram,13.0,4414.6524
+Social media referrals,2025-01,Facebook,66.39,Instagram,12.35,4691.1808
+Social media referrals,2025-02,Facebook,67.14,Instagram,10.87,4763.201
+Social media referrals,2025-03,Facebook,69.59,Instagram,9.24,5054.3167
+Social media referrals,2025-04,Facebook,69.55,Twitter,8.82,5050.676099999999
+Social media referrals,2025-05,Facebook,71.58,Instagram,8.88,5314.2346
+Social media referrals,2025-06,Facebook,71.13,Instagram,9.84,5257.747
+Social media referrals,2025-07,Facebook,73.77,Instagram,10.48,5624.5349
+Social media referrals,2025-08,Facebook,75.6,Instagram,8.6,5862.937399999998
+Social media referrals,2025-09,Facebook,70.37,Twitter,8.44,5155.795800000001
+Social media referrals,2025-10,Facebook,68.61,Twitter,7.8,4928.020599999999
+Social media referrals,2025-11,Facebook,68.76,Twitter,8.8,4954.155700000002
+Social media referrals,2025-12,Facebook,72.8,Twitter,7.14,5468.5671
+Social media referrals,2026-01,Facebook,75.46,YouTube,7.81,5839.125299999999
+Social media referrals,2026-02,Facebook,80.31,Twitter,5.65,6541.565399999999
+Social media referrals,2026-03,Facebook,76.73,YouTube,6.09,6008.3709
+Social media referrals,2026-04,Facebook,74.29,YouTube,7.39,5670.0254
+Social media referrals,2026-05,Facebook,73.03,YouTube,7.61,5497.528299999999
+Social media referrals,2026-06,Facebook,75.24,YouTube,7.8,5804.5018
+Social media referrals,2026-07,Facebook,73.21,YouTube,9.46,5537.259599999999
+Social media referrals,2026-08,Facebook,71.3,YouTube,8.2,5277.0036
+Social media referrals,2026-09,Facebook,71.32,Twitter,7.42,5266.4565
+Social media referrals,2026-10,Facebook,70.97,YouTube,7.85,5217.000900000001
+Social media referrals,2026-11,Facebook,68.43,YouTube,10.08,4915.6745
