@@ -99,8 +99,8 @@ def fig1():
     axes[0, 0].text(pd.Timestamp("2019-02-01"), 55, "thesis\nwritten", fontsize=6.8, color="#9a7d2e")
     fig.tight_layout()
     header(fig, "Claim tested: the leaders of digital markets stay on top.",
-           "Verdict: right. In these four series the leader last changed in 2012. Across all devices Android passed Windows\n"
-           "in March 2017, and no leader has changed since.", y1=1.11, y2=1.02)
+           "Verdict: right. In these four markets the leader last changed in 2012. Android passing Windows across all devices\n"
+           "in 2017 reflects phones overtaking computers, not a change of leader within a market.", y1=1.11, y2=1.02)
     source(fig, "Source: StatCounter Global Stats, worldwide, monthly, January 2009 (social media April 2009) to November 2026. A leader change is counted when a\n"
                 "new leader holds first place for three months. Nokia combines Symbian and Series 40, which StatCounter separated in April and May 2012.\n"
                 "Across all devices, Android passed Windows in March 2017. Google owns three of the four current leaders. The social series counts referrals\n"
@@ -195,8 +195,7 @@ def fig3():
             b.bar(i - w / 2, v19, w, color=light)
             b.text(i - w / 2, v19 + 0.8, f"{v19:.0f}", ha="center", fontsize=7, color=grey)
         else:
-            b.bar(i - w / 2, 6, w, color="white", edgecolor=light, hatch="///", lw=0.6)
-            b.text(i - w / 2, 7.0, "not in\nrelease", ha="center", fontsize=6, color=grey)
+            b.text(i - w / 2, 0.8, "2019\nn/a", ha="center", fontsize=6, color=grey)
         b.bar(i + w / 2, v26, w, color=dark)
         b.text(i + w / 2, v26 + 0.8, f"{v26:.0f}", ha="center", fontsize=7, color=dark)
     b.set_xticks(range(3)); b.set_xticklabels(["Amazon", "Microsoft", "Google"])

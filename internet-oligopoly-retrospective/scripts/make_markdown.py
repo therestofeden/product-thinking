@@ -220,5 +220,6 @@ out = [f"# Is the Internet an Oligopoly, and Why? A Seven-Year Retrospective Ana
        "## References\n"] + [f"- {ref_line(k)}" for k in refs] + ["\n### Primary documents and data\n", inline(prim.strip()) + "\n", appendix.strip()]
 text = "\n".join(out)
 text = re.sub(r"\n{3,}", "\n\n", text)
+text = text.replace("``", "\u201c").replace("''", "\u201d")
 open(OUT, "w", encoding="utf-8").write(text + "\n")
 print("wrote", OUT)
