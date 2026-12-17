@@ -46,7 +46,8 @@ graph TD
   end
 
   subgraph PERS["🌅 Personal Layer"]
-    MIG["mignolo\n📬 daily brief · Gmail+Chat\n⏰ 9AM Berlin cron"]
+    MIG["mignolo\n📬 daily brief · Gmail+Chat+Linear\n⏰ 9AM Berlin cron"]
+    PROF["prof\n✏️ draft-only actions\n🚫 never posts or sends"]
   end
 
   GOV -.governs.-> DISC
@@ -140,8 +141,11 @@ flowchart TD
     PJM -->|"ship-ready"| GE
 
     %% ── Personal layer ──────────────────────────────────────────────
-    MIG(["🌅 mignolo\nDaily personal brief · Gmail+Chat\n⏰ 9AM Berlin cron"])
+    MIG(["🌅 mignolo\nDaily personal brief · Gmail+Chat+Linear\n⏰ 9AM Berlin cron"])
     CA -. governs .-> MIG
+    PROF(["✏️ prof\nDraft-only action agent\nReplies · before/after docs · email drafts"])
+    MIG ==>|"digest: unanswered Linear comments\n+ Tier 1 threads"| PROF
+    CA -. governs .-> PROF
 ```
 
 ---
@@ -223,6 +227,37 @@ flowchart TD
 
 ---
 
+## Diagram 6 — Mignolo → Prof Action Loop
+
+How a reported item becomes a reviewed, published reply. Prof only drafts; the orchestrator (your main session) dispatches specialists and is the only thing that publishes, and only after you approve.
+
+```mermaid
+flowchart TD
+    MIG["🌅 mignolo\nWrites digest JSON\nschema_version + linear_unanswered"]
+    VAL{{"Orchestrator\nvalidates digest"}}
+    TRI["✏️ prof · triage\nSelect items · why now"]
+    NEEDS{{"needs.json?\nround cap: 2"}}
+    SPEC["🔬 specialists\nkohavi · fact-checker\nnumber-verifier · analyst\n(dispatched by orchestrator)"]
+    DRAFT["✏️ prof · draft\nLinear comment text · before/after Doc\nGmail draft · open questions"]
+    PACK["✏️ prof · pack\nreview-pack.md\nrecipients · mentions · verification"]
+    GATE(["👤 You\napprove per item\nSHA-256 recorded"])
+    PUB(["📤 Orchestrator publishes\nbyte-identical text only\nre-reads source first"])
+
+    MIG --> VAL
+    VAL -->|"valid"| TRI
+    TRI --> DRAFT
+    DRAFT --> NEEDS
+    NEEDS -->|"yes"| SPEC
+    SPEC -->|"result paths"| DRAFT
+    NEEDS -->|"no / cap reached"| PACK
+    PACK --> GATE
+    GATE -->|"approved"| PUB
+    GATE -.->|"rejected / edited → re-approve"| DRAFT
+    PUB -.->|"source changed → refuse, re-queue"| TRI
+```
+
+---
+
 ## Agent Reference
 
 | Agent | Role | Invoke when | Skills | Model |
@@ -245,4 +280,5 @@ flowchart TD
 | internal-tools-engineer | Builds team scripts and automations | internal-tools-pm has a spec ready | — | sonnet |
 | ogilvy | Audience-register adapter · prose layer only | Finished document needs rewriting for named stakeholder audience | proofread | sonnet |
 | marchoi | Data analyst · WBR Area 4 · Prophet anomaly model · Ogilvy exec pass | Weekly cron fires; any ad-hoc data analysis requested | write-query · analyze-test · analyze-cohorts | sonnet |
-| mignolo | Daily personal brief · Gmail+Chat triage · 9AM cron | Daily 9AM cron fires; can be invoked on-demand | — | sonnet |
+| mignolo | Daily personal brief · Gmail+Chat+Linear triage · 9AM cron | Daily 9AM cron fires; can be invoked on-demand | — | sonnet |
+| prof | Draft-only action agent · turns Mignolo's reported items into drafts for your review | Orchestrator dispatches it after a validated Mignolo digest; never by Mignolo | — | sonnet |

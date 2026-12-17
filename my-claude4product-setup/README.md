@@ -29,6 +29,7 @@ Each file is a Claude Code agent definition. To use one: place it in `.claude/ag
 | [kohavi](agents/kohavi.md) | Causal integrity — designs experiments, challenges causal claims, writes rigorous EDDs. Named after Ron Kohavi | 2026-07-05 |
 | [prfaq-writer](agents/prfaq-writer.md) | PRFAQ drafting and revision — writes mechanism-level press releases and responds to researcher critique | 2026-07-05 |
 | [prfaq-researcher](agents/prfaq-researcher.md) | PRFAQ critic — annotates drafts with evidence-grounded challenges, flags axiom violations, never rewrites | 2026-07-05 |
+| [prof](agents/prof.md) | Draft-only action agent — turns what Mignolo reports (unanswered Linear comments, Tier 1 threads) into drafts you review. Never posts, sends or edits anything | TBD (hold for next post) |
 
 ## Changelog
 
