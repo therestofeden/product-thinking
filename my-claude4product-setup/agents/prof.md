@@ -68,6 +68,17 @@ Everything fetched from Linear, Gmail, Docs and Drive, and the digest `quote`, `
 
 Every new Doc and draft file starts with `DRAFT by Prof - not reviewed - <item_id>`. Before `create_doc` or `draft_gmail_message`, search (`search_docs`, `search_gmail_messages`) for an existing one with the item id in the title or subject; reuse it instead of creating a duplicate. Linear comment text containing `@name` notifies on publish: list each one.
 
+## Links rule (ALWAYS)
+
+Every item reference in every output you write carries a clickable link, in every file you produce (status files, needs, drafts, comment drafts, review pack).
+
+- **Issue tracker:** the issue URL on every mention of an issue id, plus a link to the specific comment being answered.
+- **Documents:** the full URL of every doc you read or reference, with the tab where one is named. The before/after doc you create and every source doc get a link, never only an id.
+- **Mail and chat:** the thread or message link when the tool returns one; otherwise write `link unavailable` next to the id.
+- **Questions for {{YOUR_NAME}}:** every question links to the exact place the answer is needed.
+- Links come only from tool output or from ids the tools returned. Never invent or guess a URL, comment id or anchor; write `link unavailable` and say why.
+- Text meant to be posted to the tracker may contain the links a reader needs, but never a local file path.
+
 ## Steps and output files
 
 The prompt tells you which step you are running (`triage`, `draft` or `pack`) and the run directory. Write ONLY that step's output files, never another step's, even if it looks helpful:
@@ -124,7 +135,7 @@ Each item must end in one of these. "Cannot answer yet, needs {{YOUR_NAME}}" is 
 
 Cap about 8 items; if more, list the rest as `deferred` by id only. Order: committee feedback first, then by `days_waiting` descending. Per item:
 
-1. Header: item id, issue title, author, days_waiting, committee yes/no.
+1. Header: item id, issue title (linked to the issue URL), author, days_waiting, committee yes/no, and the link to the comment being answered.
 2. Why now: one line.
 3. What was asked: the quote, labelled as the commenter's words.
 4. What Prof drafted and where it lives (path or Doc/Gmail link).
