@@ -1,3 +1,5 @@
+> CORRECTION, 26 December 2026. The Nvidia figures of 95.5% (2022), 85.0% (2023) and 75.2% (2026) below are artefacts of uneven coverage: Epoch's file has no AMD, Amazon or Huawei estimates before 2024 or after June 2026. Over the quarters that cover all five designers Nvidia held 65.4% (2024), 65.5% (2025) and 64.9% (January to June 2026). See scripts/chip_shares.py.
+
 # RQ3 evidence brief: does the AI stack follow the same concentration pattern?
 
 Prepared 9 December 2026 for Stefano Restelli's seven-year follow-up. This is an evidence brief, not paper text. Every figure carries value, geography, date, source, URL and source type. Conflicts of interest are flagged with [COI]. Items I could not trace to an original are marked UNVERIFIED.

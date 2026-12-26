@@ -106,13 +106,13 @@ def inline(s):
     s = s.replace("``", "\u201c").replace("''", "\u201d").replace("`", "\u2018")
     s = s.replace("\\dots\\ ", "\u2026 ").replace("\\dots", "\u2026")
     s = s.replace("\\%", "%").replace("\\&", "&").replace("\\$", "$")
-    s = re.sub(r"\$\s*-\s*([0-9.]+)\s*\$", "\u2212\\1", s)
-    s = re.sub(r"\$\+([0-9.]+)\$", "+\\1", s)
+    s = re.sub(r"\$\s*-\s*([0-9.]+)(%?)\s*\$", "\u2212\\1\\2", s)
+    s = re.sub(r"\$\+([0-9.]+)(%?)\$", "+\\1\\2", s)
     s = re.sub(r"\$([0-9.]+)\$", "\\1", s)
     s = re.sub(r"\$10\^\{(\d+)\}\$", "10<sup>\\1</sup>", s)
     s = s.replace("v.\\ ", "v. ").replace("Va.\\ ", "Va. ").replace("D.\\ ", "D. ")
     s = s.replace("Cr\\'emer", "Crémer")
-    s = re.sub(r"(?<=\\d)--(?=\\d)", "\u2013", s).replace("Microsoft--OpenAI", "Microsoft\u2013OpenAI")
+    s = re.sub(r"(?<=\d)--(?=\d)", "\u2013", s).replace("Microsoft--OpenAI", "Microsoft\u2013OpenAI")
     s = s.replace("\\quad ", "\u2003\u2003").replace("\\quad", "\u2003\u2003")
     s = s.replace("\\\\", " ").replace("\\ ", " ")
     return s
@@ -192,7 +192,9 @@ def ref_line(k):
         return f"{last}, {ini}" if ini else last
     names = [short(n) for n in e["author"].split(" and ")]
     auth = names[0] if len(names) == 1 else ", ".join(names[:-1]) + " and " + names[-1]
-    parts = [f"{auth} ({e['year']}). {e['title']}."]
+    title = e["title"].replace("--", "\u2013").replace("`", "\u2018").replace("'.", "\u2019.")
+    title = title[:-1] + "\u2019" if title.endswith("'") else title
+    parts = [f"{auth} ({e['year']}). {title}."]
     venue = e.get("journal") or e.get("booktitle") or e.get("howpublished") or e.get("institution") or e.get("publisher")
     if venue:
         v = venue
@@ -202,6 +204,7 @@ def ref_line(k):
         if e.get("volume"):
             v += f" {e['volume']}"
         if e.get("number"):
+            e["number"] = str(e["number"]).replace("--", "\u2013")
             v += f"({e['number']})" if e.get("volume") else f" {e['number']}"
         if e.get("pages"):
             v += f": {e['pages'].replace('--', '–')}"

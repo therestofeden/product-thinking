@@ -1,0 +1,23 @@
+{
+ "to_2025_11": {
+  "b": -0.75,
+  "bootstrap_p": 0.088
+ },
+ "to_2026_11": {
+  "b": -0.95,
+  "bootstrap_p": 0.074,
+  "lo": -1.85,
+  "hi": -0.04
+ },
+ "to_2026_11_with_eu_trend": {
+  "b": -0.15,
+  "bootstrap_p": 0.537,
+  "lo": -0.61,
+  "hi": 0.31
+ },
+ "japan": {
+  "pre_trend_points_per_year": 2.57,
+  "jan_nov_2026_vs_previous_12_months": -0.42,
+  "jan_nov_2026_vs_pre_trend": -2.96
+ }
+}
