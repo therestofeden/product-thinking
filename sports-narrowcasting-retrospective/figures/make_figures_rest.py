@@ -99,7 +99,7 @@ def fig2():
         ax.spines[sp].set_visible(False)
     ax.plot([], [], "o", color=grey, ms=6, label="first period")
     ax.plot([], [], "o", color=blue, ms=6, label="latest period")
-    header(fig, "H2  Tech giants take the rights",
+    header(fig, "Second claim: tech giants take the rights",
            "Half right. Tech firms pay a quarter of NFL and NBA rights and streamers 17% of European sports rights; the Premier League's UK rights stayed with broadcasters.")
     fig.text(0.02, 0.985, "Tech and streaming firms' share of rights spend, grey = first period, blue = latest",
              fontsize=8, color="#777")
@@ -150,8 +150,8 @@ def fig3():
     ax.tick_params(axis="x", length=0)
     for sp in ["top", "right", "left", "bottom"]:
         ax.spines[sp].set_visible(False)
-    header(fig, "H2  Advertising pays for the rights",
-           "Partly. On every estimate available, advertising recovers a minority of the fee.")
+    header(fig, "Second claim: advertising pays for the rights",
+           "No. On every estimate available, advertising covers less than half of the fee.")
     fig.text(0.02, 0.985, "Estimated advertising revenue as a share of the annual rights fee", fontsize=8, color="#777")
     source(fig, "Estimates, not disclosures: Amazon and YouTube publish no sport advertising revenue. Hatched bar is my arithmetic, 15 games, and ignores make-goods\n"
                 "and net rates. NBA ad figure covers the regular season only, the fee covers all games. Sources: Sportico (via Awful Announcing), MediaPost, Light Reading.",
@@ -198,7 +198,7 @@ def fig4():
     ax.set_yticks([20, 30, 40]); ax.set_yticklabels(["", "30%", "40%"], color="#777")
     ax.set_yticks([30, 40]); ax.set_yticklabels(["30%", "40%"], color="#777")
     clean(ax)
-    header(fig, "P5  Litigation and blocking only displace piracy",
+    header(fig, "Secondary claim: legal action does not reduce piracy",
            "Unresolved. After seven years of live blocking orders, the UK share was 34% in 2019 and 38% in 2024, with no clear fall.")
     fig.text(0.02, 0.985, "UK live-sport consumers using at least one illegal source, by survey year (naive 95% interval)", fontsize=8, color="#777")
     source(fig, "Source: UK IPO Online Copyright Infringement tracker, waves 9 to 13 (survey, self-report). Whiskers ignore design effects. n = live-sport consumers; * = my estimate of the\n"
@@ -236,8 +236,8 @@ def fig5():
     ax.xaxis.set_major_locator(mdates.YearLocator()); ax.xaxis.set_major_formatter(mdates.DateFormatter("%Y"))
     ax.set_yticks([-0.2, 0, 0.2, 0.4, 0.6]); ax.set_yticklabels(["−0.2", "0", "+0.2", "+0.4", "+0.6"], color="#777")
     clean(ax)
-    header(fig, "P6  Piracy responds to the shape of the legal offer",
-           "Suggestive. Only the 2024 DAZN launch clearly moved French piracy searches. The 2025 price cut and 2026 price rise did not.")
+    header(fig, "Secondary claim: piracy responds to the legal offer",
+           "Suggestive only. French piracy searches rose when DAZN launched in 2024, but had started rising before. Later price changes moved little.")
     fig.text(0.02, 0.985, "French searches for 'iptv' relative to eight neighbouring countries (log points, 4-week mean)", fontsize=8, color="#777")
     source(fig, "Each label gives the mean gap in the 12 weeks from mid-August minus the mean in the 26 weeks before. A full-baseline estimate for 2024 is +41%. One search term, one day's Google Trends\n"
                 "sample, one country. The rise starts before the launch, and the 2024 launch bundled a price rise, a new subscription and more fragmentation. Controls: DE, PT, ES, AT, CH, NL, GB, BE.",
@@ -269,8 +269,8 @@ def fig6():
     ax.set_yticks([])
     for s in ["top", "right", "left"]:
         ax.spines[s].set_visible(False)
-    header(fig, "P7  Leagues serve out-of-market fans with cheap streaming",
-           "Half right. Overseas rights overtook UK rights, but leagues sold them to broadcasters, not as cheap league streams.")
+    header(fig, "Secondary claim: fans abroad become the growth market",
+           "Half right. Overseas rights overtook UK rights, but the league sold them to broadcasters, not as cheap streams of its own.")
     fig.text(0.02, 0.985, "Premier League live rights per season, £bn in 2026 prices", fontsize=8, color="#777")
     source(fig, "The 2016–19 overseas value is a range, £3.1bn at the time of sale to £3.82bn in later reports, so part of the gain is currency. The UK 2025–29 value is a trade estimate\n"
                 "(the league's £6.7bn headline includes BBC highlights); overseas 2025–28 is the figure reported to clubs. Source: Premier League, SportBusiness, Inside World Football, Sportingintelligence; ONS CPI.",

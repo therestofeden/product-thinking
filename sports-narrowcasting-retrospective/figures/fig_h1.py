@@ -58,8 +58,8 @@ for s in ["top", "right"]:
     b.spines[s].set_visible(False)
 b.set_title("The audience did not split\nSuper Bowl, US viewers (millions)", loc="left", fontsize=8.5, color="#333")
 
-fig.text(0.02, 1.10, "H1  Live sport moves from broadcast to narrowcast", fontsize=10, fontweight="bold", color="#222")
-fig.text(0.02, 1.03, "Half right. Delivery moved to the internet; the biggest live audiences got larger, not smaller.", fontsize=8.8, color="#333")
+fig.text(0.02, 1.10, "First claim: live sport moves from broadcast to narrowcast", fontsize=10, fontweight="bold", color="#222")
+fig.text(0.02, 1.03, "Half right. Delivery moved to the internet; the Super Bowl audience did not shrink.", fontsize=8.8, color="#333")
 fig.savefig(os.path.join(ROOT, "figures", "fig_h1.png"), dpi=170, bbox_inches="tight")
 fig.savefig(os.path.join(ROOT, "figures", "fig_h1.pdf"), bbox_inches="tight")
 print(sb[["year", "v"]].to_string(index=False))
