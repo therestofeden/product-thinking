@@ -1,0 +1,34 @@
+league,period,buyer,buyer_type,value_bn_per_season_nominal,share_of_listed_spend_pct,source_url,notes
+Premier League UK,2016-19,Sky + BT Sport,legacy,1.712,100.0,https://www.premierleague.com/news/60495,GBP bn/season; live only; split between Sky and BT not listed
+Premier League UK,2019-25,Sky,legacy,1.193,77.6,https://media.sportbusiness.com/2023/12/sky-drives-premier-leagues-marginal-gains-as-competition-fades-away,GBP bn/season; SportBusiness estimates
+Premier League UK,2019-25,BT Sport/TNT,legacy,0.325,21.1,https://media.sportbusiness.com/2023/12/sky-drives-premier-leagues-marginal-gains-as-competition-fades-away,GBP bn/season; SportBusiness estimates
+Premier League UK,2019-25,Amazon Prime Video,tech,0.02,1.3,https://media.sportbusiness.com/2023/12/sky-drives-premier-leagues-marginal-gains-as-competition-fades-away,GBP bn/season; SportBusiness estimates
+Premier League UK,2025-29,Sky,legacy,1.275,79.7,https://media.sportbusiness.com/2023/12/sky-drives-premier-leagues-marginal-gains-as-competition-fades-away ; https://www.premierleague.com/en/news/3807882,GBP bn/season; excludes BBC highlights 0.0705; Amazon won no package
+Premier League UK,2025-29,TNT Sports,legacy,0.325,20.3,https://media.sportbusiness.com/2023/12/sky-drives-premier-leagues-marginal-gains-as-competition-fades-away ; https://www.premierleague.com/en/news/3807882,GBP bn/season; excludes BBC highlights 0.0705; Amazon won no package
+NFL,2016,CBS,legacy,1.0,14.5,https://www.si.com/nfl/2011/12/15/nfl-rightsdeal,USD bn/season
+NFL,2016,Fox,legacy,1.1,15.9,https://www.si.com/nfl/2011/12/15/nfl-rightsdeal,USD bn/season
+NFL,2016,NBC,legacy,0.95,13.7,https://www.si.com/nfl/2011/12/15/nfl-rightsdeal,USD bn/season
+NFL,2016,ESPN (MNF),legacy,1.9,27.5,https://www.si.com/nfl/2011/12/15/nfl-rightsdeal,USD bn/season
+NFL,2016,DirecTV Sunday Ticket,legacy,1.5,21.7,https://www.cbsnews.com/newyork/news/nfl-directv-extend-sunday-ticket-deal-for-8-years-12-billion/,USD bn/season
+NFL,2016,CBS+NBC TNF simulcast,legacy,0.45,6.5,https://www.adweek.com/performance-marketing/twitter-paid-less-than-10-million-for-10-nfl-games/,USD bn/season
+NFL,2016,Twitter TNF,tech,0.01,0.1,https://www.adweek.com/performance-marketing/twitter-paid-less-than-10-million-for-10-nfl-games/,USD bn/season
+NFL,2026,Disney ESPN/ABC,legacy,2.7,22.4,https://en.wikipedia.org/wiki/NFL_on_American_television,USD bn/season; Netflix fees undisclosed and excluded
+NFL,2026,Fox,legacy,2.25,18.7,https://frontofficesports.com/fox-pushes-back-nfl-media-rights-negotiations-2028/,USD bn/season; Netflix fees undisclosed and excluded
+NFL,2026,CBS/Paramount+,hybrid,2.1,17.4,https://www.sportsmediawatch.com/2026/03/nfl-media-rights-talks-paramount-50-60-percent-increase/,USD bn/season; Netflix fees undisclosed and excluded
+NFL,2026,NBC/Peacock,hybrid,2.0,16.6,https://en.wikipedia.org/wiki/NFL_on_American_television,USD bn/season; Netflix fees undisclosed and excluded
+NFL,2026,Amazon TNF,tech,1.0,8.3,https://www.sportsmediawatch.com/2026/03/nfl-media-rights-talks-paramount-50-60-percent-increase/,USD bn/season; Netflix fees undisclosed and excluded
+NFL,2026,YouTube Sunday Ticket,tech,2.0,16.6,https://www.bloomberg.com/news/articles/2022-12-22/youtube-googl-snags-nfl-s-sunday-ticket-rights-in-latest-shift-online,USD bn/season; Netflix fees undisclosed and excluded
+NBA,2016-17,Disney ESPN/ABC,legacy,1.4,53.8,https://www.hollywoodreporter.com/news/nba-renews-tv-rights-deals-738222,USD bn/season
+NBA,2016-17,Turner TNT,legacy,1.2,46.2,https://www.hollywoodreporter.com/news/nba-renews-tv-rights-deals-738222,USD bn/season
+NBA,2025-26,Disney ESPN/ABC,legacy,2.6,37.7,https://abcnews.go.com/amp/Business/wireStory/nbas-upcoming-11-year-76-billion-media-rights-111838466,USD bn/season
+NBA,2025-26,NBCUniversal/Peacock,hybrid,2.5,36.2,https://abcnews.go.com/amp/Business/wireStory/nbas-upcoming-11-year-76-billion-media-rights-111838466,USD bn/season
+NBA,2025-26,Amazon Prime Video,tech,1.8,26.1,https://fortune.com/2024/07/24/nba-scores-76-billion-deal-with-amazon-comcast-and-disney/,USD bn/season
+MLB,2016,ESPN,legacy,0.7,46.7,https://www.espn.com/mlb/story/_/id/8453054,USD bn/season 
+MLB,2016,Fox,legacy,0.5,33.3,https://www.espn.com/mlb/story/_/id/8453054,USD bn/season 
+MLB,2016,Turner TBS,legacy,0.3,20.0,https://en.wikipedia.org/wiki/Major_League_Baseball_on_television,USD bn/season 
+MLB,2026,ESPN,legacy,0.55,25.6,https://www.axios.com/2025/11/20/mlb-espn-netflix-nbc-rights-deal,USD bn/season 
+MLB,2026,Fox,legacy,0.729,33.9,https://www.yardbarker.com/nfl/articles/nfl_tears_up_111b_tv_deal_4_years_earlynetflix_or_youtube_could_steal_sunday_football/s1_17755_43647558,USD bn/season secondary source
+MLB,2026,Turner TBS,legacy,0.535,24.9,https://en.wikipedia.org/wiki/Major_League_Baseball_on_television,USD bn/season UNVERIFIED trade-press consensus
+MLB,2026,NBCUniversal/Peacock,hybrid,0.2,9.3,https://www.axios.com/2025/11/20/mlb-espn-netflix-nbc-rights-deal,USD bn/season 
+MLB,2026,Netflix,tech,0.05,2.3,https://www.axios.com/2025/11/20/mlb-espn-netflix-nbc-rights-deal,USD bn/season 
+MLB,2026,Apple Friday Night Baseball,tech,0.085,4.0,https://en.wikipedia.org/wiki/Major_League_Baseball_on_television,USD bn/season INFERENCE: Apple share of Forbes ~115m Apple+NBC combined 2022 estimate
