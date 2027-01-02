@@ -12,6 +12,8 @@ Essays and frameworks on PM craft — discovery, opportunity mapping, measuremen
 
 - [Sports Narrowcasting: A Ten-Year Retrospective Analysis](sports-narrowcasting-retrospective/) — In 2016 my bachelor thesis made two bets on live sport. Ten years on, both are half right. Sport moved online, but the biggest audiences still watch together on a television. Tech firms bought the rights and sell advertising with their customer data, but advertising does not cover the fees. Includes what I take from it as a product manager.
 
+- [Is the Internet an Oligopoly, and Why? A Seven-Year Retrospective Analysis](internet-oligopoly-retrospective/) — In 2019 my master's thesis called the internet an oligopoly and blamed, in part, consumers' acceptance of nudges. Seven years later the worldwide leaders are the same. W. Brian Arthur's increasing returns help to explain why small rivals stay small, but not which firm leads, and in seven of 36 countries the main messaging app has changed since 2018. AI is concentrated at every layer, though its leads are less secure in models than in chips and cloud.
+
 ---
 
 *Stefano Restelli — Senior PM, adtech & ML systems.*

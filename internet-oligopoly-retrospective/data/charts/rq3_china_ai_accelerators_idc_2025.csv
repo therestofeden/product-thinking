@@ -1,0 +1,5 @@
+vendor,cards_shipped_2025,share_pct,geography,source
+Nvidia,2200000,55,China,"IDC via Khaleej Times/Reuters, 1 Apr 2026 https://www.khaleejtimes.com/business/tech/chinese-chipmakers-claim-nearly-half-of-of-local-market-as-nvidias-lead-shrinks-idc-says ; total ~4m cards"
+AMD,160000,4,China,same
+Chinese vendors combined,1650000,41,China,same
+of which Huawei,812000,~20 (derived),China,same; share derived from reported units
